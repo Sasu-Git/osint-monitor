@@ -18,6 +18,70 @@ _RSS_HEADERS = {
 }
 
 
+# The fallback must never block a tier: feedparser.parse(url) fetches with urllib and no timeout, and one
+# stalled server (SIPRI, 2026-11-23) hung the warm tier for 15 days. Fetch with requests instead: a
+# (connect, read) timeout plus a wall-clock cap on the whole body, then parse the bytes.
+FALLBACK_CONNECT_TIMEOUT = 10
+FALLBACK_READ_TIMEOUT = 20
+FALLBACK_TOTAL_SECONDS = 45
+_FALLBACK_MAX_BYTES = 10 * 1024 * 1024
+
+
+def _abort_socket(resp) -> None:
+    """Shut the response's socket down so a blocked read in another thread returns. (resp.close() would wait
+    for the reader's buffer lock.)"""
+    import socket
+    raw = getattr(resp, "raw", None)
+    conn = getattr(raw, "_connection", None) or getattr(raw, "connection", None)
+    sock = getattr(conn, "sock", None)
+    if sock is None:                                     # fall back to the file object's socket
+        fp = getattr(getattr(raw, "_fp", None), "fp", None)
+        sock = getattr(getattr(fp, "raw", None), "_sock", None)
+    if sock is not None:
+        try:
+            sock.shutdown(socket.SHUT_RDWR)
+        except OSError:
+            pass
+
+
+def _fallback_parse(url: str):
+    """feedparser's own User-Agent and redirect handling, but bounded in time. Returns a feedparser result
+    whose ``status`` is the HTTP status (absent when nothing usable was received in time).
+
+    The fetch runs in a daemon thread joined with a hard wall-clock limit; on timeout the response is closed,
+    which aborts the socket so the thread ends too (a read timeout alone does not bound a server that drips
+    bytes, and urllib3 reads an unsized body to EOF)."""
+    import threading
+    holder: dict = {}
+
+    def fetch():
+        try:
+            resp = _requests.get(url, headers={"User-Agent": feedparser.USER_AGENT, "Accept": _RSS_HEADERS["Accept"]},
+                                 stream=True, allow_redirects=True,
+                                 timeout=(FALLBACK_CONNECT_TIMEOUT, FALLBACK_READ_TIMEOUT))
+            holder["resp"] = resp
+            body = resp.raw.read(_FALLBACK_MAX_BYTES, decode_content=True)
+            holder["result"] = (resp.status_code, body)
+        except Exception as e:                       # incl. the abort below
+            holder["error"] = e
+
+    t = threading.Thread(target=fetch, name="rss-fallback", daemon=True)
+    t.start()
+    t.join(FALLBACK_TOTAL_SECONDS)
+    if t.is_alive():
+        _abort_socket(holder.get("resp"))
+        logger.info("RSS fallback for %s exceeded %ss; abandoned", url, FALLBACK_TOTAL_SECONDS)
+        return feedparser.FeedParserDict(entries=[], bozo=1, bozo_exception=TimeoutError(url))
+    if "result" not in holder:
+        e = holder.get("error")
+        logger.info("RSS fallback for %s failed: %s", url, type(e).__name__)
+        return feedparser.FeedParserDict(entries=[], bozo=1, bozo_exception=e)
+    status, body = holder["result"]
+    feed = feedparser.parse(body)
+    feed["status"] = status
+    return feed
+
+
 class RSSCollector(BaseCollector):
     """Collects items from RSS/Atom feeds."""
 
@@ -37,7 +101,7 @@ class RSSCollector(BaseCollector):
                 self.fallback_used = True
                 logger.info("RSS feed %s: primary fetch failed (%s), trying feedparser fallback", self.name,
                             type(e).__name__)
-                feed = feedparser.parse(self.url)
+                feed = _fallback_parse(self.url)
                 status = feed.get("status")
                 if status is not None:
                     self.last_http_status = status

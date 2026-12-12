@@ -85,6 +85,8 @@ class TierConfig(BaseModel):
     cold_interval_seconds: int = 3600  # 60 min
     # collector class name -> seconds one collect() may take before it stops and returns what it has
     collector_budgets: dict[str, float] = Field(default_factory=dict)
+    # Wall-clock limit for a tier's collection phase, by tier name; default = the tier's interval.
+    collection_deadline_seconds: dict[str, float] = Field(default_factory=dict)
 
 
 class SourcesFileConfig(BaseModel):

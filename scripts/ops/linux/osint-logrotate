@@ -1,0 +1,19 @@
+# /etc/logrotate.d/osint -- rotate the systemd stdout/stderr logs of the daemon and the web service.
+# systemd appends to these files (StandardOutput/StandardError=append:...), so copytruncate is required: the
+# writer keeps its file descriptor. The Python RotatingFileHandler logs (daemon.log*) rotate themselves.
+# Added 2026-12-12: daemon.err.log had grown to 780 MB in 33 days without rotation.
+/opt/osint/app/data/logs/daemon.err.log
+/opt/osint/app/data/logs/daemon.out.log
+/opt/osint/data/web/logs/web.out.log
+/opt/osint/data/web/logs/web.err.log
+{
+    daily
+    maxsize 100M
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+    su root root
+}

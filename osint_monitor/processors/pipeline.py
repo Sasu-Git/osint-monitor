@@ -358,16 +358,45 @@ def run_collection_for_tier(session: Session, tier: str) -> list[RawItemModel]:
         logger.info(f"No collectors for tier '{tier}'")
         return []
 
-    from concurrent.futures import ThreadPoolExecutor, as_completed
+    from concurrent.futures import ThreadPoolExecutor, TimeoutError as _FutureTimeout, as_completed
 
     all_items: list[RawItemModel] = []
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        futures = {pool.submit(_run_single_collector, c): c for c in collectors}
-        for future in as_completed(futures):
+    deadline = collection_deadline_seconds(tier)
+    pool = ThreadPoolExecutor(max_workers=8, thread_name_prefix=f"collect-{tier}")
+    futures = {pool.submit(_run_single_collector, c): c for c in collectors}
+    try:
+        for future in as_completed(futures, timeout=deadline):
             all_items.extend(future.result())
+    except _FutureTimeout:
+        # A collector that ignores its own timeouts must not hold the tier: abandon it (its thread may
+        # linger until the call returns), record it as failed, and continue with what was collected.
+        stragglers = [futures[f] for f in futures if not f.done()]
+        _record_abandoned(stragglers, tier, deadline)
+    finally:
+        pool.shutdown(wait=False, cancel_futures=True)
 
     logger.info(f"[{tier}] Collected {len(all_items)} items from {len(collectors)} sources")
     return all_items
+
+
+def collection_deadline_seconds(tier: str) -> float:
+    """Wall-clock limit for one tier's collection phase: the tier's own interval (a run never holds its
+    next tick), unless ``tiers.collection_deadline_seconds`` sets one for the tier."""
+    tiers = load_sources_config().tiers
+    explicit = (getattr(tiers, "collection_deadline_seconds", None) or {}).get(tier)
+    return float(explicit or getattr(tiers, f"{tier}_interval_seconds", 600))
+
+
+def _record_abandoned(stragglers: list, tier: str, deadline: float) -> None:
+    from osint_monitor.collectors import status as collector_status
+    for c in stragglers:
+        msg = f"abandoned: still running after the {tier} tier collection deadline ({deadline:.0f}s)"
+        logger.error("Collector %s %s", c.name, msg)
+        entry = collector_status.record(
+            c.name, 0, [], msg, deadline, key=getattr(c, "health_key", None) or c.name,
+            collector_type=type(c).__name__, source_type=getattr(c, "source_type", None), tier=tier,
+            endpoint=getattr(c, "url", None), http_status=None, fallback_used=bool(getattr(c, "fallback_used", False)))
+        collector_status.log_run(entry)
 
 
 def process_new_items(session: Session, raw_items: list[RawItemModel]) -> dict:

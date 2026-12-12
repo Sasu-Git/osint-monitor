@@ -52,6 +52,29 @@ def development_growth(conn, pre: dict, since: datetime) -> tuple[int, int]:
     return fresh, backlog
 
 
+def tier_cadence(conn, since: datetime, now: datetime | None = None) -> list[tuple[str, bool, str]]:
+    """Per tier: runs, new items, and the longest silence between run starts (and since the last start).
+    A tier whose longest silence exceeds the scheduler's gap rule (GAP_FACTOR x interval, at least GAP_MIN_SECONDS)
+    FAILS: total run counts hide a dead
+    tier (2026-11-23: warm hung 15 days while hot kept the total normal)."""
+    from osint_monitor.core.config import load_sources_config
+    from osint_monitor.core.scheduler import GAP_FACTOR, GAP_MIN_SECONDS
+    tiers_cfg = load_sources_config().tiers
+    now = now or datetime.utcnow()
+    out = []
+    for tier in ("hot", "warm", "cold"):
+        interval = getattr(tiers_cfg, f"{tier}_interval_seconds")
+        rows = conn.execute("SELECT started_at, COALESCE(items_new, 0) FROM pipeline_runs WHERE tier = ? "
+                            "AND started_at >= ? ORDER BY started_at", (tier, since.isoformat(sep=" "))).fetchall()
+        starts = [since] + [datetime.fromisoformat(str(r[0])) for r in rows] + [now]
+        gap = max((b - a).total_seconds() for a, b in zip(starts, starts[1:]))
+        limit = max(GAP_FACTOR * interval, GAP_MIN_SECONDS)
+        out.append((f"{tier} tier keeps its cadence", gap <= limit,
+                    f"{len(rows)} runs, {sum(r[1] for r in rows)} new items, longest silence {gap / 60:.0f} min "
+                    f"(limit {limit / 60:.0f} min)"))
+    return out
+
+
 def runtime_checks(conn, pre: dict, since: datetime, logs_dir: Path | None, max_new_situations: int,
                    explosion_factor: float) -> list[dict]:
     out = []
@@ -75,6 +98,8 @@ def runtime_checks(conn, pre: dict, since: datetime, logs_dir: Path | None, max_
         empty = [r[0][:8] for r in owed if not json.loads(r[5] or "{}")]
         check("finished runs with new items record stage statuses", not empty,
               f"{len(empty)} of {len(owed)} without stages ({len(finished) - len(owed)} no-op runs exempt)")
+        for name, ok, detail in tier_cadence(conn, since):
+            check(name, ok, detail)
         failed = [(r[1], r[2]) for r in runs if r[2] == "failed"]
         check("no failed pipeline runs", not failed, f"{len(failed)} failed: {failed[:5]}", warn=True)
     new_items = conn.execute("SELECT COUNT(*), SUM(ingested_run_id IS NULL) FROM raw_items WHERE id > ?",

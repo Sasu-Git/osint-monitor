@@ -84,3 +84,10 @@ Same code `6d6e7c8`, same database snapshot (sha256 `662a4d46…`), laptop (Wind
 - entities for 300 items (1,110 entities across en, it and es): identical;
 - embeddings: maximum difference 1.4e-7, floating point;
 - clustering: 0 of 44,850 item pairs change side of the 0.45, 0.50 or 0.53 cosine cutoffs.
+
+## Log rotation
+
+`osint-logrotate` -> `/etc/logrotate.d/osint` (root:root, 0644). Rotates the systemd-appended stdout/stderr logs
+daily or at 100 MB, keeps 14 compressed generations, `copytruncate` (systemd holds the descriptor). Check with
+`sudo logrotate -d /etc/logrotate.d/osint`. The daemon's own `daemon.log*` rotate in-process.
+
