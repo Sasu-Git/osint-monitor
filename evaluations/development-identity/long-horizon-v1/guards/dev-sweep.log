@@ -1,0 +1,58 @@
+--guard guards/g1_centroid.py --param tau=0.50
+g1_centroid development params {'tau': 0.5} | over-merge 38 / 53 0.717 | over-split 3 / 21 0.143 | sens om 14 / 23 0.609 os 9 / 51 | detached 56 | devs cut 10 / 51
+--guard guards/g1_centroid.py --param tau=0.60
+g1_centroid development params {'tau': 0.6} | over-merge 21 / 53 0.396 | over-split 8 / 21 0.381 | sens om 6 / 23 0.261 os 23 / 51 | detached 296 | devs cut 14 / 51
+--guard guards/g2_gap.py --param gap_h=18
+g2_gap development params {'gap_h': 18.0} | over-merge 11 / 53 0.208 | over-split 8 / 21 0.381 | sens om 4 / 23 0.174 os 31 / 51 | detached 59 | devs cut 17 / 51
+--guard guards/g2_gap.py --param gap_h=30
+g2_gap development params {'gap_h': 30.0} | over-merge 41 / 53 0.774 | over-split 3 / 21 0.143 | sens om 17 / 23 0.739 os 9 / 51 | detached 14 | devs cut 3 / 51
+--guard guards/g2_gap.py --param gap_h=36
+g2_gap development params {'gap_h': 36.0} | over-merge 41 / 53 0.774 | over-split 2 / 21 0.095 | sens om 17 / 23 0.739 os 8 / 51 | detached 11 | devs cut 2 / 51
+--guard guards/g3_founder_entity.py --param tau=0.50
+g3_founder_entity development params {'tau': 0.5} | over-merge 26 / 53 0.491 | over-split 7 / 21 0.333 | sens om 11 / 23 0.478 os 22 / 51 | detached 215 | devs cut 19 / 51
+--guard guards/g3_founder_entity.py --param tau=0.60
+g3_founder_entity development params {'tau': 0.6} | over-merge 9 / 53 0.17 | over-split 9 / 21 0.429 | sens om 5 / 23 0.217 os 35 / 51 | detached 443 | devs cut 20 / 51
+--guard guards/g4_age_cap.py --param tau=0.40 --param max_age_h=72
+g4_age_cap development params {'tau': 0.4, 'max_age_h': 72.0} | over-merge 23 / 53 0.434 | over-split 5 / 21 0.238 | sens om 12 / 23 0.522 os 24 / 51 | detached 38 | devs cut 19 / 51
+--guard guards/g4_age_cap.py --param tau=0.45 --param max_age_h=72
+g4_age_cap development params {'tau': 0.45, 'max_age_h': 72.0} | over-merge 22 / 53 0.415 | over-split 5 / 21 0.238 | sens om 12 / 23 0.522 os 25 / 51 | detached 71 | devs cut 19 / 51
+--guard guards/g4_age_cap.py --param tau=0.50 --param max_age_h=72
+g4_age_cap development params {'tau': 0.5, 'max_age_h': 72.0} | over-merge 18 / 53 0.34 | over-split 6 / 21 0.286 | sens om 10 / 23 0.435 os 28 / 51 | detached 110 | devs cut 19 / 51
+--guard guards/g4_age_cap.py --param tau=0.40 --param max_age_h=120
+g4_age_cap development params {'tau': 0.4, 'max_age_h': 120.0} | over-merge 32 / 53 0.604 | over-split 2 / 21 0.095 | sens om 13 / 23 0.565 os 13 / 51 | detached 26 | devs cut 9 / 51
+--guard guards/g4_age_cap.py --param tau=0.45 --param max_age_h=120
+g4_age_cap development params {'tau': 0.45, 'max_age_h': 120.0} | over-merge 31 / 53 0.585 | over-split 2 / 21 0.095 | sens om 13 / 23 0.565 os 14 / 51 | detached 51 | devs cut 10 / 51
+--guard guards/g4_age_cap.py --param tau=0.50 --param max_age_h=120
+g4_age_cap development params {'tau': 0.5, 'max_age_h': 120.0} | over-merge 27 / 53 0.509 | over-split 4 / 21 0.19 | sens om 11 / 23 0.478 os 18 / 51 | detached 84 | devs cut 12 / 51
+--guard guards/g4_age_cap.py --param tau=0.35 --param max_age_h=96
+g4_age_cap development params {'tau': 0.35, 'max_age_h': 96.0} | over-merge 32 / 53 0.604 | over-split 1 / 21 0.048 | sens om 14 / 23 0.609 os 13 / 51 | detached 11 | devs cut 13 / 51
+--guard guards/g4_age_cap.py --param tau=0.40 --param max_age_h=96
+g4_age_cap development params {'tau': 0.4, 'max_age_h': 96.0} | over-merge 28 / 53 0.528 | over-split 3 / 21 0.143 | sens om 12 / 23 0.522 os 17 / 51 | detached 25 | devs cut 14 / 51
+--guard guards/g4_age_cap.py --param tau=0.50 --param max_age_h=96
+g4_age_cap development params {'tau': 0.5, 'max_age_h': 96.0} | over-merge 23 / 53 0.434 | over-split 4 / 21 0.19 | sens om 10 / 23 0.435 os 21 / 51 | detached 72 | devs cut 16 / 51
+--guard guards/null_guard.py
+null development params file defaults | over-merge 53 / 53 1.0 | over-split 0 / 21 0.0 | sens om 23 / 23 1.0 os 0 / 51 | detached 0 | devs cut 0 / 51
+--guard guards/g1_centroid.py --param tau=0.45
+g1_centroid development params {'tau': 0.45} | over-merge 42 / 53 0.792 | over-split 1 / 21 0.048 | sens om 16 / 23 0.696 os 5 / 51 | detached 27 | devs cut 7 / 51
+--guard guards/g1_centroid.py --param tau=0.55
+g1_centroid development params {'tau': 0.55} | over-merge 31 / 53 0.585 | over-split 7 / 21 0.333 | sens om 11 / 23 0.478 os 17 / 51 | detached 133 | devs cut 13 / 51
+--guard guards/g1_centroid.py --param tau=0.65
+g1_centroid development params {'tau': 0.65} | over-merge 10 / 53 0.189 | over-split 10 / 21 0.476 | sens om 4 / 23 0.174 os 34 / 51 | detached 547 | devs cut 20 / 51
+--guard guards/g1_centroid.py --param tau=0.75
+g1_centroid development params {'tau': 0.75} | over-merge 4 / 53 0.075 | over-split 19 / 21 0.905 | sens om 1 / 23 0.043 os 46 / 51 | detached 1431 | devs cut 17 / 51
+--guard guards/g2_gap.py --param gap_h=12
+g2_gap development params {'gap_h': 12.0} | over-merge 3 / 53 0.057 | over-split 16 / 21 0.762 | sens om 1 / 23 0.043 os 44 / 51 | detached 113 | devs cut 26 / 51
+--guard guards/g2_gap.py --param gap_h=24
+g2_gap development params {'gap_h': 24.0} | over-merge 27 / 53 0.509 | over-split 5 / 21 0.238 | sens om 12 / 23 0.522 os 20 / 51 | detached 29 | devs cut 7 / 51
+--guard guards/g2_gap.py --param gap_h=48
+g2_gap development params {'gap_h': 48.0} | over-merge 53 / 53 1.0 | over-split 0 / 21 0.0 | sens om 23 / 23 1.0 os 0 / 51 | detached 0 | devs cut 0 / 51
+--guard guards/g3_founder_entity.py --param tau=0.45
+g3_founder_entity development params {'tau': 0.45} | over-merge 32 / 53 0.604 | over-split 7 / 21 0.333 | sens om 13 / 23 0.565 os 18 / 51 | detached 176 | devs cut 18 / 51
+--guard guards/g3_founder_entity.py --param tau=0.55
+g3_founder_entity development params {'tau': 0.55} | over-merge 19 / 53 0.358 | over-split 7 / 21 0.333 | sens om 9 / 23 0.391 os 27 / 51 | detached 309 | devs cut 18 / 51
+--guard guards/g3_founder_entity.py --param tau=0.65
+g3_founder_entity development params {'tau': 0.65} | over-merge 6 / 53 0.113 | over-split 11 / 21 0.524 | sens om 4 / 23 0.174 os 39 / 51 | detached 703 | devs cut 21 / 51
+--guard guards/g4_age_cap.py --param tau=0.45 --param max_age_h=48
+g4_age_cap development params {'tau': 0.45, 'max_age_h': 48.0} | over-merge 9 / 53 0.17 | over-split 10 / 21 0.476 | sens om 4 / 23 0.174 os 35 / 51 | detached 82 | devs cut 23 / 51
+--guard guards/g4_age_cap.py --param tau=0.55 --param max_age_h=48
+g4_age_cap development params {'tau': 0.55, 'max_age_h': 48.0} | over-merge 4 / 53 0.075 | over-split 12 / 21 0.571 | sens om 1 / 23 0.043 os 39 / 51 | detached 271 | devs cut 21 / 51

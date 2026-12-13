@@ -1,0 +1,771 @@
+{
+ "guard": "g4_age_cap",
+ "guard_file": "g4_age_cap.py",
+ "guard_sha256": "9abfbb8327a7d1e352db3cfc5745dbf4bb0cf0d72d0ef73b3cb1433d257bcda5",
+ "params": "file defaults",
+ "split": "development",
+ "n_cases": 74,
+ "snapshot_sha256": "7463859a4f3537eb29447a755f252dbebc80cc01a1d855739c57b10489964c3c",
+ "thresholds_sha256": "e0183412dffd93b40399b49e4d364d20181f1aa622aa07cf05b45417473ae58b",
+ "thresholds": {
+  "over_merge_max": 0.5,
+  "over_split_max_count": 2,
+  "over_split_of": 18,
+  "over_split_rate_if_other_n": 0.111,
+  "sha256": "e0183412dffd93b40399b49e4d364d20181f1aa622aa07cf05b45417473ae58b"
+ },
+ "frozen_input_sha256": {
+  "SPEC.md": "3c1e00fb118b0274f9261292270acec86240d44bb07676326edee5e1a7488778",
+  "SAMPLE.md": "37cd7ae551117b1b7b7152121123f0ab6284362795a55251506f16f5a9fef272",
+  "build_sample.py": "e6c686ec0cf1b9660e15d8ed643ad218066f8e436c61e0ee33c60396faea0eb9",
+  "label_server.py": "e9c7719bbdd45ef195dfbe362b7ba7ff00307e4f6e38e5eb48ff94501c48e8fe",
+  "cases.json": "c1d41fe7fc2361817b460bb1172d154803ed9788f5dbaf0367b1c1c43cf338fb",
+  "key.json": "ba1f0bc4c444b588c417bf3608f2e387b6e5068a2c2be9a89610e1cb84980981",
+  "split.json": "20d34a6da64b012428f6b92bf8a5e16c9ff09678741d8402021e104f87fa8710",
+  "manifest.json": "c29a2023b4a9d0107ca0cb28fe45ba2d73cff9e10cae88855060625637959c07"
+ },
+ "self_test_pass": true,
+ "detached_items": 41,
+ "developments_replayed": 51,
+ "developments_cut": 14,
+ "kept_together": 45,
+ "results": {
+  "primary_first_answer|strict": {
+   "n_scored": 74,
+   "n_same": 21,
+   "n_not_same": 53,
+   "over_merge": {
+    "k": 27,
+    "n": 53,
+    "rate": 0.509,
+    "wilson95": [
+     0.379,
+     0.639
+    ]
+   },
+   "over_split": {
+    "k": 3,
+    "n": 21,
+    "rate": 0.143,
+    "wilson95": [
+     0.05,
+     0.346
+    ]
+   },
+   "balanced_error": 0.326,
+   "dev_contamination": {
+    "k": 23,
+    "n": 51,
+    "rate": 0.451,
+    "wilson95": [
+     0.323,
+     0.586
+    ]
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 5,
+      "n": 6,
+      "rate": 0.833,
+      "wilson95": [
+       0.436,
+       0.97
+      ]
+     },
+     "over_split": {
+      "k": 1,
+      "n": 9,
+      "rate": 0.111,
+      "wilson95": [
+       0.02,
+       0.435
+      ]
+     }
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 22,
+      "n": 36,
+      "rate": 0.611,
+      "wilson95": [
+       0.449,
+       0.752
+      ]
+     },
+     "over_split": {
+      "k": 1,
+      "n": 11,
+      "rate": 0.091,
+      "wilson95": [
+       0.016,
+       0.377
+      ]
+     }
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       0,
+       0.278
+      ]
+     },
+     "over_split": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1
+      ]
+     }
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0,
+       0.793
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     }
+    }
+   },
+   "bars_info_only_development": {
+    "over_merge_ok": false,
+    "over_split_ok": false,
+    "both": false
+   }
+  },
+  "primary_first_answer|sens": {
+   "n_scored": 74,
+   "n_same": 51,
+   "n_not_same": 23,
+   "over_merge": {
+    "k": 12,
+    "n": 23,
+    "rate": 0.522,
+    "wilson95": [
+     0.33,
+     0.708
+    ]
+   },
+   "over_split": {
+    "k": 18,
+    "n": 51,
+    "rate": 0.353,
+    "wilson95": [
+     0.236,
+     0.49
+    ]
+   },
+   "balanced_error": 0.438,
+   "dev_contamination": {
+    "k": 10,
+    "n": 51,
+    "rate": 0.196,
+    "wilson95": [
+     0.11,
+     0.325
+    ]
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1
+      ]
+     },
+     "over_split": {
+      "k": 2,
+      "n": 13,
+      "rate": 0.154,
+      "wilson95": [
+       0.043,
+       0.422
+      ]
+     }
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 10,
+      "n": 17,
+      "rate": 0.588,
+      "wilson95": [
+       0.36,
+       0.784
+      ]
+     },
+     "over_split": {
+      "k": 8,
+      "n": 30,
+      "rate": 0.267,
+      "wilson95": [
+       0.142,
+       0.444
+      ]
+     }
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0,
+       0.562
+      ]
+     },
+     "over_split": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+       0.676,
+       1
+      ]
+     }
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0,
+       0.793
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     }
+    }
+   }
+  },
+  "secondary_final|strict": {
+   "n_scored": 74,
+   "n_same": 21,
+   "n_not_same": 53,
+   "over_merge": {
+    "k": 27,
+    "n": 53,
+    "rate": 0.509,
+    "wilson95": [
+     0.379,
+     0.639
+    ]
+   },
+   "over_split": {
+    "k": 3,
+    "n": 21,
+    "rate": 0.143,
+    "wilson95": [
+     0.05,
+     0.346
+    ]
+   },
+   "balanced_error": 0.326,
+   "dev_contamination": {
+    "k": 23,
+    "n": 51,
+    "rate": 0.451,
+    "wilson95": [
+     0.323,
+     0.586
+    ]
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 5,
+      "n": 6,
+      "rate": 0.833,
+      "wilson95": [
+       0.436,
+       0.97
+      ]
+     },
+     "over_split": {
+      "k": 1,
+      "n": 9,
+      "rate": 0.111,
+      "wilson95": [
+       0.02,
+       0.435
+      ]
+     }
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 22,
+      "n": 36,
+      "rate": 0.611,
+      "wilson95": [
+       0.449,
+       0.752
+      ]
+     },
+     "over_split": {
+      "k": 1,
+      "n": 11,
+      "rate": 0.091,
+      "wilson95": [
+       0.016,
+       0.377
+      ]
+     }
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       0,
+       0.278
+      ]
+     },
+     "over_split": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1
+      ]
+     }
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0,
+       0.793
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     }
+    }
+   }
+  },
+  "secondary_final|sens": {
+   "n_scored": 74,
+   "n_same": 51,
+   "n_not_same": 23,
+   "over_merge": {
+    "k": 12,
+    "n": 23,
+    "rate": 0.522,
+    "wilson95": [
+     0.33,
+     0.708
+    ]
+   },
+   "over_split": {
+    "k": 18,
+    "n": 51,
+    "rate": 0.353,
+    "wilson95": [
+     0.236,
+     0.49
+    ]
+   },
+   "balanced_error": 0.438,
+   "dev_contamination": {
+    "k": 10,
+    "n": 51,
+    "rate": 0.196,
+    "wilson95": [
+     0.11,
+     0.325
+    ]
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1
+      ]
+     },
+     "over_split": {
+      "k": 2,
+      "n": 13,
+      "rate": 0.154,
+      "wilson95": [
+       0.043,
+       0.422
+      ]
+     }
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 10,
+      "n": 17,
+      "rate": 0.588,
+      "wilson95": [
+       0.36,
+       0.784
+      ]
+     },
+     "over_split": {
+      "k": 8,
+      "n": 30,
+      "rate": 0.267,
+      "wilson95": [
+       0.142,
+       0.444
+      ]
+     }
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0,
+       0.562
+      ]
+     },
+     "over_split": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+       0.676,
+       1
+      ]
+     }
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0,
+       0.793
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     }
+    }
+   }
+  }
+ },
+ "confusion_primary_strict": {
+  "gold_same": {
+   "kept": 18,
+   "separated": 3
+  },
+  "gold_different_episode": {
+   "kept": 27,
+   "separated": 26
+  },
+  "cannot_tell_excluded": 0
+ },
+ "failures_development": [
+  {
+   "case": "LH015",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 1387,
+   "a": "Lawyer dismisses rumours of Malaysia\u2019s Najib settling US$12.3 million ",
+   "b": "Malaysia\u2019s king warns against challenging Najib\u2019s house arrest"
+  },
+  {
+   "case": "LH019",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 2002,
+   "a": "Claude-maker Anthropic poised for $1.4tn stock market debut",
+   "b": "Anthropic shares fall a day after blockbuster opening"
+  },
+  {
+   "case": "LH020",
+   "gold": "SAME_EPISODE",
+   "system": "separated",
+   "band": "G2_2d_7d",
+   "dev": 441,
+   "a": "El Papa ser\u00e1 ingresado el martes para la extirpaci\u00f3n de un n\u00f3dulo pulm",
+   "b": "Los riesgos del viaje del papa Le\u00f3n XIV: los vuelos, la altitud y la e"
+  },
+  {
+   "case": "LH021",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 2084,
+   "a": "Denmark expels Russian diplomat over plot to kill Ukraine rapper",
+   "b": "Denmark Says Russian Spies Hired Gangsters To Kill A US-Ukrainian Rapp"
+  },
+  {
+   "case": "LH022",
+   "gold": "SAME_EPISODE",
+   "system": "separated",
+   "band": "G3_7d_21d",
+   "dev": 441,
+   "a": "El Papa ser\u00e1 ingresado el martes para la extirpaci\u00f3n de un n\u00f3dulo pulm",
+   "b": "Buenas se\u00f1ales de Le\u00f3n XIV: retom\u00f3 las audiencias y pase\u00f3 en el papam\u00f3"
+  },
+  {
+   "case": "LH026",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 1842,
+   "a": "Music legends induction into Hall of Fame axed after defending Russell",
+   "b": "Russell Brand investigated over \u2018appalling\u2019 message from jail, Downing"
+  },
+  {
+   "case": "LH027",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 639,
+   "a": "Francia vuelve a permitir el uso de granadas aturdidoras de cara a las",
+   "b": "\ud83d\udd34 En directo: Macron se dirige a los franceses tras los disturbios y s"
+  },
+  {
+   "case": "LH034",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 1322,
+   "a": "2\u00bd years\u2019 jail for Hong Kong district councillor who had sex with 13-y",
+   "b": "Hong Kong activist Joshua Wong sentenced to 10 years in prison"
+  },
+  {
+   "case": "LH044",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 710,
+   "a": "Trump administration recognises significance of India as a strategic p",
+   "b": "Rubio lands in India for trade diplomacy"
+  },
+  {
+   "case": "LH052",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 515,
+   "a": "Colombia, governo De la Espriella chiede di escludere la riforma rural",
+   "b": "Colombia vive su primer paro nacional contra De la Espriella en medio "
+  },
+  {
+   "case": "LH062",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 692,
+   "a": "The kingmakers who could determine Israel\u2019s election",
+   "b": "Arab News | Netanyahu pushes small right-wing parties to quit election"
+  },
+  {
+   "case": "LH067",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 1763,
+   "a": "Israeli army arrests 10 Palestinians in raids across occupied West Ban",
+   "b": "Arab News | Palestinian families self-demolish homes in East Jerusalem"
+  },
+  {
+   "case": "LH075",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 397,
+   "a": "\u2018These attacks must cease immediately\u2019: Guterres condemns deadly Houth",
+   "b": "Iran war live: Saudi coalition hits Houthi sites; Aramco office hit in"
+  },
+  {
+   "case": "LH079",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 703,
+   "a": "\u2018Hybrid warfare\u2019: Taiwan drives away 16 Chinese ships",
+   "b": "PLA navy followed US vessel on patrol in South China Sea hotspot, Beij"
+  },
+  {
+   "case": "LH088",
+   "gold": "SAME_EPISODE",
+   "system": "separated",
+   "band": "G1_6h_48h",
+   "dev": 1363,
+   "a": "Los Angeles elegge una socialista come sindaco, Raman batte Bass",
+   "b": "India-born leftist Nithya Raman beats incumbent Karen Bass to become L"
+  },
+  {
+   "case": "LH090",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G1_6h_48h",
+   "dev": 99,
+   "a": "Russian drone crashes into Kyiv playground without exploding",
+   "b": "Why Japan is looking to Ukraine\u2019s front lines to overhaul its defences"
+  },
+  {
+   "case": "LH094",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 136,
+   "a": "Malaysia repatriates 1,500 Myanmar nationals despite UN risk warnings",
+   "b": "Myanmar leader lands in Malaysia for migrant return talks"
+  },
+  {
+   "case": "LH095",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 155,
+   "a": "El Gobierno de Yemen anuncia una ofensiva para recuperar los territori",
+   "b": "Los hut\u00edes de Yemen amenazan a las compa\u00f1\u00edas a\u00e9reas para que dejen de "
+  },
+  {
+   "case": "LH098",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G1_6h_48h",
+   "dev": 1301,
+   "a": "Danish students join European wave of youth strikes over education cut",
+   "b": "Europe's crisis of discontent: Student and cost-of-living protests spr"
+  },
+  {
+   "case": "LH114",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G1_6h_48h",
+   "dev": 1765,
+   "a": "Italy fines Meta $880m over photo privacy",
+   "b": "Meta plans appeal after Italian privacy authority hits it with \u20ac805 mn"
+  },
+  {
+   "case": "LH116",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 983,
+   "a": "EU support for Ukraine: Council mobilises \u20ac4.9 billion under the Europ",
+   "b": "Kremlin says European countries not included in next Ukraine talks"
+  },
+  {
+   "case": "LH120",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G1_6h_48h",
+   "dev": 1670,
+   "a": "End to tyranny: DR Congo president Tshisekedi opens way for third term",
+   "b": "Congolese president signs contested referendum law amid fears over thi"
+  },
+  {
+   "case": "LH127",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 983,
+   "a": "EU support for Ukraine: Council mobilises \u20ac4.9 billion under the Europ",
+   "b": "Next aid package for Ukraine nearly ready says Tajani"
+  },
+  {
+   "case": "LH128",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 542,
+   "a": "Inside Katie Zacharia's very brief White House briefing",
+   "b": "Trump press secretary Katie Zacharia never passed bar exam, wrongly cl"
+  },
+  {
+   "case": "LH132",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G1_6h_48h",
+   "dev": 1856,
+   "a": "Funding cuts raise risks of trafficking and exploitation for refugee c",
+   "b": "Kidnap, child marriage and poverty: Why millions of Nigerian children "
+  },
+  {
+   "case": "LH133",
+   "gold": "RECURRING_SEPARATE_OCCURRENCE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 1763,
+   "a": "Israeli army arrests 10 Palestinians in raids across occupied West Ban",
+   "b": "IDF demolishes terrorists home over West Bank rocket launch attempt"
+  },
+  {
+   "case": "LH138",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 692,
+   "a": "The kingmakers who could determine Israel\u2019s election",
+   "b": "Far from fringe: How Israel\u2019s mainstream parties vote with the far rig"
+  },
+  {
+   "case": "LH140",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 1322,
+   "a": "2\u00bd years\u2019 jail for Hong Kong district councillor who had sex with 13-y",
+   "b": "Hong Kong activist Joshua Wong gets 10 more years in jail for foreign "
+  },
+  {
+   "case": "LH143",
+   "gold": "DIFFERENT",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 974,
+   "a": "Drone warfare is evolving faster than armies can adapt: experts",
+   "b": "A more flexible way to defend maneuver forces from drones that doesn\u2019t"
+  },
+  {
+   "case": "LH154",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "kept",
+   "band": "G2_2d_7d",
+   "dev": 1184,
+   "a": "Herzog: 'Mercoled\u00ec i dati ufficiali del voto, poi al via le consultazi",
+   "b": "Los partidos jud\u00edos de oposici\u00f3n en Israel cierran filas en torno a Ei"
+  }
+ ],
+ "gating": "none on development (information only)"
+}
