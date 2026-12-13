@@ -59,10 +59,14 @@ SCHEMA = {
 }
 
 
+def _line(label: str, desc: str) -> str:
+    """`label: description` with the exact enum token as label; description = text after the first colon of taxonomy.py."""
+    return f"- {label}: {desc.split(': ', 1)[1]}"
+
+
 def _taxonomy_block() -> str:
-    lines = [f"- {DESCRIPTIONS[t]}" for t in TAXONOMY_TYPES]
-    lines.append(f"- {DESCRIPTIONS['out_of_scope']}")
-    lines += [f"- {v}" for v in EXTRA.values()]
+    lines = [_line(t, DESCRIPTIONS[t]) for t in TAXONOMY_TYPES + ["out_of_scope"]]
+    lines += [_line(k, v) for k, v in EXTRA.items()]
     return "\n".join(lines)
 
 
