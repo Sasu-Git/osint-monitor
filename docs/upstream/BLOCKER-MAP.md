@@ -1,5 +1,7 @@
 # Upstream blocker map (2026-11-14)
 
+> **Superseded for planning on 2026-12-13** by [RESCOPE-20261213-v2.md](RESCOPE-20261213-v2.md). Kept as the historical record of the 2026-11-14 blocker analysis; no content removed.
+
 Evidence:
 - the 2026-11-02 snapshot (1,198 Developments);
 - the v2 chronological replay on the 126 diagnostic cases (`feat/situation-membership-v2-candidate` `4f4f85d`);

@@ -9,6 +9,40 @@ Autonomous geopolitical intelligence collection and analysis platform.
 - **Clusters** related reports into discrete events using HDBSCAN over sentence embeddings, deduplicates across sources, and tracks narrative propagation over time.
 - **Produces** structured intelligence assessments including daily briefings, Admiralty-scored corroboration matrices, Analysis of Competing Hypotheses (ACH), Indicators and Warnings (I&W) evaluations, and STIX 2.1 exports.
 
+## Project status (2026-12-13): re-scope
+
+The product direction was re-scoped on 2026-12-13. The current plan is
+[docs/upstream/RESCOPE-20261213-v2.md](docs/upstream/RESCOPE-20261213-v2.md), with owner decisions O1-O9 in its section 7
+and the history in [docs/upstream/DECISIONS.md](docs/upstream/DECISIONS.md).
+
+**Goal:** find developments automatically and surface them in three lanes:
+- **main update:** what changed and why it matters;
+- **notable events;**
+- **awaiting corroboration.**
+
+Each update leads with the latest change and gives enough backstory to explain it. A deep dive into the history is
+available.
+
+**How evidence is organized:** occurrence -> storyline -> situation. Links are evidence-backed and reviewable; pairs
+without direct evidence stay pending.
+
+**Corroboration:**
+- 2 independent evidence lineages by default.
+- 3 when a logged high-consequence or dispute trigger fires.
+
+**Unchanged:**
+- collection;
+- the VM daemon;
+- the evidence layer;
+- the frozen evaluation sets.
+
+**Frozen:**
+- open-ended clustering, guard, Situation-membership and topic-classifier tuning;
+- event-type output, which is kept only as an uncertain hint.
+
+**Status:** design only. No code, schema or deployment change follows from the re-scope without separate owner
+approval. Sections below describe the system as built.
+
 ## Quick Start
 
 One environment (`.venv`) for runtime and tests. SQLite, no other services.

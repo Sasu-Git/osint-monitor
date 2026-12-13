@@ -417,3 +417,36 @@ checks apply.
     those outputs and clears agreed holdout criteria.
 - **Found:** no archived predictions exist. `reports/` is absent from the repo, and the 11-23 VM snapshot holds 0
   `briefings` rows (the scheduled briefing job has no API key on the VM). Scoring starts from a new ledger.
+
+
+---
+
+## Rescope direction supersession (2026-12-13)
+
+The watchlists-first rescope direction is superseded by [RESCOPE-20261213-v2.md](RESCOPE-20261213-v2.md). Prior decisions and evaluation records remain intact. This pointer does not alter production behavior or authorize implementation.
+
+---
+
+## Owner rulings, 2026-12-13 (third round): re-scope v2 decisions O1-O9
+
+Current direction: [RESCOPE-20261213-v2.md](RESCOPE-20261213-v2.md), section 7. Design direction only; no code, schema,
+migration or deployment is authorized.
+
+| | Ruling | Read-only evidence behind it |
+|---|---|---|
+| O1 | (b) claim-level lineages, structured independence basis, collapse of official statements, headline-copy check | Events already count origins (`provenance/confidence.py:28-96`). Claims count outlets (`corroboration.py:418-452`). On the snapshot, collapse moves 9/937 CONFIRMED to PROBABLE (1.0%), and 40/533 claim groups fail; proxy precision 11/14 |
+| O2 | stated event time plus supporting passage; flagged interval fallback; fix the ACLED conflation | No event-time field. `occurred_at` is filled from `first_reported_at` (`development.py:138`). ACLED writes `event_date` to `published_at` (`structured.py:183-197`) |
+| O3 | (b) new Occurrence records referencing items; Developments kept as legacy | Developments are edited in place and never split (`development_identity.py:23`); 69% mix episodes. The 148 duplicate memberships are legacy rows from 09-25 to 10-01 (no `added_at`) |
+| O4 | C hybrid: mechanical candidates with evidence passages, a judge confirms, pending otherwise | All current link signals test only "same occurrence" (`development_segmentation.py:119-155`). Phase 3 explicit-only produced 0 runtime positives. The owner's boundary is not lexical (LH088 vs LH151) |
+| O5 | links-first history; retrieval as a flagged supplement; reviewed examples | The briefing looks back 24 h only (`briefing.py:46-80`). `find_historical_parallels` has no callers |
+| O6 | per-edge-type evaluation; pending reported separately; new cross-Development frozen sample; candidate recall separate from confirmed precision; numeric bars later | Option A is binary, within one Development (`lhid SPEC.md` sections 3-6). Development split: RECURRING n=3 |
+| O7 | 2 lineages by default, 3 on triggers T1-T7, each logged. T1 = Fed, ECB, World Bank, IMF. T3 = >= 25 deaths. T6 hint raise-only. T7 credible dispute; the owner may flag it manually | No trigger support exists in code (grep). The verb-based DISPUTED flag counts outlets (`stance.py:42`, `corroboration.py:322-341`) |
+| O8 | B: the model proposes, the owner confirms, verdicts append-only, no automatic confirmation until review examples show reliability | Ranking is fully automatic (`ranking/policy.py:80-120`). No runtime override exists. The evaluation tools already keep an append-only first-answer audit |
+| O9 | (a) append-only version rows with `supersedes` | Only `alerts.superseded_by_id` exists. Claims, classification, summary and rank are all overwritten. Schema head is m006 |
+
+- **Owner wording:** "approve, add every recommended, 25 threshold". Recorded as: T1-T7 approved; every outstanding
+  recommendation (O2, O5, O6, O9 and IMF in T1) adopted; T3 = 25 deaths.
+- **Later rulings needed:** numeric linker bars (after the candidate-recall run); more T1 central banks; hosting for
+  the judge step.
+- **Superseded:** the watchlists-first draft (`RESCOPE-20261213.md`) and `BLOCKER-MAP.md` (2026-11-14) are kept as
+  history.
