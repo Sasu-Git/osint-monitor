@@ -1,0 +1,2150 @@
+{
+ "n_development": 52,
+ "bands": {
+  "high_min": 1.4131937619205575,
+  "medium_min": 1.4131937619205575
+ },
+ "calibration_sha256": "e71a4f8ec7c9ffc06fa63c99ebad803d119579c1e0147d0b9dae965de233da1b",
+ "model_id": "topic-t4a-zeroshot-title-v1",
+ "features_hash": "c25efee60bfcd4bd56edb9ee770c8e80281e8369b41d37c42ce7cabaf658a89c",
+ "per_basis": {
+  "primary": {
+   "high_only": {
+    "n": 52,
+    "emitted": 0,
+    "correct": 0,
+    "correct_containment_aware": 0,
+    "coverage": 0.0,
+    "abstention": 1.0,
+    "precision": null,
+    "precision_containment_aware": null,
+    "recall": 0.0,
+    "n_recall_base": 48,
+    "ci": {
+     "level": 0.95,
+     "n_boot": 2000,
+     "seed": 20261127,
+     "intervals": {
+      "precision": null,
+      "recall": {
+       "lo": 0.0,
+       "hi": 0.0,
+       "n_valid_draws": 2000
+      },
+      "coverage": {
+       "lo": 0.0,
+       "hi": 0.0,
+       "n_valid_draws": 2000
+      }
+     }
+    },
+    "per_class": {
+     "arms_transfer": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "bilateral_meeting": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "commentary": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "economic_action": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "military_action": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 2,
+      "precision": null,
+      "recall": 0.0
+     },
+     "multilateral_meeting": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "negotiation": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 3,
+      "precision": null,
+      "recall": 0.0
+     },
+     "other": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 7,
+      "precision": null,
+      "recall": 0.0
+     },
+     "out_of_scope": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 8,
+      "precision": null,
+      "recall": 0.0
+     },
+     "policy_change": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 6,
+      "precision": null,
+      "recall": 0.0
+     },
+     "sanctions": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "security_incident": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 8,
+      "precision": null,
+      "recall": 0.0
+     },
+     "significant_statement": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 3,
+      "precision": null,
+      "recall": 0.0
+     },
+     "summit": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "unknown": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "warning": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "confusion": {
+     "arms_transfer": {
+      "ABSTAIN": 1
+     },
+     "bilateral_meeting": {
+      "ABSTAIN": 1
+     },
+     "commentary": {
+      "ABSTAIN": 4
+     },
+     "economic_action": {
+      "ABSTAIN": 1
+     },
+     "military_action": {
+      "ABSTAIN": 2
+     },
+     "multilateral_meeting": {
+      "ABSTAIN": 1
+     },
+     "negotiation": {
+      "ABSTAIN": 3
+     },
+     "other": {
+      "ABSTAIN": 7
+     },
+     "out_of_scope": {
+      "ABSTAIN": 8
+     },
+     "policy_change": {
+      "ABSTAIN": 6
+     },
+     "sanctions": {
+      "ABSTAIN": 1
+     },
+     "security_incident": {
+      "ABSTAIN": 8
+     },
+     "significant_statement": {
+      "ABSTAIN": 3
+     },
+     "summit": {
+      "ABSTAIN": 1
+     },
+     "unknown": {
+      "ABSTAIN": 4
+     },
+     "warning": {
+      "ABSTAIN": 1
+     }
+    },
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     },
+     "es": {
+      "n": 13,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     },
+     "it": {
+      "n": 11,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     }
+    },
+    "gold_unknown": {
+     "n": 4,
+     "abstained": 4,
+     "emitted_a_type": 0
+    }
+   },
+   "high_medium": {
+    "n": 52,
+    "emitted": 0,
+    "correct": 0,
+    "correct_containment_aware": 0,
+    "coverage": 0.0,
+    "abstention": 1.0,
+    "precision": null,
+    "precision_containment_aware": null,
+    "recall": 0.0,
+    "n_recall_base": 48,
+    "ci": {
+     "level": 0.95,
+     "n_boot": 2000,
+     "seed": 20261127,
+     "intervals": {
+      "precision": null,
+      "recall": {
+       "lo": 0.0,
+       "hi": 0.0,
+       "n_valid_draws": 2000
+      },
+      "coverage": {
+       "lo": 0.0,
+       "hi": 0.0,
+       "n_valid_draws": 2000
+      }
+     }
+    },
+    "per_class": {
+     "arms_transfer": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "bilateral_meeting": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "commentary": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "economic_action": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "military_action": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 2,
+      "precision": null,
+      "recall": 0.0
+     },
+     "multilateral_meeting": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "negotiation": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 3,
+      "precision": null,
+      "recall": 0.0
+     },
+     "other": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 7,
+      "precision": null,
+      "recall": 0.0
+     },
+     "out_of_scope": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 8,
+      "precision": null,
+      "recall": 0.0
+     },
+     "policy_change": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 6,
+      "precision": null,
+      "recall": 0.0
+     },
+     "sanctions": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "security_incident": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 8,
+      "precision": null,
+      "recall": 0.0
+     },
+     "significant_statement": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 3,
+      "precision": null,
+      "recall": 0.0
+     },
+     "summit": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "unknown": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "warning": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "confusion": {
+     "arms_transfer": {
+      "ABSTAIN": 1
+     },
+     "bilateral_meeting": {
+      "ABSTAIN": 1
+     },
+     "commentary": {
+      "ABSTAIN": 4
+     },
+     "economic_action": {
+      "ABSTAIN": 1
+     },
+     "military_action": {
+      "ABSTAIN": 2
+     },
+     "multilateral_meeting": {
+      "ABSTAIN": 1
+     },
+     "negotiation": {
+      "ABSTAIN": 3
+     },
+     "other": {
+      "ABSTAIN": 7
+     },
+     "out_of_scope": {
+      "ABSTAIN": 8
+     },
+     "policy_change": {
+      "ABSTAIN": 6
+     },
+     "sanctions": {
+      "ABSTAIN": 1
+     },
+     "security_incident": {
+      "ABSTAIN": 8
+     },
+     "significant_statement": {
+      "ABSTAIN": 3
+     },
+     "summit": {
+      "ABSTAIN": 1
+     },
+     "unknown": {
+      "ABSTAIN": 4
+     },
+     "warning": {
+      "ABSTAIN": 1
+     }
+    },
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     },
+     "es": {
+      "n": 13,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     },
+     "it": {
+      "n": 11,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     }
+    },
+    "gold_unknown": {
+     "n": 4,
+     "abstained": 4,
+     "emitted_a_type": 0
+    }
+   },
+   "all_typed": {
+    "n": 52,
+    "emitted": 41,
+    "correct": 5,
+    "correct_containment_aware": 5,
+    "coverage": 0.7884615384615384,
+    "abstention": 0.21153846153846156,
+    "precision": 0.12195121951219512,
+    "precision_containment_aware": 0.12195121951219512,
+    "recall": 0.10416666666666667,
+    "n_recall_base": 48,
+    "ci": {
+     "level": 0.95,
+     "n_boot": 2000,
+     "seed": 20261127,
+     "intervals": {
+      "precision": {
+       "lo": 0.02564102564102564,
+       "hi": 0.23076923076923078,
+       "n_valid_draws": 2000
+      },
+      "recall": {
+       "lo": 0.02127659574468085,
+       "hi": 0.19607843137254902,
+       "n_valid_draws": 2000
+      },
+      "coverage": {
+       "lo": 0.6730769230769231,
+       "hi": 0.8846153846153846,
+       "n_valid_draws": 2000
+      }
+     }
+    },
+    "per_class": {
+     "arms_transfer": {
+      "predicted": 4,
+      "tp": 0,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "bilateral_meeting": {
+      "predicted": 1,
+      "tp": 1,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ceasefire": {
+      "predicted": 3,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "commentary": {
+      "predicted": 3,
+      "tp": 1,
+      "support": 4,
+      "precision": 0.3333333333333333,
+      "recall": 0.25
+     },
+     "deployment": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "diplomatic_visit": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "economic_action": {
+      "predicted": 2,
+      "tp": 0,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "election": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "military_action": {
+      "predicted": 5,
+      "tp": 0,
+      "support": 2,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "multilateral_meeting": {
+      "predicted": 3,
+      "tp": 0,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "negotiation": {
+      "predicted": 2,
+      "tp": 0,
+      "support": 3,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "other": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 7,
+      "precision": null,
+      "recall": 0.0
+     },
+     "out_of_scope": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 8,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "policy_change": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 6,
+      "precision": null,
+      "recall": 0.0
+     },
+     "sanctions": {
+      "predicted": 2,
+      "tp": 1,
+      "support": 1,
+      "precision": 0.5,
+      "recall": 1.0
+     },
+     "security_incident": {
+      "predicted": 7,
+      "tp": 2,
+      "support": 8,
+      "precision": 0.2857142857142857,
+      "recall": 0.25
+     },
+     "significant_statement": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 3,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "summit": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "threat": {
+      "predicted": 2,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "unknown": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "warning": {
+      "predicted": 2,
+      "tp": 0,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     }
+    },
+    "confusion": {
+     "arms_transfer": {
+      "deployment": 1
+     },
+     "bilateral_meeting": {
+      "bilateral_meeting": 1
+     },
+     "commentary": {
+      "ABSTAIN": 1,
+      "ceasefire": 2,
+      "commentary": 1
+     },
+     "economic_action": {
+      "arms_transfer": 1
+     },
+     "military_action": {
+      "ABSTAIN": 2
+     },
+     "multilateral_meeting": {
+      "security_incident": 1
+     },
+     "negotiation": {
+      "ABSTAIN": 1,
+      "multilateral_meeting": 2
+     },
+     "other": {
+      "ABSTAIN": 3,
+      "ceasefire": 1,
+      "commentary": 2,
+      "negotiation": 1
+     },
+     "out_of_scope": {
+      "ABSTAIN": 2,
+      "arms_transfer": 1,
+      "diplomatic_visit": 1,
+      "election": 1,
+      "security_incident": 2,
+      "significant_statement": 1
+     },
+     "policy_change": {
+      "ABSTAIN": 1,
+      "arms_transfer": 2,
+      "economic_action": 2,
+      "threat": 1
+     },
+     "sanctions": {
+      "sanctions": 1
+     },
+     "security_incident": {
+      "ABSTAIN": 1,
+      "military_action": 3,
+      "sanctions": 1,
+      "security_incident": 2,
+      "warning": 1
+     },
+     "significant_statement": {
+      "military_action": 2,
+      "warning": 1
+     },
+     "summit": {
+      "multilateral_meeting": 1
+     },
+     "unknown": {
+      "out_of_scope": 1,
+      "security_incident": 2,
+      "threat": 1
+     },
+     "warning": {
+      "negotiation": 1
+     }
+    },
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 26,
+      "coverage": 0.9285714285714286,
+      "abstention": 0.0714285714285714,
+      "precision": 0.11538461538461539
+     },
+     "es": {
+      "n": 13,
+      "emitted": 7,
+      "coverage": 0.5384615384615384,
+      "abstention": 0.46153846153846156,
+      "precision": 0.0
+     },
+     "it": {
+      "n": 11,
+      "emitted": 8,
+      "coverage": 0.7272727272727273,
+      "abstention": 0.2727272727272727,
+      "precision": 0.25
+     }
+    },
+    "gold_unknown": {
+     "n": 4,
+     "abstained": 0,
+     "emitted_a_type": 4
+    }
+   }
+  },
+  "secondary": {
+   "high_only": {
+    "n": 52,
+    "emitted": 0,
+    "correct": 0,
+    "correct_containment_aware": 0,
+    "coverage": 0.0,
+    "abstention": 1.0,
+    "precision": null,
+    "precision_containment_aware": null,
+    "recall": 0.0,
+    "n_recall_base": 48,
+    "ci": {
+     "level": 0.95,
+     "n_boot": 2000,
+     "seed": 20261127,
+     "intervals": {
+      "precision": null,
+      "recall": {
+       "lo": 0.0,
+       "hi": 0.0,
+       "n_valid_draws": 2000
+      },
+      "coverage": {
+       "lo": 0.0,
+       "hi": 0.0,
+       "n_valid_draws": 2000
+      }
+     }
+    },
+    "per_class": {
+     "arms_transfer": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "bilateral_meeting": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "commentary": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "economic_action": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "military_action": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 2,
+      "precision": null,
+      "recall": 0.0
+     },
+     "multilateral_meeting": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "negotiation": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 3,
+      "precision": null,
+      "recall": 0.0
+     },
+     "other": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 7,
+      "precision": null,
+      "recall": 0.0
+     },
+     "out_of_scope": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 8,
+      "precision": null,
+      "recall": 0.0
+     },
+     "policy_change": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 6,
+      "precision": null,
+      "recall": 0.0
+     },
+     "sanctions": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "security_incident": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 8,
+      "precision": null,
+      "recall": 0.0
+     },
+     "significant_statement": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 3,
+      "precision": null,
+      "recall": 0.0
+     },
+     "summit": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "unknown": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "warning": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "confusion": {
+     "arms_transfer": {
+      "ABSTAIN": 1
+     },
+     "bilateral_meeting": {
+      "ABSTAIN": 1
+     },
+     "commentary": {
+      "ABSTAIN": 4
+     },
+     "economic_action": {
+      "ABSTAIN": 1
+     },
+     "military_action": {
+      "ABSTAIN": 2
+     },
+     "multilateral_meeting": {
+      "ABSTAIN": 1
+     },
+     "negotiation": {
+      "ABSTAIN": 3
+     },
+     "other": {
+      "ABSTAIN": 7
+     },
+     "out_of_scope": {
+      "ABSTAIN": 8
+     },
+     "policy_change": {
+      "ABSTAIN": 6
+     },
+     "sanctions": {
+      "ABSTAIN": 1
+     },
+     "security_incident": {
+      "ABSTAIN": 8
+     },
+     "significant_statement": {
+      "ABSTAIN": 3
+     },
+     "summit": {
+      "ABSTAIN": 1
+     },
+     "unknown": {
+      "ABSTAIN": 4
+     },
+     "warning": {
+      "ABSTAIN": 1
+     }
+    },
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     },
+     "es": {
+      "n": 13,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     },
+     "it": {
+      "n": 11,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     }
+    },
+    "gold_unknown": {
+     "n": 4,
+     "abstained": 4,
+     "emitted_a_type": 0
+    }
+   },
+   "high_medium": {
+    "n": 52,
+    "emitted": 0,
+    "correct": 0,
+    "correct_containment_aware": 0,
+    "coverage": 0.0,
+    "abstention": 1.0,
+    "precision": null,
+    "precision_containment_aware": null,
+    "recall": 0.0,
+    "n_recall_base": 48,
+    "ci": {
+     "level": 0.95,
+     "n_boot": 2000,
+     "seed": 20261127,
+     "intervals": {
+      "precision": null,
+      "recall": {
+       "lo": 0.0,
+       "hi": 0.0,
+       "n_valid_draws": 2000
+      },
+      "coverage": {
+       "lo": 0.0,
+       "hi": 0.0,
+       "n_valid_draws": 2000
+      }
+     }
+    },
+    "per_class": {
+     "arms_transfer": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "bilateral_meeting": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "commentary": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "economic_action": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "military_action": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 2,
+      "precision": null,
+      "recall": 0.0
+     },
+     "multilateral_meeting": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "negotiation": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 3,
+      "precision": null,
+      "recall": 0.0
+     },
+     "other": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 7,
+      "precision": null,
+      "recall": 0.0
+     },
+     "out_of_scope": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 8,
+      "precision": null,
+      "recall": 0.0
+     },
+     "policy_change": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 6,
+      "precision": null,
+      "recall": 0.0
+     },
+     "sanctions": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "security_incident": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 8,
+      "precision": null,
+      "recall": 0.0
+     },
+     "significant_statement": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 3,
+      "precision": null,
+      "recall": 0.0
+     },
+     "summit": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "unknown": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "warning": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "confusion": {
+     "arms_transfer": {
+      "ABSTAIN": 1
+     },
+     "bilateral_meeting": {
+      "ABSTAIN": 1
+     },
+     "commentary": {
+      "ABSTAIN": 4
+     },
+     "economic_action": {
+      "ABSTAIN": 1
+     },
+     "military_action": {
+      "ABSTAIN": 2
+     },
+     "multilateral_meeting": {
+      "ABSTAIN": 1
+     },
+     "negotiation": {
+      "ABSTAIN": 3
+     },
+     "other": {
+      "ABSTAIN": 7
+     },
+     "out_of_scope": {
+      "ABSTAIN": 8
+     },
+     "policy_change": {
+      "ABSTAIN": 6
+     },
+     "sanctions": {
+      "ABSTAIN": 1
+     },
+     "security_incident": {
+      "ABSTAIN": 8
+     },
+     "significant_statement": {
+      "ABSTAIN": 3
+     },
+     "summit": {
+      "ABSTAIN": 1
+     },
+     "unknown": {
+      "ABSTAIN": 4
+     },
+     "warning": {
+      "ABSTAIN": 1
+     }
+    },
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     },
+     "es": {
+      "n": 13,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     },
+     "it": {
+      "n": 11,
+      "emitted": 0,
+      "coverage": 0.0,
+      "abstention": 1.0,
+      "precision": null
+     }
+    },
+    "gold_unknown": {
+     "n": 4,
+     "abstained": 4,
+     "emitted_a_type": 0
+    }
+   },
+   "all_typed": {
+    "n": 52,
+    "emitted": 41,
+    "correct": 5,
+    "correct_containment_aware": 5,
+    "coverage": 0.7884615384615384,
+    "abstention": 0.21153846153846156,
+    "precision": 0.12195121951219512,
+    "precision_containment_aware": 0.12195121951219512,
+    "recall": 0.10416666666666667,
+    "n_recall_base": 48,
+    "ci": {
+     "level": 0.95,
+     "n_boot": 2000,
+     "seed": 20261127,
+     "intervals": {
+      "precision": {
+       "lo": 0.02702702702702703,
+       "hi": 0.22727272727272727,
+       "n_valid_draws": 2000
+      },
+      "recall": {
+       "lo": 0.021739130434782608,
+       "hi": 0.2,
+       "n_valid_draws": 2000
+      },
+      "coverage": {
+       "lo": 0.6730769230769231,
+       "hi": 0.8846153846153846,
+       "n_valid_draws": 2000
+      }
+     }
+    },
+    "per_class": {
+     "arms_transfer": {
+      "predicted": 4,
+      "tp": 0,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "bilateral_meeting": {
+      "predicted": 1,
+      "tp": 1,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ceasefire": {
+      "predicted": 3,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "commentary": {
+      "predicted": 3,
+      "tp": 1,
+      "support": 4,
+      "precision": 0.3333333333333333,
+      "recall": 0.25
+     },
+     "deployment": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "diplomatic_visit": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "economic_action": {
+      "predicted": 2,
+      "tp": 0,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "election": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "military_action": {
+      "predicted": 5,
+      "tp": 0,
+      "support": 2,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "multilateral_meeting": {
+      "predicted": 3,
+      "tp": 0,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "negotiation": {
+      "predicted": 2,
+      "tp": 0,
+      "support": 3,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "other": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 7,
+      "precision": null,
+      "recall": 0.0
+     },
+     "out_of_scope": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 8,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "policy_change": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 6,
+      "precision": null,
+      "recall": 0.0
+     },
+     "sanctions": {
+      "predicted": 2,
+      "tp": 1,
+      "support": 1,
+      "precision": 0.5,
+      "recall": 1.0
+     },
+     "security_incident": {
+      "predicted": 7,
+      "tp": 2,
+      "support": 8,
+      "precision": 0.2857142857142857,
+      "recall": 0.25
+     },
+     "significant_statement": {
+      "predicted": 1,
+      "tp": 0,
+      "support": 3,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "summit": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 1,
+      "precision": null,
+      "recall": 0.0
+     },
+     "threat": {
+      "predicted": 2,
+      "tp": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "unknown": {
+      "predicted": 0,
+      "tp": 0,
+      "support": 4,
+      "precision": null,
+      "recall": 0.0
+     },
+     "warning": {
+      "predicted": 2,
+      "tp": 0,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     }
+    },
+    "confusion": {
+     "arms_transfer": {
+      "deployment": 1
+     },
+     "bilateral_meeting": {
+      "bilateral_meeting": 1
+     },
+     "commentary": {
+      "ABSTAIN": 1,
+      "ceasefire": 2,
+      "commentary": 1
+     },
+     "economic_action": {
+      "arms_transfer": 1
+     },
+     "military_action": {
+      "ABSTAIN": 2
+     },
+     "multilateral_meeting": {
+      "security_incident": 1
+     },
+     "negotiation": {
+      "ABSTAIN": 1,
+      "multilateral_meeting": 2
+     },
+     "other": {
+      "ABSTAIN": 3,
+      "ceasefire": 1,
+      "commentary": 2,
+      "negotiation": 1
+     },
+     "out_of_scope": {
+      "ABSTAIN": 2,
+      "arms_transfer": 1,
+      "diplomatic_visit": 1,
+      "election": 1,
+      "security_incident": 2,
+      "significant_statement": 1
+     },
+     "policy_change": {
+      "ABSTAIN": 1,
+      "arms_transfer": 2,
+      "economic_action": 2,
+      "threat": 1
+     },
+     "sanctions": {
+      "sanctions": 1
+     },
+     "security_incident": {
+      "ABSTAIN": 1,
+      "military_action": 3,
+      "sanctions": 1,
+      "security_incident": 2,
+      "warning": 1
+     },
+     "significant_statement": {
+      "military_action": 2,
+      "warning": 1
+     },
+     "summit": {
+      "multilateral_meeting": 1
+     },
+     "unknown": {
+      "out_of_scope": 1,
+      "security_incident": 2,
+      "threat": 1
+     },
+     "warning": {
+      "negotiation": 1
+     }
+    },
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 26,
+      "coverage": 0.9285714285714286,
+      "abstention": 0.0714285714285714,
+      "precision": 0.11538461538461539
+     },
+     "es": {
+      "n": 13,
+      "emitted": 7,
+      "coverage": 0.5384615384615384,
+      "abstention": 0.46153846153846156,
+      "precision": 0.0
+     },
+     "it": {
+      "n": 11,
+      "emitted": 8,
+      "coverage": 0.7272727272727273,
+      "abstention": 0.2727272727272727,
+      "precision": 0.25
+     }
+    },
+    "gold_unknown": {
+     "n": 4,
+     "abstained": 0,
+     "emitted_a_type": 4
+    }
+   }
+  }
+ },
+ "abstain": {
+  "by_reason": {
+   "typed": 41,
+   "CONFLICTING_ITEMS": 11
+  },
+  "by_language": {
+   "en": {
+    "n": 28,
+    "unknown_rate": 0.07142857142857142,
+    "reasons": {
+     "typed": 26,
+     "CONFLICTING_ITEMS": 2
+    }
+   },
+   "es": {
+    "n": 13,
+    "unknown_rate": 0.46153846153846156,
+    "reasons": {
+     "CONFLICTING_ITEMS": 6,
+     "typed": 7
+    }
+   },
+   "it": {
+    "n": 11,
+    "unknown_rate": 0.2727272727272727,
+    "reasons": {
+     "typed": 8,
+     "CONFLICTING_ITEMS": 3
+    }
+   }
+  }
+ },
+ "intent": {
+  "primary": {
+   "n": 44,
+   "correct": 33,
+   "accuracy": 0.75,
+   "gold_dist": {
+    "occurred": 34,
+    "announced_planned": 6,
+    "hypothetical": 3,
+    "reported_allegation": 1
+   },
+   "confusion": {
+    "occurred->occurred": 33,
+    "announced_planned->occurred": 6,
+    "hypothetical->occurred": 3,
+    "occurred->announced_planned": 1,
+    "reported_allegation->occurred": 1
+   }
+  },
+  "secondary": {
+   "n": 44,
+   "correct": 33,
+   "accuracy": 0.75,
+   "gold_dist": {
+    "occurred": 34,
+    "announced_planned": 6,
+    "hypothetical": 3,
+    "reported_allegation": 1
+   },
+   "confusion": {
+    "occurred->occurred": 33,
+    "announced_planned->occurred": 6,
+    "hypothetical->occurred": 3,
+    "occurred->announced_planned": 1,
+    "reported_allegation->occurred": 1
+   }
+  }
+ },
+ "roles_diagnostic": {
+  "primary": {
+   "agent": {
+    "precision": 0.16853932584269662,
+    "recall": 0.358974358974359,
+    "f1": 0.22938285090114688,
+    "pred_n": 89,
+    "gold_n": 39
+   },
+   "target": {
+    "precision": 0.24193548387096775,
+    "recall": 0.275,
+    "f1": 0.2574102964118565,
+    "pred_n": 62,
+    "gold_n": 40
+   },
+   "speaker": {
+    "precision": 0.14285714285714285,
+    "recall": 0.10526315789473684,
+    "f1": 0.12121212121212122,
+    "pred_n": 14,
+    "gold_n": 19
+   }
+  },
+  "secondary": {
+   "agent": {
+    "precision": 0.16853932584269662,
+    "recall": 0.358974358974359,
+    "f1": 0.22938285090114688,
+    "pred_n": 89,
+    "gold_n": 39
+   },
+   "target": {
+    "precision": 0.24193548387096775,
+    "recall": 0.275,
+    "f1": 0.2574102964118565,
+    "pred_n": 62,
+    "gold_n": 40
+   },
+   "speaker": {
+    "precision": 0.14285714285714285,
+    "recall": 0.10526315789473684,
+    "f1": 0.12121212121212122,
+    "pred_n": 14,
+    "gold_n": 19
+   }
+  }
+ },
+ "score_ranked_precision_descriptive": [
+  {
+   "top_k": 3,
+   "primary": 0.0,
+   "secondary": 0.0
+  },
+  {
+   "top_k": 5,
+   "primary": 0.2,
+   "secondary": 0.2
+  },
+  {
+   "top_k": 8,
+   "primary": 0.125,
+   "secondary": 0.125
+  },
+  {
+   "top_k": 10,
+   "primary": 0.1,
+   "secondary": 0.1
+  },
+  {
+   "top_k": 15,
+   "primary": 0.13333333333333333,
+   "secondary": 0.13333333333333333
+  },
+  {
+   "top_k": 20,
+   "primary": 0.15,
+   "secondary": 0.15
+  },
+  {
+   "top_k": 30,
+   "primary": 0.13333333333333333,
+   "secondary": 0.13333333333333333
+  },
+  {
+   "top_k": 41,
+   "primary": 0.12195121951219512,
+   "secondary": 0.12195121951219512
+  }
+ ],
+ "cases": [
+  {
+   "case": 1354,
+   "lang": "en",
+   "label": "sanctions",
+   "abstain_reason": null,
+   "score": 0.15029,
+   "gold_primary": "sanctions",
+   "gold_secondary": "sanctions",
+   "intent": "occurred"
+  },
+  {
+   "case": 1388,
+   "lang": "en",
+   "label": "military_action",
+   "abstain_reason": null,
+   "score": 0.00954,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "intent": "occurred"
+  },
+  {
+   "case": 1404,
+   "lang": "it",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.03924,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent": "occurred"
+  },
+  {
+   "case": 1434,
+   "lang": "it",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.01682,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "intent": "occurred"
+  },
+  {
+   "case": 1461,
+   "lang": "en",
+   "label": "arms_transfer",
+   "abstain_reason": null,
+   "score": 0.01523,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent": "occurred"
+  },
+  {
+   "case": 1463,
+   "lang": "it",
+   "label": "ceasefire",
+   "abstain_reason": null,
+   "score": 0.01963,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent": "occurred"
+  },
+  {
+   "case": 1468,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.02894,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent": "occurred"
+  },
+  {
+   "case": 1477,
+   "lang": "en",
+   "label": "threat",
+   "abstain_reason": null,
+   "score": 0.10687,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent": "occurred"
+  },
+  {
+   "case": 1492,
+   "lang": "it",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.11428,
+   "gold_primary": "multilateral_meeting",
+   "gold_secondary": "multilateral_meeting",
+   "intent": "occurred"
+  },
+  {
+   "case": 1496,
+   "lang": "en",
+   "label": "arms_transfer",
+   "abstain_reason": null,
+   "score": 0.03992,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent": "occurred"
+  },
+  {
+   "case": 1517,
+   "lang": "it",
+   "label": "ceasefire",
+   "abstain_reason": null,
+   "score": 0.00291,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "intent": "occurred"
+  },
+  {
+   "case": 1518,
+   "lang": "en",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.01708,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent": "occurred"
+  },
+  {
+   "case": 1519,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.00888,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent": "denied"
+  },
+  {
+   "case": 1524,
+   "lang": "it",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.02932,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent": "occurred"
+  },
+  {
+   "case": 1596,
+   "lang": "en",
+   "label": "negotiation",
+   "abstain_reason": null,
+   "score": 0.01824,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent": "occurred"
+  },
+  {
+   "case": 1621,
+   "lang": "it",
+   "label": "commentary",
+   "abstain_reason": null,
+   "score": 0.05876,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "intent": "occurred"
+  },
+  {
+   "case": 1626,
+   "lang": "en",
+   "label": "ceasefire",
+   "abstain_reason": null,
+   "score": 0.2066,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "intent": "occurred"
+  },
+  {
+   "case": 1660,
+   "lang": "it",
+   "label": "military_action",
+   "abstain_reason": null,
+   "score": 0.06533,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "intent": "occurred"
+  },
+  {
+   "case": 1666,
+   "lang": "en",
+   "label": "negotiation",
+   "abstain_reason": null,
+   "score": 0.02278,
+   "gold_primary": "warning",
+   "gold_secondary": "warning",
+   "intent": "occurred"
+  },
+  {
+   "case": 1691,
+   "lang": "en",
+   "label": "economic_action",
+   "abstain_reason": null,
+   "score": 0.17056,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent": "occurred"
+  },
+  {
+   "case": 1729,
+   "lang": "en",
+   "label": "arms_transfer",
+   "abstain_reason": null,
+   "score": 0.07583,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent": "hypothetical"
+  },
+  {
+   "case": 1737,
+   "lang": "en",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.03687,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent": "occurred"
+  },
+  {
+   "case": 1741,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.00936,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent": "occurred"
+  },
+  {
+   "case": 1747,
+   "lang": "es",
+   "label": "out_of_scope",
+   "abstain_reason": null,
+   "score": 0.03062,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "intent": "occurred"
+  },
+  {
+   "case": 1752,
+   "lang": "en",
+   "label": "warning",
+   "abstain_reason": null,
+   "score": 0.07091,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "intent": "hypothetical"
+  },
+  {
+   "case": 1757,
+   "lang": "es",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.04084,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "intent": "occurred"
+  },
+  {
+   "case": 1789,
+   "lang": "it",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.16492,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "intent": "occurred"
+  },
+  {
+   "case": 1807,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.01898,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent": "occurred"
+  },
+  {
+   "case": 1813,
+   "lang": "en",
+   "label": "military_action",
+   "abstain_reason": null,
+   "score": 0.03224,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent": "occurred"
+  },
+  {
+   "case": 1816,
+   "lang": "en",
+   "label": "multilateral_meeting",
+   "abstain_reason": null,
+   "score": 0.02217,
+   "gold_primary": "summit",
+   "gold_secondary": "summit",
+   "intent": "occurred"
+  },
+  {
+   "case": 1828,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.01214,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "intent": "occurred"
+  },
+  {
+   "case": 1832,
+   "lang": "it",
+   "label": "multilateral_meeting",
+   "abstain_reason": null,
+   "score": 0.11213,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "intent": "occurred"
+  },
+  {
+   "case": 1834,
+   "lang": "en",
+   "label": "multilateral_meeting",
+   "abstain_reason": null,
+   "score": 0.04437,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "intent": "announced_planned"
+  },
+  {
+   "case": 1916,
+   "lang": "en",
+   "label": "election",
+   "abstain_reason": null,
+   "score": 0.08027,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent": "occurred"
+  },
+  {
+   "case": 1921,
+   "lang": "es",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.06486,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent": "occurred"
+  },
+  {
+   "case": 1928,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.01651,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent": "occurred"
+  },
+  {
+   "case": 1962,
+   "lang": "en",
+   "label": "diplomatic_visit",
+   "abstain_reason": null,
+   "score": 0.01849,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent": "occurred"
+  },
+  {
+   "case": 1987,
+   "lang": "es",
+   "label": "sanctions",
+   "abstain_reason": null,
+   "score": 0.0198,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent": "occurred"
+  },
+  {
+   "case": 1995,
+   "lang": "en",
+   "label": "bilateral_meeting",
+   "abstain_reason": null,
+   "score": 0.07997,
+   "gold_primary": "bilateral_meeting",
+   "gold_secondary": "bilateral_meeting",
+   "intent": "occurred"
+  },
+  {
+   "case": 1999,
+   "lang": "en",
+   "label": "arms_transfer",
+   "abstain_reason": null,
+   "score": 0.03728,
+   "gold_primary": "economic_action",
+   "gold_secondary": "economic_action",
+   "intent": "occurred"
+  },
+  {
+   "case": 2049,
+   "lang": "es",
+   "label": "commentary",
+   "abstain_reason": null,
+   "score": 0.09261,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent": "occurred"
+  },
+  {
+   "case": 2054,
+   "lang": "en",
+   "label": "military_action",
+   "abstain_reason": null,
+   "score": 0.07145,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent": "occurred"
+  },
+  {
+   "case": 2055,
+   "lang": "en",
+   "label": "threat",
+   "abstain_reason": null,
+   "score": 0.02246,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "intent": "occurred"
+  },
+  {
+   "case": 2069,
+   "lang": "es",
+   "label": "commentary",
+   "abstain_reason": null,
+   "score": 0.07547,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent": "occurred"
+  },
+  {
+   "case": 2070,
+   "lang": "en",
+   "label": "economic_action",
+   "abstain_reason": null,
+   "score": 0.06909,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent": "occurred"
+  },
+  {
+   "case": 2091,
+   "lang": "en",
+   "label": "significant_statement",
+   "abstain_reason": null,
+   "score": 0.0256,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent": "occurred"
+  },
+  {
+   "case": 2098,
+   "lang": "en",
+   "label": "warning",
+   "abstain_reason": null,
+   "score": 0.10127,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent": "occurred"
+  },
+  {
+   "case": 2129,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.01996,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "intent": "occurred"
+  },
+  {
+   "case": 2135,
+   "lang": "it",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.03552,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "intent": "announced_planned"
+  },
+  {
+   "case": 2140,
+   "lang": "en",
+   "label": "deployment",
+   "abstain_reason": null,
+   "score": 0.04835,
+   "gold_primary": "arms_transfer",
+   "gold_secondary": "arms_transfer",
+   "intent": "occurred"
+  },
+  {
+   "case": 2153,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.01378,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent": "hypothetical"
+  },
+  {
+   "case": 2161,
+   "lang": "es",
+   "label": "military_action",
+   "abstain_reason": null,
+   "score": 0.02168,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent": "occurred"
+  }
+ ]
+}
