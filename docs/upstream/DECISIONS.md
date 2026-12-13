@@ -388,3 +388,7 @@ checks apply.
 - **Still open, not blocking a model build:** location margin value; model id/factory per track; intent/role/speaker
   gates; `other`/`unknown` and MULTI-class conventions in headline precision; long-horizon guard thresholds (O5) and
   population weighting.
+- **O5 Development-guard thresholds: APPROVED (Option A).** Primary basis = blind first answer, strict projection
+  (same = SAME_EPISODE). Gate on acceptance split: over-merge <= 0.50 AND over-split <= 2/18. Sensitivity projection and
+  final answers reported, not gating. Workflow: harness -> candidate guards designed and scored on development split
+  only -> one guard frozen -> acceptance scored once. No production guard without a further owner call (D398 rule).
