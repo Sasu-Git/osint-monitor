@@ -1,0 +1,3229 @@
+{
+ "cases": [
+  {
+   "case_id": "LK001",
+   "dev_a": 343,
+   "dev_b": 525,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 6.176,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    6639,
+    7398,
+    7512
+   ],
+   "b_items": [
+    10920,
+    10938,
+    11212
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK002",
+   "dev_a": 1014,
+   "dev_b": 1882,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 20.925,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    23019,
+    23916
+   ],
+   "b_items": [
+    48680,
+    49821,
+    51919
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK003",
+   "dev_a": 694,
+   "dev_b": 928,
+   "stratum": "S1_STRICT",
+   "tier": "S1_mid",
+   "gap_days": 5.86,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    15747,
+    15949,
+    17007
+   ],
+   "b_items": [
+    21301,
+    21283,
+    21501
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK004",
+   "dev_a": 1721,
+   "dev_b": 1838,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 2.316,
+   "shared_principals": [
+    "nvidia"
+   ],
+   "strength": 6.301,
+   "a_items": [
+    42662,
+    42871
+   ],
+   "b_items": [
+    46737,
+    47955
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK005",
+   "dev_a": 656,
+   "dev_b": 1224,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 16.769,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    14590,
+    14579,
+    14798
+   ],
+   "b_items": [
+    27993,
+    28109
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK006",
+   "dev_a": 1210,
+   "dev_b": 1211,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 0.035,
+   "shared_principals": [
+    "karl bushby"
+   ],
+   "strength": 6.994,
+   "a_items": [
+    27554,
+    27848,
+    28170
+   ],
+   "b_items": [
+    27812,
+    27675,
+    27828
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK007",
+   "dev_a": 1666,
+   "dev_b": 2048,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 7.99,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "strength": 5.122,
+   "a_items": [
+    41111,
+    41370,
+    41486
+   ],
+   "b_items": [
+    54143,
+    54268
+   ],
+   "situation_a": 25,
+   "situation_b": 25,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK008",
+   "dev_a": 2015,
+   "dev_b": 2161,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 4.18,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    53203,
+    53288,
+    53714
+   ],
+   "b_items": [
+    58005,
+    58295,
+    58326
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK009",
+   "dev_a": 1021,
+   "dev_b": 1118,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 2.609,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    23906,
+    24092
+   ],
+   "b_items": [
+    25992,
+    26563,
+    26635
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK010",
+   "dev_a": 1374,
+   "dev_b": 1446,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 1.973,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    31263,
+    32101
+   ],
+   "b_items": [
+    34039,
+    35044,
+    36134
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK011",
+   "dev_a": 1859,
+   "dev_b": 1885,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 0.451,
+   "shared_principals": [
+    "andy burnham",
+    "brexit"
+   ],
+   "strength": 12.283,
+   "a_items": [
+    47748,
+    48428,
+    48935
+   ],
+   "b_items": [
+    48678,
+    48832,
+    51637
+   ],
+   "situation_a": null,
+   "situation_b": 35,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK012",
+   "dev_a": 1864,
+   "dev_b": 1986,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 0.907,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    56446,
+    56864,
+    56974
+   ],
+   "b_items": [
+    49904,
+    51760
+   ],
+   "situation_a": 28,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK013",
+   "dev_a": 144,
+   "dev_b": 290,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 3.592,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "strength": 4.691,
+   "a_items": [
+    4257,
+    5966,
+    6345
+   ],
+   "b_items": [
+    5840,
+    5914
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK014",
+   "dev_a": 829,
+   "dev_b": 814,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 1.076,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    16921,
+    19060
+   ],
+   "b_items": [
+    18518,
+    18717
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK015",
+   "dev_a": 351,
+   "dev_b": 487,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 6.601,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    5883,
+    7374
+   ],
+   "b_items": [
+    10225,
+    12506,
+    12626
+   ],
+   "situation_a": 16,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK016",
+   "dev_a": 1358,
+   "dev_b": 1746,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 8.09,
+   "shared_principals": [
+    "spacex"
+   ],
+   "strength": 6.078,
+   "a_items": [
+    31362
+   ],
+   "b_items": [
+    43953,
+    45188,
+    45403
+   ],
+   "situation_a": null,
+   "situation_b": 17,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK017",
+   "dev_a": 1459,
+   "dev_b": 1587,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 1.514,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    34838,
+    34878,
+    35128
+   ],
+   "b_items": [
+    36788,
+    36836,
+    38888
+   ],
+   "situation_a": null,
+   "situation_b": 6,
+   "split": "development"
+  },
+  {
+   "case_id": "LK018",
+   "dev_a": 656,
+   "dev_b": 694,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 0.968,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    14590,
+    14579,
+    14798
+   ],
+   "b_items": [
+    15747,
+    15949,
+    17007
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK019",
+   "dev_a": 387,
+   "dev_b": 996,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 19.372,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "strength": 4.643,
+   "a_items": [
+    7894,
+    8167,
+    8218
+   ],
+   "b_items": [
+    23390,
+    23481,
+    24246
+   ],
+   "situation_a": 14,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK020",
+   "dev_a": 527,
+   "dev_b": 923,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 8.727,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "strength": 4.691,
+   "a_items": [
+    11137,
+    11176
+   ],
+   "b_items": [
+    22821,
+    22820,
+    23171
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK021",
+   "dev_a": 1825,
+   "dev_b": 2085,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 4.321,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    47661,
+    47659,
+    47688
+   ],
+   "b_items": [
+    55324,
+    55354,
+    56836
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK022",
+   "dev_a": 741,
+   "dev_b": 1034,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 8.709,
+   "shared_principals": [
+    "volodymyr zelenskyy"
+   ],
+   "strength": 5.895,
+   "a_items": [
+    16275,
+    16614
+   ],
+   "b_items": [
+    24264,
+    24336,
+    24650
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK023",
+   "dev_a": 1136,
+   "dev_b": 2079,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 22.613,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    24917,
+    26274,
+    26442
+   ],
+   "b_items": [
+    54759,
+    55574,
+    56060
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK024",
+   "dev_a": 117,
+   "dev_b": 358,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 6.954,
+   "shared_principals": [
+    "raytheon"
+   ],
+   "strength": 6.301,
+   "a_items": [
+    1802,
+    1903
+   ],
+   "b_items": [
+    7504,
+    7640,
+    8267
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK025",
+   "dev_a": 807,
+   "dev_b": 817,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 1.762,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    16266,
+    18646
+   ],
+   "b_items": [
+    18182,
+    18782
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK026",
+   "dev_a": 721,
+   "dev_b": 913,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 3.875,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    16110,
+    16194,
+    16329
+   ],
+   "b_items": [
+    20690,
+    20934
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK027",
+   "dev_a": 706,
+   "dev_b": 838,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 2.555,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    15617,
+    15914,
+    16308
+   ],
+   "b_items": [
+    19116,
+    19218
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK028",
+   "dev_a": 699,
+   "dev_b": 851,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 1.431,
+   "shared_principals": [
+    "haines",
+    "helen haines"
+   ],
+   "strength": 13.582,
+   "a_items": [
+    15647,
+    15732,
+    16043
+   ],
+   "b_items": [
+    17447,
+    19793
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK029",
+   "dev_a": 1260,
+   "dev_b": 1358,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 2.026,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    28885,
+    29120,
+    29180
+   ],
+   "b_items": [
+    31362
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK030",
+   "dev_a": 51,
+   "dev_b": 778,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 20.798,
+   "shared_principals": [
+    "elon musk's",
+    "spacex"
+   ],
+   "strength": 11.973,
+   "a_items": [
+    937,
+    1009
+   ],
+   "b_items": [
+    17719,
+    17833,
+    18381
+   ],
+   "situation_a": null,
+   "situation_b": 17,
+   "split": "development"
+  },
+  {
+   "case_id": "LK031",
+   "dev_a": 525,
+   "dev_b": 539,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 0.491,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    10920,
+    10938,
+    11212
+   ],
+   "b_items": [
+    10937,
+    11663,
+    11682
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK032",
+   "dev_a": 1067,
+   "dev_b": 1357,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 6.656,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    25175,
+    25745,
+    25821
+   ],
+   "b_items": [
+    31619,
+    32702,
+    32893
+   ],
+   "situation_a": 1,
+   "situation_b": 31,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK033",
+   "dev_a": 290,
+   "dev_b": 923,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 15.812,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "strength": 4.691,
+   "a_items": [
+    5840,
+    5914
+   ],
+   "b_items": [
+    22821,
+    22820,
+    23171
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK034",
+   "dev_a": 1237,
+   "dev_b": 1713,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 8.75,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "strength": 4.691,
+   "a_items": [
+    28834,
+    28831,
+    28824
+   ],
+   "b_items": [
+    42614,
+    43605,
+    45186
+   ],
+   "situation_a": 19,
+   "situation_b": 19,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK035",
+   "dev_a": 1350,
+   "dev_b": 2083,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 15.184,
+   "shared_principals": [
+    "giorgia meloni"
+   ],
+   "strength": 6.588,
+   "a_items": [
+    31084,
+    31418,
+    32336
+   ],
+   "b_items": [
+    55300,
+    55168,
+    56812
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK036",
+   "dev_a": 186,
+   "dev_b": 347,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 2.945,
+   "shared_principals": [
+    "vance"
+   ],
+   "strength": 6.078,
+   "a_items": [
+    3089,
+    3282
+   ],
+   "b_items": [
+    7227
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK037",
+   "dev_a": 343,
+   "dev_b": 1357,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 27.958,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    6639,
+    7398,
+    7512
+   ],
+   "b_items": [
+    31619,
+    32702,
+    32893
+   ],
+   "situation_a": null,
+   "situation_b": 31,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK038",
+   "dev_a": 1983,
+   "dev_b": 2129,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 2.804,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    50005,
+    51689
+   ],
+   "b_items": [
+    56901,
+    57052,
+    57673
+   ],
+   "situation_a": null,
+   "situation_b": 28,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK039",
+   "dev_a": 1364,
+   "dev_b": 1618,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 5.2,
+   "shared_principals": [
+    "pope leo"
+   ],
+   "strength": 6.588,
+   "a_items": [
+    31830,
+    33225,
+    39621
+   ],
+   "b_items": [
+    38817,
+    39729
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK040",
+   "dev_a": 775,
+   "dev_b": 834,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 0.935,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    17423,
+    17612,
+    17615
+   ],
+   "b_items": [
+    18865,
+    19155,
+    19776
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK041",
+   "dev_a": 1337,
+   "dev_b": 1673,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 5.317,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    30956,
+    30951,
+    32292
+   ],
+   "b_items": [
+    38360,
+    41334
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK042",
+   "dev_a": 539,
+   "dev_b": 1009,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 11.948,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    10937,
+    11663,
+    11682
+   ],
+   "b_items": [
+    22752,
+    23723,
+    24033
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK043",
+   "dev_a": 613,
+   "dev_b": 774,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 5.605,
+   "shared_principals": [
+    "us army"
+   ],
+   "strength": 5.289,
+   "a_items": [
+    11984
+   ],
+   "b_items": [
+    17348,
+    17596
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK044",
+   "dev_a": 66,
+   "dev_b": 1042,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 28.943,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "strength": 4.643,
+   "a_items": [
+    947,
+    1166
+   ],
+   "b_items": [
+    24695,
+    24898,
+    25463
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK045",
+   "dev_a": 146,
+   "dev_b": 1110,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 24.729,
+   "shared_principals": [
+    "cornell"
+   ],
+   "strength": 5.895,
+   "a_items": [
+    2469,
+    2594
+   ],
+   "b_items": [
+    24738,
+    25923
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK046",
+   "dev_a": 715,
+   "dev_b": 1570,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 22.429,
+   "shared_principals": [
+    "us army"
+   ],
+   "strength": 5.289,
+   "a_items": [
+    15738
+   ],
+   "b_items": [
+    38478,
+    38600,
+    39405
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK047",
+   "dev_a": 231,
+   "dev_b": 694,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 11.554,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    4292,
+    4462,
+    4545
+   ],
+   "b_items": [
+    15747,
+    15949,
+    17007
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK048",
+   "dev_a": 1234,
+   "dev_b": 1838,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 12.4,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "strength": 5.122,
+   "a_items": [
+    28219,
+    28218,
+    28558
+   ],
+   "b_items": [
+    46737,
+    47955
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK049",
+   "dev_a": 774,
+   "dev_b": 2054,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 29.157,
+   "shared_principals": [
+    "us army"
+   ],
+   "strength": 5.289,
+   "a_items": [
+    17348,
+    17596
+   ],
+   "b_items": [
+    54442,
+    57948,
+    58358
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK050",
+   "dev_a": 231,
+   "dev_b": 928,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 17.414,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    4292,
+    4462,
+    4545
+   ],
+   "b_items": [
+    21301,
+    21283,
+    21501
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK051",
+   "dev_a": 525,
+   "dev_b": 1357,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 21.783,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    10920,
+    10938,
+    11212
+   ],
+   "b_items": [
+    31619,
+    32702,
+    32893
+   ],
+   "situation_a": null,
+   "situation_b": 31,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK052",
+   "dev_a": 1421,
+   "dev_b": 1776,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 7.324,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    33102,
+    33294
+   ],
+   "b_items": [
+    44828,
+    45515,
+    45597
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK053",
+   "dev_a": 1421,
+   "dev_b": 1481,
+   "stratum": "S1_STRICT",
+   "tier": "S1_mid",
+   "gap_days": 2.158,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    33102,
+    33294
+   ],
+   "b_items": [
+    35513,
+    35568
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK054",
+   "dev_a": 92,
+   "dev_b": 644,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 16.051,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "strength": 4.643,
+   "a_items": [
+    1390,
+    1444,
+    1689
+   ],
+   "b_items": [
+    14157,
+    14155,
+    14354
+   ],
+   "situation_a": 11,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK055",
+   "dev_a": 1050,
+   "dev_b": 1276,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 5.895,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    24733,
+    24934,
+    25372
+   ],
+   "b_items": [
+    28511,
+    29469
+   ],
+   "situation_a": 1,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK056",
+   "dev_a": 892,
+   "dev_b": 982,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 3.377,
+   "shared_principals": [
+    "pope"
+   ],
+   "strength": 5.741,
+   "a_items": [
+    20391,
+    20559,
+    20636
+   ],
+   "b_items": [
+    23089,
+    23086,
+    23044
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK057",
+   "dev_a": 1009,
+   "dev_b": 1531,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 14.236,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    22752,
+    23723,
+    24033
+   ],
+   "b_items": [
+    36516,
+    36917,
+    39538
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK058",
+   "dev_a": 171,
+   "dev_b": 923,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 17.758,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "strength": 4.691,
+   "a_items": [
+    2976,
+    3018,
+    3987
+   ],
+   "b_items": [
+    22821,
+    22820,
+    23171
+   ],
+   "situation_a": 4,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK059",
+   "dev_a": 574,
+   "dev_b": 888,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 6.867,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    11444,
+    12404
+   ],
+   "b_items": [
+    18775,
+    20536
+   ],
+   "situation_a": 8,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK060",
+   "dev_a": 481,
+   "dev_b": 602,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 3.064,
+   "shared_principals": [
+    "us army"
+   ],
+   "strength": 5.289,
+   "a_items": [
+    8636,
+    11013,
+    11877
+   ],
+   "b_items": [
+    12971,
+    13094
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK061",
+   "dev_a": 250,
+   "dev_b": 708,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 13.266,
+   "shared_principals": [
+    "emmanuel macron",
+    "macron"
+   ],
+   "strength": 12.196,
+   "a_items": [
+    2924,
+    3051,
+    4937
+   ],
+   "b_items": [
+    16036,
+    16829,
+    17297
+   ],
+   "situation_a": null,
+   "situation_b": 28,
+   "split": "development"
+  },
+  {
+   "case_id": "LK062",
+   "dev_a": 837,
+   "dev_b": 1023,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 5.206,
+   "shared_principals": [
+    "nayib bukele"
+   ],
+   "strength": 6.301,
+   "a_items": [
+    19058,
+    19232,
+    19199
+   ],
+   "b_items": [
+    25407,
+    26408,
+    26569
+   ],
+   "situation_a": 24,
+   "situation_b": 24,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK063",
+   "dev_a": 240,
+   "dev_b": 708,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 12.412,
+   "shared_principals": [
+    "emmanuel macron",
+    "macron"
+   ],
+   "strength": 12.196,
+   "a_items": [
+    4202,
+    4589
+   ],
+   "b_items": [
+    16036,
+    16829,
+    17297
+   ],
+   "situation_a": null,
+   "situation_b": 28,
+   "split": "development"
+  },
+  {
+   "case_id": "LK064",
+   "dev_a": 644,
+   "dev_b": 1456,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 21.168,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "strength": 4.643,
+   "a_items": [
+    14157,
+    14155,
+    14354
+   ],
+   "b_items": [
+    33049,
+    34273
+   ],
+   "situation_a": null,
+   "situation_b": 25,
+   "split": "development"
+  },
+  {
+   "case_id": "LK065",
+   "dev_a": 1671,
+   "dev_b": 1781,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 2.787,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    40669,
+    41243
+   ],
+   "b_items": [
+    45346
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK066",
+   "dev_a": 574,
+   "dev_b": 802,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 5.67,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    11444,
+    12404
+   ],
+   "b_items": [
+    16946,
+    17096
+   ],
+   "situation_a": 8,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK067",
+   "dev_a": 928,
+   "dev_b": 1224,
+   "stratum": "S1_STRICT",
+   "tier": "S1_mid",
+   "gap_days": 9.941,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    21301,
+    21283,
+    21501
+   ],
+   "b_items": [
+    27993,
+    28109
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK068",
+   "dev_a": 281,
+   "dev_b": 345,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 2.801,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    5560,
+    5719,
+    6598
+   ],
+   "b_items": [
+    6916,
+    7291,
+    7290
+   ],
+   "situation_a": 1,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK069",
+   "dev_a": 345,
+   "dev_b": 802,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 12.012,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    6916,
+    7291,
+    7290
+   ],
+   "b_items": [
+    16946,
+    17096
+   ],
+   "situation_a": null,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK070",
+   "dev_a": 1367,
+   "dev_b": 1421,
+   "stratum": "S1_STRICT",
+   "tier": "S1_mid",
+   "gap_days": 0.782,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    31832,
+    31882,
+    32911
+   ],
+   "b_items": [
+    33102,
+    33294
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK071",
+   "dev_a": 1009,
+   "dev_b": 1991,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 22.718,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    22752,
+    23723,
+    24033
+   ],
+   "b_items": [
+    51810,
+    51905,
+    53389
+   ],
+   "situation_a": null,
+   "situation_b": 31,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK072",
+   "dev_a": 1186,
+   "dev_b": 1209,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 0.915,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    27233,
+    27378
+   ],
+   "b_items": [
+    27564,
+    27799
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK073",
+   "dev_a": 186,
+   "dev_b": 839,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 16.245,
+   "shared_principals": [
+    "j.d. vance",
+    "vance"
+   ],
+   "strength": 12.378,
+   "a_items": [
+    3089,
+    3282
+   ],
+   "b_items": [
+    19160,
+    19920,
+    20286
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK074",
+   "dev_a": 892,
+   "dev_b": 1908,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 25.086,
+   "shared_principals": [
+    "pope"
+   ],
+   "strength": 5.741,
+   "a_items": [
+    20391,
+    20559,
+    20636
+   ],
+   "b_items": [
+    49417,
+    49491
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK075",
+   "dev_a": 395,
+   "dev_b": 884,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 11.834,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "strength": 4.643,
+   "a_items": [
+    8182,
+    8239,
+    8231
+   ],
+   "b_items": [
+    18712,
+    20489,
+    20943
+   ],
+   "situation_a": 14,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK076",
+   "dev_a": 574,
+   "dev_b": 1367,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 22.262,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    11444,
+    12404
+   ],
+   "b_items": [
+    31832,
+    31882,
+    32911
+   ],
+   "situation_a": 8,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK077",
+   "dev_a": 698,
+   "dev_b": 1240,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 14.212,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "strength": 4.643,
+   "a_items": [
+    15707,
+    16273,
+    16304
+   ],
+   "b_items": [
+    27586,
+    28818
+   ],
+   "situation_a": 14,
+   "situation_b": 2,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK078",
+   "dev_a": 964,
+   "dev_b": 1120,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 3.549,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    22459,
+    22632,
+    22839
+   ],
+   "b_items": [
+    25491,
+    26153
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK079",
+   "dev_a": 1050,
+   "dev_b": 1555,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 12.256,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    24733,
+    24934,
+    25372
+   ],
+   "b_items": [
+    36691,
+    38124,
+    41522
+   ],
+   "situation_a": 1,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK080",
+   "dev_a": 1076,
+   "dev_b": 1245,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 6.209,
+   "shared_principals": [
+    "arab news"
+   ],
+   "strength": 6.588,
+   "a_items": [
+    24266,
+    24465
+   ],
+   "b_items": [
+    28820,
+    28857
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK081",
+   "dev_a": 410,
+   "dev_b": 628,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 3.573,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    8433,
+    8499,
+    9417
+   ],
+   "b_items": [
+    13588,
+    13825
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK082",
+   "dev_a": 281,
+   "dev_b": 1010,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 21.438,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    5560,
+    5719,
+    6598
+   ],
+   "b_items": [
+    23028,
+    23733
+   ],
+   "situation_a": 1,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK083",
+   "dev_a": 1662,
+   "dev_b": 1833,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 3.493,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    40317,
+    40984
+   ],
+   "b_items": [
+    47741,
+    47821,
+    48646
+   ],
+   "situation_a": null,
+   "situation_b": 15,
+   "split": "development"
+  },
+  {
+   "case_id": "LK084",
+   "dev_a": 345,
+   "dev_b": 1367,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 28.604,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    6916,
+    7291,
+    7290
+   ],
+   "b_items": [
+    31832,
+    31882,
+    32911
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK085",
+   "dev_a": 1050,
+   "dev_b": 1063,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 0.448,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    24733,
+    24934,
+    25372
+   ],
+   "b_items": [
+    24982,
+    25037
+   ],
+   "situation_a": 1,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK086",
+   "dev_a": 409,
+   "dev_b": 516,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 1.65,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "strength": 5.289,
+   "a_items": [
+    8539,
+    8476
+   ],
+   "b_items": [
+    10421,
+    10754,
+    10763
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK087",
+   "dev_a": 8,
+   "dev_b": 171,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 10.598,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "strength": 4.691,
+   "a_items": [
+    38,
+    432,
+    431
+   ],
+   "b_items": [
+    2976,
+    3018,
+    3987
+   ],
+   "situation_a": null,
+   "situation_b": 4,
+   "split": "development"
+  },
+  {
+   "case_id": "LK088",
+   "dev_a": 928,
+   "dev_b": 1421,
+   "stratum": "S1_STRICT",
+   "tier": "S1_mid",
+   "gap_days": 13.91,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    21301,
+    21283,
+    21501
+   ],
+   "b_items": [
+    33102,
+    33294
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK089",
+   "dev_a": 281,
+   "dev_b": 802,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 14.814,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    5560,
+    5719,
+    6598
+   ],
+   "b_items": [
+    16946,
+    17096
+   ],
+   "situation_a": 1,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK090",
+   "dev_a": 539,
+   "dev_b": 1531,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 26.185,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    10937,
+    11663,
+    11682
+   ],
+   "b_items": [
+    36516,
+    36917,
+    39538
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK091",
+   "dev_a": 1357,
+   "dev_b": 1991,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 13.375,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    31619,
+    32702,
+    32893
+   ],
+   "b_items": [
+    51810,
+    51905,
+    53389
+   ],
+   "situation_a": 31,
+   "situation_b": 31,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK092",
+   "dev_a": 345,
+   "dev_b": 888,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 13.209,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    6916,
+    7291,
+    7290
+   ],
+   "b_items": [
+    18775,
+    20536
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK093",
+   "dev_a": 525,
+   "dev_b": 1009,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 12.44,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    10920,
+    10938,
+    11212
+   ],
+   "b_items": [
+    22752,
+    23723,
+    24033
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK094",
+   "dev_a": 827,
+   "dev_b": 892,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 1.495,
+   "shared_principals": [
+    "leo xiv",
+    "pope"
+   ],
+   "strength": 11.819,
+   "a_items": [
+    19028,
+    19107,
+    19345
+   ],
+   "b_items": [
+    20391,
+    20559,
+    20636
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK095",
+   "dev_a": 1461,
+   "dev_b": 1749,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 5.213,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    34969,
+    35098
+   ],
+   "b_items": [
+    43483,
+    44036,
+    44151
+   ],
+   "situation_a": 19,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK096",
+   "dev_a": 1107,
+   "dev_b": 1260,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 4.74,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    25580,
+    25860,
+    25933
+   ],
+   "b_items": [
+    28885,
+    29120,
+    29180
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK097",
+   "dev_a": 1502,
+   "dev_b": 1631,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 2.76,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    35371,
+    35380
+   ],
+   "b_items": [
+    39774
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK098",
+   "dev_a": 923,
+   "dev_b": 1819,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 23.115,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "strength": 4.691,
+   "a_items": [
+    22821,
+    22820,
+    23171
+   ],
+   "b_items": [
+    49470,
+    50347,
+    51294
+   ],
+   "situation_a": null,
+   "situation_b": 19,
+   "split": "development"
+  },
+  {
+   "case_id": "LK099",
+   "dev_a": 1010,
+   "dev_b": 1776,
+   "stratum": "S1_STRICT",
+   "tier": "S1_mid",
+   "gap_days": 18.073,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    23028,
+    23733
+   ],
+   "b_items": [
+    44828,
+    45515,
+    45597
+   ],
+   "situation_a": 14,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK100",
+   "dev_a": 1570,
+   "dev_b": 1875,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 6.06,
+   "shared_principals": [
+    "us army"
+   ],
+   "strength": 5.289,
+   "a_items": [
+    38478,
+    38600,
+    39405
+   ],
+   "b_items": [
+    48585,
+    48689,
+    51824
+   ],
+   "situation_a": null,
+   "situation_b": 31,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK101",
+   "dev_a": 1367,
+   "dev_b": 1776,
+   "stratum": "S1_STRICT",
+   "tier": "S1_mid",
+   "gap_days": 8.105,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    31832,
+    31882,
+    32911
+   ],
+   "b_items": [
+    44828,
+    45515,
+    45597
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK102",
+   "dev_a": 1614,
+   "dev_b": 1922,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 5.603,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    39438,
+    41369,
+    41404
+   ],
+   "b_items": [
+    49574,
+    49861,
+    50715
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK103",
+   "dev_a": 1456,
+   "dev_b": 1844,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 9.414,
+   "shared_principals": [
+    "vladimir putin",
+    "xi jinping"
+   ],
+   "strength": 9.765,
+   "a_items": [
+    33049,
+    34273
+   ],
+   "b_items": [
+    48064,
+    51680,
+    53319
+   ],
+   "situation_a": 25,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK104",
+   "dev_a": 708,
+   "dev_b": 973,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 7.704,
+   "shared_principals": [
+    "emmanuel macron",
+    "macron"
+   ],
+   "strength": 12.196,
+   "a_items": [
+    16036,
+    16829,
+    17297
+   ],
+   "b_items": [
+    22818,
+    22853,
+    22981
+   ],
+   "situation_a": 28,
+   "situation_b": 28,
+   "split": "development"
+  },
+  {
+   "case_id": "LK105",
+   "dev_a": 1645,
+   "dev_b": 1832,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 4.546,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    40439,
+    40464,
+    40463
+   ],
+   "b_items": [
+    47744,
+    47791,
+    47795
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK106",
+   "dev_a": 754,
+   "dev_b": 764,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 0.897,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    16255,
+    16526,
+    16988
+   ],
+   "b_items": [
+    17197,
+    17300
+   ],
+   "situation_a": 16,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK107",
+   "dev_a": 231,
+   "dev_b": 1010,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 20.574,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    4292,
+    4462,
+    4545
+   ],
+   "b_items": [
+    23028,
+    23733
+   ],
+   "situation_a": null,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK108",
+   "dev_a": 281,
+   "dev_b": 888,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 16.01,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    5560,
+    5719,
+    6598
+   ],
+   "b_items": [
+    18775,
+    20536
+   ],
+   "situation_a": 1,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK109",
+   "dev_a": 527,
+   "dev_b": 1451,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 24.162,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "strength": 4.691,
+   "a_items": [
+    11137,
+    11176
+   ],
+   "b_items": [
+    34102,
+    34168,
+    36528
+   ],
+   "situation_a": null,
+   "situation_b": 19,
+   "split": "development"
+  },
+  {
+   "case_id": "LK110",
+   "dev_a": 1042,
+   "dev_b": 1634,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 13.667,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "strength": 4.643,
+   "a_items": [
+    24695,
+    24898,
+    25463
+   ],
+   "b_items": [
+    37544,
+    40081
+   ],
+   "situation_a": null,
+   "situation_b": 2,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK111",
+   "dev_a": 1067,
+   "dev_b": 1531,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 11.55,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    25175,
+    25745,
+    25821
+   ],
+   "b_items": [
+    36516,
+    36917,
+    39538
+   ],
+   "situation_a": 1,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK112",
+   "dev_a": 656,
+   "dev_b": 802,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 3.365,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    14590,
+    14579,
+    14798
+   ],
+   "b_items": [
+    16946,
+    17096
+   ],
+   "situation_a": null,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK113",
+   "dev_a": 305,
+   "dev_b": 732,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 12.914,
+   "shared_principals": [
+    "cristiano ronaldo",
+    "ronaldo"
+   ],
+   "strength": 13.582,
+   "a_items": [
+    4923,
+    6380
+   ],
+   "b_items": [
+    16287,
+    16396,
+    16776
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK114",
+   "dev_a": 237,
+   "dev_b": 338,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 2.552,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    3516,
+    4500,
+    6084
+   ],
+   "b_items": [
+    6912,
+    7116
+   ],
+   "situation_a": 19,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK115",
+   "dev_a": 361,
+   "dev_b": 721,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 10.623,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    7450,
+    7595,
+    8236
+   ],
+   "b_items": [
+    16110,
+    16194,
+    16329
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK116",
+   "dev_a": 489,
+   "dev_b": 604,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 2.062,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    8963,
+    10158,
+    12903
+   ],
+   "b_items": [
+    12513,
+    13147,
+    14339
+   ],
+   "situation_a": null,
+   "situation_b": 4,
+   "split": "development"
+  },
+  {
+   "case_id": "LK117",
+   "dev_a": 180,
+   "dev_b": 884,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 15.927,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "strength": 4.643,
+   "a_items": [
+    3066,
+    3099,
+    4394
+   ],
+   "b_items": [
+    18712,
+    20489,
+    20943
+   ],
+   "situation_a": null,
+   "situation_b": 14,
+   "split": "development"
+  },
+  {
+   "case_id": "LK118",
+   "dev_a": 231,
+   "dev_b": 1224,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 27.354,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    4292,
+    4462,
+    4545
+   ],
+   "b_items": [
+    27993,
+    28109
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK119",
+   "dev_a": 1555,
+   "dev_b": 1730,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 3.763,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    36691,
+    38124,
+    41522
+   ],
+   "b_items": [
+    43283,
+    43385,
+    43503
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK120",
+   "dev_a": 85,
+   "dev_b": 254,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 7.773,
+   "shared_principals": [
+    "christa pike's",
+    "pike"
+   ],
+   "strength": 12.889,
+   "a_items": [
+    1510,
+    1525,
+    1663
+   ],
+   "b_items": [
+    5555,
+    5570,
+    6379
+   ],
+   "situation_a": 12,
+   "situation_b": 12,
+   "split": "development"
+  },
+  {
+   "case_id": "LK121",
+   "dev_a": 361,
+   "dev_b": 1063,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 20.052,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    7450,
+    7595,
+    8236
+   ],
+   "b_items": [
+    24982,
+    25037
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK122",
+   "dev_a": 613,
+   "dev_b": 715,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 4.292,
+   "shared_principals": [
+    "us army"
+   ],
+   "strength": 5.289,
+   "a_items": [
+    11984
+   ],
+   "b_items": [
+    15738
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK123",
+   "dev_a": 1785,
+   "dev_b": 1918,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 0.563,
+   "shared_principals": [
+    "asean"
+   ],
+   "strength": 6.301,
+   "a_items": [
+    47437,
+    47193,
+    47980
+   ],
+   "b_items": [
+    46434,
+    49689
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK124",
+   "dev_a": 1067,
+   "dev_b": 1991,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 20.031,
+   "shared_principals": [
+    "hegseth",
+    "pete hegseth"
+   ],
+   "strength": 10.98,
+   "a_items": [
+    25175,
+    25745,
+    25821
+   ],
+   "b_items": [
+    51810,
+    51905,
+    53389
+   ],
+   "situation_a": 1,
+   "situation_b": 31,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK125",
+   "dev_a": 336,
+   "dev_b": 1014,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 18.454,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    7167
+   ],
+   "b_items": [
+    23019,
+    23916
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK126",
+   "dev_a": 1014,
+   "dev_b": 1067,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 2.147,
+   "shared_principals": [
+    "us department of defense"
+   ],
+   "strength": 4.552,
+   "a_items": [
+    23019,
+    23916
+   ],
+   "b_items": [
+    25175,
+    25745,
+    25821
+   ],
+   "situation_a": null,
+   "situation_b": 1,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK127",
+   "dev_a": 65,
+   "dev_b": 512,
+   "stratum": "S2_NEAR",
+   "tier": "S2",
+   "gap_days": 15.181,
+   "shared_principals": [
+    "hamas"
+   ],
+   "strength": 6.301,
+   "a_items": [
+    1171,
+    1381,
+    1462
+   ],
+   "b_items": [
+    10766,
+    13236,
+    13499
+   ],
+   "situation_a": 4,
+   "situation_b": 4,
+   "split": "development"
+  },
+  {
+   "case_id": "LK128",
+   "dev_a": 1010,
+   "dev_b": 1224,
+   "stratum": "S1_STRICT",
+   "tier": "S1_mid",
+   "gap_days": 6.78,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    23028,
+    23733
+   ],
+   "b_items": [
+    27993,
+    28109
+   ],
+   "situation_a": 14,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK129",
+   "dev_a": 250,
+   "dev_b": 973,
+   "stratum": "S1_STRICT",
+   "tier": "S1_weak",
+   "gap_days": 20.97,
+   "shared_principals": [
+    "emmanuel macron",
+    "macron"
+   ],
+   "strength": 12.196,
+   "a_items": [
+    2924,
+    3051,
+    4937
+   ],
+   "b_items": [
+    22818,
+    22853,
+    22981
+   ],
+   "situation_a": null,
+   "situation_b": 28,
+   "split": "development"
+  },
+  {
+   "case_id": "LK130",
+   "dev_a": 656,
+   "dev_b": 888,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 4.561,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    14590,
+    14579,
+    14798
+   ],
+   "b_items": [
+    18775,
+    20536
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK131",
+   "dev_a": 574,
+   "dev_b": 694,
+   "stratum": "S1_STRICT",
+   "tier": "S1_strong",
+   "gap_days": 3.274,
+   "shared_principals": [
+    "marco rubio",
+    "rubio"
+   ],
+   "strength": 9.539,
+   "a_items": [
+    11444,
+    12404
+   ],
+   "b_items": [
+    15747,
+    15949,
+    17007
+   ],
+   "situation_a": 8,
+   "situation_b": null,
+   "split": "development"
+  },
+  {
+   "case_id": "LK132",
+   "dev_a": 271,
+   "dev_b": 393,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 3.442,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    5311,
+    5375,
+    6769
+   ],
+   "b_items": [
+    7990,
+    8174
+   ],
+   "situation_a": null,
+   "situation_b": null,
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LK133",
+   "dev_a": 564,
+   "dev_b": 701,
+   "stratum": "S3_RANDOM",
+   "tier": "S3",
+   "gap_days": 4.72,
+   "shared_principals": [],
+   "strength": null,
+   "a_items": [
+    12121,
+    12376,
+    12375
+   ],
+   "b_items": [
+    15598,
+    15931,
+    16161
+   ],
+   "situation_a": 3,
+   "situation_b": null,
+   "split": "development"
+  }
+ ],
+ "pools": {
+  "S1_STRICT": 137,
+  "S2_NEAR": 985,
+  "S3_RANDOM_7d": 507738,
+  "S3_no_shared_principal_30d": 1658280,
+  "all_pairs_30d": 1692664,
+  "S1_tiers": {
+   "S1_strong": 46,
+   "S1_mid": 46,
+   "S1_weak": 45
+  },
+  "pairs_sharing_only_hub_or_other_principal_uncovered_30d": 33262
+ }
+}

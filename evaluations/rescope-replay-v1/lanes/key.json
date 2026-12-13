@@ -1,0 +1,891 @@
+{
+ "cases": [
+  {
+   "case_id": "LN001",
+   "development_id": 711,
+   "class": "probable",
+   "size_tier": "L_11_plus",
+   "region": "iran",
+   "n_reports": 14,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    15695,
+    15855,
+    16010,
+    16051,
+    16092,
+    18139,
+    18207,
+    19777
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN002",
+   "development_id": 457,
+   "class": "confirmed",
+   "size_tier": "S_2_3",
+   "region": "china",
+   "n_reports": 3,
+   "source_count": 3,
+   "situation_id": null,
+   "shown_items": [
+    9211,
+    9337,
+    10111
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN003",
+   "development_id": 863,
+   "class": "probable",
+   "size_tier": "L_11_plus",
+   "region": "iran",
+   "n_reports": 16,
+   "source_count": 2,
+   "situation_id": 1,
+   "shown_items": [
+    17472,
+    18059,
+    19442,
+    19513,
+    19615,
+    21465,
+    21591,
+    22414
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN004",
+   "development_id": 694,
+   "class": "confirmed",
+   "size_tier": "L_11_plus",
+   "region": "china",
+   "n_reports": 21,
+   "source_count": 3,
+   "situation_id": null,
+   "shown_items": [
+    14701,
+    15648,
+    15656,
+    15747,
+    15793,
+    17400,
+    17671,
+    18376
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN005",
+   "development_id": 1004,
+   "class": "confirmed",
+   "size_tier": "L_11_plus",
+   "region": "north_korea",
+   "n_reports": 11,
+   "source_count": 4,
+   "situation_id": null,
+   "shown_items": [
+    23400,
+    23601,
+    25142,
+    25171,
+    25148,
+    25780,
+    26417,
+    26638
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN006",
+   "development_id": 757,
+   "class": "probable",
+   "size_tier": "S_2_3",
+   "region": "iran",
+   "n_reports": 2,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    16114,
+    17142
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN007",
+   "development_id": 118,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "unassigned",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": null,
+   "shown_items": [
+    1631,
+    1905
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN008",
+   "development_id": 19,
+   "class": "confirmed",
+   "size_tier": "S_2_3",
+   "region": "unassigned",
+   "n_reports": 3,
+   "source_count": 3,
+   "situation_id": 7,
+   "shown_items": [
+    349,
+    498,
+    458
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN009",
+   "development_id": 1831,
+   "class": "confirmed",
+   "size_tier": "M_4_10",
+   "region": "russia",
+   "n_reports": 9,
+   "source_count": 4,
+   "situation_id": null,
+   "shown_items": [
+    47558,
+    47555,
+    47802,
+    48154,
+    48126,
+    48450,
+    49306,
+    49632
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN010",
+   "development_id": 2162,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "north_korea",
+   "n_reports": 6,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    56381,
+    57568,
+    58261,
+    58312,
+    58526,
+    58796
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN011",
+   "development_id": 88,
+   "class": "possible",
+   "size_tier": "M_4_10",
+   "region": "china",
+   "n_reports": 10,
+   "source_count": 1,
+   "situation_id": 6,
+   "shown_items": [
+    1235,
+    1284,
+    1281,
+    1370,
+    1386,
+    1591,
+    1645,
+    1701
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN012",
+   "development_id": 998,
+   "class": "probable",
+   "size_tier": "S_2_3",
+   "region": "africa",
+   "n_reports": 2,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    22994,
+    23475
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN013",
+   "development_id": 282,
+   "class": "confirmed",
+   "size_tier": "M_4_10",
+   "region": "unassigned",
+   "n_reports": 7,
+   "source_count": 4,
+   "situation_id": null,
+   "shown_items": [
+    4552,
+    5607,
+    5629,
+    6720,
+    6805,
+    6866,
+    7203
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN014",
+   "development_id": 123,
+   "class": "confirmed",
+   "size_tier": "M_4_10",
+   "region": "north_korea",
+   "n_reports": 5,
+   "source_count": 5,
+   "situation_id": null,
+   "shown_items": [
+    1967,
+    2042,
+    2391,
+    2642,
+    4782
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN015",
+   "development_id": 1474,
+   "class": "probable",
+   "size_tier": "L_11_plus",
+   "region": "unassigned",
+   "n_reports": 11,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    33748,
+    34191,
+    34190,
+    34276,
+    34667,
+    35377,
+    35412,
+    35541
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN016",
+   "development_id": 112,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "china",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": 6,
+   "shown_items": [
+    1585,
+    1781
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN017",
+   "development_id": 25,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "china",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": 6,
+   "shown_items": [
+    353,
+    553
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN018",
+   "development_id": 671,
+   "class": "probable",
+   "size_tier": "S_2_3",
+   "region": "north_korea",
+   "n_reports": 2,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    14737,
+    14848
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN019",
+   "development_id": 1342,
+   "class": "probable",
+   "size_tier": "S_2_3",
+   "region": "russia",
+   "n_reports": 2,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    29653,
+    30650
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN020",
+   "development_id": 933,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "russia",
+   "n_reports": 4,
+   "source_count": 2,
+   "situation_id": 2,
+   "shown_items": [
+    21346,
+    21529,
+    21850,
+    22567
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN021",
+   "development_id": 86,
+   "class": "confirmed",
+   "size_tier": "L_11_plus",
+   "region": "africa",
+   "n_reports": 13,
+   "source_count": 3,
+   "situation_id": 8,
+   "shown_items": [
+    907,
+    1000,
+    1074,
+    1403,
+    1604,
+    1825,
+    1866,
+    1886
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN022",
+   "development_id": 538,
+   "class": "confirmed",
+   "size_tier": "M_4_10",
+   "region": "china",
+   "n_reports": 8,
+   "source_count": 3,
+   "situation_id": null,
+   "shown_items": [
+    9262,
+    10630,
+    11644,
+    11327,
+    11610,
+    11840,
+    11884,
+    13002
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN023",
+   "development_id": 1726,
+   "class": "confirmed",
+   "size_tier": "M_4_10",
+   "region": "iran",
+   "n_reports": 7,
+   "source_count": 3,
+   "situation_id": 1,
+   "shown_items": [
+    42999,
+    43106,
+    43150,
+    43136,
+    43240,
+    43382,
+    44046
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN024",
+   "development_id": 1060,
+   "class": "confirmed",
+   "size_tier": "S_2_3",
+   "region": "iran",
+   "n_reports": 3,
+   "source_count": 3,
+   "situation_id": null,
+   "shown_items": [
+    24842,
+    24902,
+    24969
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN025",
+   "development_id": 1607,
+   "class": "confirmed",
+   "size_tier": "L_11_plus",
+   "region": "iran",
+   "n_reports": 17,
+   "source_count": 4,
+   "situation_id": 31,
+   "shown_items": [
+    38855,
+    38851,
+    38993,
+    39038,
+    39085,
+    40487,
+    40782,
+    41576
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN026",
+   "development_id": 53,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "unassigned",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": null,
+   "shown_items": [
+    929,
+    1018
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN027",
+   "development_id": 1794,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "china",
+   "n_reports": 4,
+   "source_count": 2,
+   "situation_id": 25,
+   "shown_items": [
+    46014,
+    46445,
+    46535,
+    47427
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN028",
+   "development_id": 1800,
+   "class": "confirmed",
+   "size_tier": "S_2_3",
+   "region": "middle_east",
+   "n_reports": 3,
+   "source_count": 3,
+   "situation_id": null,
+   "shown_items": [
+    46203,
+    46339,
+    46652
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN029",
+   "development_id": 1444,
+   "class": "confirmed",
+   "size_tier": "L_11_plus",
+   "region": "russia",
+   "n_reports": 73,
+   "source_count": 7,
+   "situation_id": null,
+   "shown_items": [
+    33934,
+    33928,
+    33927,
+    33989,
+    33991,
+    40080,
+    40375,
+    40477
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN030",
+   "development_id": 1391,
+   "class": "probable",
+   "size_tier": "S_2_3",
+   "region": "unassigned",
+   "n_reports": 3,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    32390,
+    32478,
+    33492
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN031",
+   "development_id": 502,
+   "class": "confirmed",
+   "size_tier": "S_2_3",
+   "region": "russia",
+   "n_reports": 3,
+   "source_count": 3,
+   "situation_id": null,
+   "shown_items": [
+    10473,
+    10545,
+    13210
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN032",
+   "development_id": 1646,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "china",
+   "n_reports": 6,
+   "source_count": 2,
+   "situation_id": 25,
+   "shown_items": [
+    39609,
+    39852,
+    40389,
+    40454,
+    40882,
+    42478
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN033",
+   "development_id": 1058,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "africa",
+   "n_reports": 4,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    24909,
+    24835,
+    24966,
+    25186
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN034",
+   "development_id": 292,
+   "class": "probable",
+   "size_tier": "S_2_3",
+   "region": "middle_east",
+   "n_reports": 3,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    3334,
+    6065,
+    6240
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN035",
+   "development_id": 1513,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "unassigned",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": null,
+   "shown_items": [
+    34942,
+    35698
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN036",
+   "development_id": 1901,
+   "class": "probable",
+   "size_tier": "S_2_3",
+   "region": "china",
+   "n_reports": 2,
+   "source_count": 2,
+   "situation_id": 25,
+   "shown_items": [
+    48869,
+    49363
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN037",
+   "development_id": 957,
+   "class": "confirmed",
+   "size_tier": "M_4_10",
+   "region": "middle_east",
+   "n_reports": 4,
+   "source_count": 3,
+   "situation_id": null,
+   "shown_items": [
+    21942,
+    22429,
+    22465,
+    22466
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN038",
+   "development_id": 2092,
+   "class": "confirmed",
+   "size_tier": "L_11_plus",
+   "region": "middle_east",
+   "n_reports": 25,
+   "source_count": 6,
+   "situation_id": 19,
+   "shown_items": [
+    55433,
+    55347,
+    55508,
+    56835,
+    57297,
+    58566,
+    58559,
+    58810
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN039",
+   "development_id": 1077,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "unassigned",
+   "n_reports": 5,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    23891,
+    25341,
+    25536,
+    25865,
+    25996
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN040",
+   "development_id": 1616,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "africa",
+   "n_reports": 4,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    39293,
+    39625,
+    39587,
+    39690
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN041",
+   "development_id": 2146,
+   "class": "confirmed",
+   "size_tier": "M_4_10",
+   "region": "africa",
+   "n_reports": 9,
+   "source_count": 4,
+   "situation_id": null,
+   "shown_items": [
+    57390,
+    57513,
+    57610,
+    57771,
+    58167,
+    58027,
+    58090,
+    58107
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN042",
+   "development_id": 94,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "unassigned",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": null,
+   "shown_items": [
+    1053,
+    1452
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN043",
+   "development_id": 2006,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "middle_east",
+   "n_reports": 5,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    52424,
+    52718,
+    52967,
+    53023,
+    53060
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN044",
+   "development_id": 462,
+   "class": "confirmed",
+   "size_tier": "L_11_plus",
+   "region": "unassigned",
+   "n_reports": 37,
+   "source_count": 8,
+   "situation_id": null,
+   "shown_items": [
+    8535,
+    9263,
+    9301,
+    9369,
+    9823,
+    15317,
+    15341,
+    15863
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN045",
+   "development_id": 347,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "unassigned",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": null,
+   "shown_items": [
+    7227,
+    7297
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN046",
+   "development_id": 1153,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "russia",
+   "n_reports": 4,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    25961,
+    26741,
+    27193,
+    27279
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN047",
+   "development_id": 66,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "russia",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": null,
+   "shown_items": [
+    947,
+    1166
+   ],
+   "split": "development"
+  },
+  {
+   "case_id": "LN048",
+   "development_id": 1159,
+   "class": "confirmed",
+   "size_tier": "S_2_3",
+   "region": "africa",
+   "n_reports": 2,
+   "source_count": 2,
+   "situation_id": null,
+   "shown_items": [
+    26782,
+    26828
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN049",
+   "development_id": 1956,
+   "class": "probable",
+   "size_tier": "M_4_10",
+   "region": "iran",
+   "n_reports": 4,
+   "source_count": 2,
+   "situation_id": 31,
+   "shown_items": [
+    50337,
+    50439,
+    50851,
+    52165
+   ],
+   "split": "acceptance"
+  },
+  {
+   "case_id": "LN050",
+   "development_id": 1272,
+   "class": "possible",
+   "size_tier": "S_2_3",
+   "region": "unassigned",
+   "n_reports": 2,
+   "source_count": 1,
+   "situation_id": null,
+   "shown_items": [
+    29127,
+    29307
+   ],
+   "split": "development"
+  }
+ ],
+ "pools": {
+  "confirmed": 850,
+  "probable": 1211,
+  "possible": 10
+ }
+}

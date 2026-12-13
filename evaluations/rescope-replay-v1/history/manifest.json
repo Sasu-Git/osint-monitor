@@ -1,0 +1,66 @@
+{
+ "status": "FROZEN 2026-12-13",
+ "snapshot": "gold-snap.db",
+ "snapshot_sha256": "7463859a4f3537eb29447a755f252dbebc80cc01a1d855739c57b10489964c3c",
+ "seed": 20261216,
+ "script": "build_sample.py",
+ "script_sha256": "e83c3503056b0338bdfe744735a4a5e48809345ab815741ec587e890456d4cab",
+ "replaylib_sha256": "05da2b434a6662523512ddbb722090dc12728c97f3ea4b8b78d9e36263f5bc6b",
+ "parameters": {
+  "LOOKBACK_D": 90,
+  "MIN_HISTORY_D": 30,
+  "N_PRINCIPAL": 2,
+  "N_EMBED": 2,
+  "N_RANDOM": 1,
+  "SIZE_TIERS": [
+   [
+    "S_3_5",
+    3,
+    5
+   ],
+   [
+    "M_6_10",
+    6,
+    10
+   ],
+   [
+    "L_11_plus",
+    11,
+    1000000000
+   ]
+  ],
+  "PER_TIER": 10,
+  "MIN_TITLE_CHARS": 20,
+  "SHOW_R": 2,
+  "TEXT_CHARS": 600
+ },
+ "hub_df_threshold": 30,
+ "hub_count": 4,
+ "n_developments_in_snapshot": 2180,
+ "n_developments_excluded_long_horizon": 104,
+ "n_developments_eligible": 2076,
+ "pools": {
+  "L_11_plus": 87,
+  "M_6_10": 95,
+  "S_3_5": 202
+ },
+ "counts": {
+  "L_11_plus:acceptance": 5,
+  "L_11_plus:development": 5,
+  "M_6_10:acceptance": 5,
+  "M_6_10:development": 5,
+  "S_3_5:acceptance": 5,
+  "S_3_5:development": 5
+ },
+ "n_cases": 30,
+ "snapshot_first_item": "2000-06-07 04:00",
+ "split_sizes": {
+  "development": 15,
+  "acceptance": 15
+ },
+ "outputs": {
+  "cases.json": "5f783703d945cc61a4237619bbfa40eb3674d70b9c225a97ae489b71fe019b14",
+  "key.json": "b99e3ef5416bd61eaf1576dd026881e8b7ed640db04758693280e0f4e6c6aa9b",
+  "split.json": "a94b769a9435a2da48c97f700e56fbf139b1112ab5ee85282656d70cc537553b"
+ }
+}

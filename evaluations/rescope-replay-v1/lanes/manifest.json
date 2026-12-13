@@ -1,0 +1,84 @@
+{
+ "status": "FROZEN 2026-12-13",
+ "snapshot": "gold-snap.db",
+ "snapshot_sha256": "7463859a4f3537eb29447a755f252dbebc80cc01a1d855739c57b10489964c3c",
+ "seed": 20261215,
+ "script": "build_sample.py",
+ "script_sha256": "7486d2fe0c300af29e4562510087a186e23250655c0b5ed72efa6cc08fba8be3",
+ "replaylib_sha256": "05da2b434a6662523512ddbb722090dc12728c97f3ea4b8b78d9e36263f5bc6b",
+ "parameters": {
+  "QUOTA": {
+   "confirmed": 20,
+   "probable": 20,
+   "possible": 10
+  },
+  "SIZE_TIERS": [
+   [
+    "S_2_3",
+    1,
+    3
+   ],
+   [
+    "M_4_10",
+    4,
+    10
+   ],
+   [
+    "L_11_plus",
+    11,
+    1000000000
+   ]
+  ],
+  "SHOW_FIRST": 5,
+  "SHOW_LAST": 3,
+  "TEXT_CHARS": 600
+ },
+ "hub_df_threshold": 30,
+ "hub_count": 4,
+ "n_developments_in_snapshot": 2180,
+ "n_developments_excluded_long_horizon": 104,
+ "n_developments_eligible": 2076,
+ "pools": {
+  "confirmed": 850,
+  "probable": 1211,
+  "possible": 10
+ },
+ "counts": {
+  "confirmed:acceptance": 10,
+  "confirmed:development": 10,
+  "possible:acceptance": 5,
+  "possible:development": 5,
+  "probable:acceptance": 10,
+  "probable:development": 10,
+  "region africa:acceptance": 2,
+  "region africa:development": 4,
+  "region china:acceptance": 6,
+  "region china:development": 3,
+  "region iran:acceptance": 3,
+  "region iran:development": 4,
+  "region middle_east:acceptance": 3,
+  "region middle_east:development": 2,
+  "region north_korea:acceptance": 3,
+  "region north_korea:development": 1,
+  "region russia:acceptance": 3,
+  "region russia:development": 4,
+  "region unassigned:acceptance": 5,
+  "region unassigned:development": 7,
+  "size L_11_plus:acceptance": 4,
+  "size L_11_plus:development": 6,
+  "size M_4_10:acceptance": 7,
+  "size M_4_10:development": 11,
+  "size S_2_3:acceptance": 14,
+  "size S_2_3:development": 8
+ },
+ "n_cases": 50,
+ "split_sizes": {
+  "development": 25,
+  "acceptance": 25
+ },
+ "outputs": {
+  "cases.json": "bc0335fedbc6feea8443eb295c55ce86eacba0c1dcff0ff9c8c46b46cbfa54c3",
+  "key.json": "4300de661f33b75a326733341f62d693daa82caa062594ded0f937945ccd8e34",
+  "split.json": "147f49dc2ae0d82f9cbfcfef909e5390908b736e1bd3fb56652a53208bef684f"
+ }
+}

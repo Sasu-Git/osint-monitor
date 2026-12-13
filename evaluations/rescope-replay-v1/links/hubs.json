@@ -1,0 +1,25 @@
+{
+ "hub_df_threshold": 30,
+ "hubs": [
+  {
+   "key": "trump",
+   "type": "PERSON",
+   "df": 123
+  },
+  {
+   "key": "donald trump",
+   "type": "PERSON",
+   "df": 80
+  },
+  {
+   "key": "european union",
+   "type": "ORG",
+   "df": 42
+  },
+  {
+   "key": "united nations",
+   "type": "ORG",
+   "df": 32
+  }
+ ]
+}
