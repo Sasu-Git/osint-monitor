@@ -1,1 +1,1269 @@
-{}
+1354:
+  action_type: sanctions
+  intent: occurred
+  agent:
+  - USA
+  target:
+  - Chinese Companies supplying Cuba
+  speaker:
+  - Rubio, US State Department
+  speaker_is_political: 'yes'
+  note: null
+1375:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Re-reviewed against the explicit out-of-scope rule for crime; replaces the previous commentary label.
+1385:
+  action_type: military_action
+  intent: occurred
+  agent:
+  - Russia
+  target:
+  - Ukraine
+  speaker: []
+  speaker_is_political: n.a.
+  note: both political and non political speakers, different events for the same Situation
+1388:
+  action_type: significant_statement
+  intent: occurred
+  agent:
+  - court
+  target:
+  - U.S. Navy
+  speaker:
+  - court
+  speaker_is_political: 'yes'
+  note: The opinion found disparate treatment in the Saildrone MUSV proposal evaluation; court not named in supplied text.
+1395:
+  action_type: other
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: 'Following user guidance: classify the observed construction as other until weapons use is confirmed. Reports do not
+    identify who carried out the construction.'
+1404:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - Irish media organizations
+  speaker: []
+  speaker_is_political: n.a.
+  note: Bomb threats prompted evacuations; threat sender not identified.
+1405:
+  action_type: policy_change
+  intent: occurred
+  agent:
+  - Donald Trump
+  target:
+  - future presidents
+  speaker: []
+  speaker_is_political: n.a.
+  note: Trump signed an order restricting changes to the Oval Office.
+1406:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: 'Market coverage: stock declines driven by technology sector and AI slowdown concerns.'
+1414:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose unknown for this roundup; intent recorded as occurred for the coverage/publication event.
+1417:
+  action_type: policy_change
+  intent: occurred
+  agent:
+  - National Peoples Congress Standing Committee
+  target:
+  - cross-border corruption
+  speaker: []
+  speaker_is_political: n.a.
+  note: China top legislature passed the Anti-Cross-Border Corruption Law, effective immediately.
+1418:
+  action_type: other
+  intent: occurred
+  agent:
+  - European Union
+  target:
+  - possible misuse of EU rail funds in Spain
+  speaker:
+  - prosecutors
+  speaker_is_political: 'yes'
+  note: EU investigation opened into possible misuse of rail renovation funds after the Madrid crash.
+1426:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Zoo animal debut / cultural-interest coverage.
+1431:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose unknown because the case is a noisy cluster of unrelated reports.
+1433:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Property and lifestyle coverage of the Flatiron conversion into luxury apartments.
+1434:
+  action_type: military_action
+  intent: occurred
+  agent:
+  - Russia
+  target:
+  - Kyiv
+  speaker: []
+  speaker_is_political: n.a.
+  note: Multiple reports describe Russian ballistic missile strikes on Kyiv with civilian casualties and infrastructure damage.
+1440:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Sports feature about refugee athletes at the Youth Olympic Games.
+1461:
+  action_type: policy_change
+  intent: announced_planned
+  agent:
+  - Israel
+  target:
+  - 14 foreign pro-Palestinian activists
+  speaker:
+  - Israeli authorities
+  speaker_is_political: 'yes'
+  note: User chose policy_change / announced_planned; a related report says the deportations were carried out.
+1463:
+  action_type: other
+  intent: occurred
+  agent:
+  - rain
+  target:
+  - tents sheltering displaced people in Gaza
+  speaker:
+  - Hamas government press office
+  speaker_is_political: 'yes'
+  note: Hamas government press office reports rain flooded the tents; Israel-Hamas accounts differ on access to shelter supplies.
+1468:
+  action_type: other
+  intent: occurred
+  agent:
+  - protesters
+  target:
+  - Israeli attacks on Palestine and Lebanon
+  speaker: []
+  speaker_is_political: n.a.
+  note: Public protest in Sweden; source gives no named speaker.
+1477:
+  action_type: policy_change
+  intent: occurred
+  agent:
+  - Donald Trump
+  target:
+  - Democrats
+  speaker:
+  - Donald Trump
+  speaker_is_political: 'yes'
+  note: Trump reportedly ordered the DOJ investigation and described Democrats as threatening people.
+1480:
+  action_type: security_incident
+  intent: occurred
+  agent:
+  - Kremlin
+  target:
+  - Novaya Gazeta
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose security_incident; report attributes outlet closure to Kremlin harassment.
+1492:
+  action_type: multilateral_meeting
+  intent: announced_planned
+  agent:
+  - France
+  - European Union
+  target:
+  - Russia
+  - Ukraine
+  speaker:
+  - Jean-Noel Barrot
+  speaker_is_political: 'yes'
+  note: French foreign minister says France and European representatives will attend scheduled Russia-Ukraine talks in Abu
+    Dhabi.
+1496:
+  action_type: policy_change
+  intent: hypothetical
+  agent:
+  - Swiss neutrality proponents
+  target:
+  - easing of arms exports
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose policy_change / hypothetical; provided text is headline-only and refers to a vote challenging arms firms.
+1507:
+  action_type: security_incident
+  intent: occurred
+  agent:
+  - Moscow police
+  target:
+  - over 200 people detained in Moscow
+  speaker:
+  - detainees
+  speaker_is_political: 'no'
+  note: The mass detentions are reported as fact; detainees allege police pressure to sign military contracts and other mistreatment.
+1511:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Crime/sentencing coverage; explicitly out of scope under the task instructions.
+1513:
+  action_type: security_incident
+  intent: occurred
+  agent:
+  - Israeli authorities
+  target:
+  - Italian olive-harvesting activists
+  speaker:
+  - Marco Cola
+  speaker_is_political: 'no'
+  note: Detention is reported as fact; the quoted activist alleges mistreatment in custody.
+1517:
+  action_type: commentary
+  intent: occurred
+  agent: []
+  target: []
+  speaker:
+  - Giorgia Meloni
+  speaker_is_political: 'yes'
+  note: Anniversary coverage includes Meloni characterizing the fall of the Berlin Wall as a turning point for Europe.
+1518:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - steel factory workers
+  speaker:
+  - governor's office
+  speaker_is_political: 'yes'
+  note: Explosion at an iron and steel factory killed six and injured others; governor office gave casualty updates.
+1519:
+  action_type: policy_change
+  intent: hypothetical
+  agent:
+  - French government
+  target:
+  - minimum wage
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose policy_change / hypothetical; government is reportedly weighing an increase, with no decision announced.
+1524:
+  action_type: other
+  intent: occurred
+  agent:
+  - Thomas Massie
+  target:
+  - Pete Hegseth
+  speaker:
+  - Thomas Massie
+  speaker_is_political: 'yes'
+  note: Massie formally introduced an impeachment resolution against Hegseth.
+1527:
+  action_type: commentary
+  intent: occurred
+  agent:
+  - Democrats
+  target:
+  - Republican policies in Texas
+  speaker: []
+  speaker_is_political: n.a.
+  note: Political analysis of Democrats facing the challenge of undoing Republican policies after the Texas election.
+1540:
+  action_type: diplomatic_visit
+  intent: occurred
+  agent:
+  - Luiz Inacio Lula da Silva
+  target:
+  - Turkey
+  speaker: []
+  speaker_is_political: n.a.
+  note: Brazilian president Lula travelled to Turkey to attend COP31.
+1541:
+  action_type: policy_change
+  intent: occurred
+  agent:
+  - California voters
+  target:
+  - proposed 5% wealth tax on billionaires
+  speaker: []
+  speaker_is_political: n.a.
+  note: California voters rejected the proposed billionaire wealth tax in a referendum.
+1544:
+  action_type: unknown
+  intent: reported_allegation
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose unknown until confirmation; only a GDELT headline is available and no article text confirms the reported
+    movement.
+1548:
+  action_type: commentary
+  intent: occurred
+  agent:
+  - Donald Trump
+  target:
+  - UFO encounter accounts by Air Force pilots
+  speaker:
+  - Donald Trump
+  speaker_is_political: 'yes'
+  note: Trump recounted pilot accounts and said he remained sceptical.
+1564:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose out of scope; food and school-menu coverage.
+1567:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Sexual misconduct and criminal allegations are out of scope under the task rules.
+1581:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: The case is criminal charges for plotting terror attacks; crime is explicitly out of scope under the instructions.
+1589:
+  action_type: significant_statement
+  intent: reported_allegation
+  agent:
+  - Mansour Abbas
+  target:
+  - recognition of Hamas as a terrorist organization
+  speaker:
+  - Ynet
+  speaker_is_political: 'no'
+  note: Media reports ongoing talks about Abbas recognizing Hamas; he has not denied the report.
+1596:
+  action_type: other
+  intent: occurred
+  agent:
+  - Kennedy family
+  target:
+  - Trump arch
+  speaker: []
+  speaker_is_political: n.a.
+  note: Kennedy family joined legal proceedings challenging Trump arch, according to headline.
+1604:
+  action_type: election
+  intent: announced_planned
+  agent:
+  - Eric Zemmour
+  target:
+  - French presidency
+  speaker: []
+  speaker_is_political: n.a.
+  note: Zemmour launched his second presidential bid.
+1621:
+  action_type: commentary
+  intent: occurred
+  agent:
+  - Santiago Abascal
+  target:
+  - Pedro Sanchez
+  speaker:
+  - Santiago Abascal
+  speaker_is_political: 'yes'
+  note: Abascal made political remarks on a public television comedy program and drew criticism.
+1626:
+  action_type: commentary
+  intent: occurred
+  agent: []
+  target:
+  - peace
+  speaker:
+  - Antiwar.com
+  speaker_is_political: 'no'
+  note: An editorial commentary argues that Armistice Day is a day for peace.
+1629:
+  action_type: other
+  intent: occurred
+  agent:
+  - Brazilian electoral court
+  target:
+  - Meta
+  speaker:
+  - Brazilian electoral court
+  speaker_is_political: 'yes'
+  note: Brazilian electoral court fined Meta and found no evidence of deliberate election bias.
+1641:
+  action_type: election
+  intent: occurred
+  agent:
+  - Maria Elvira Salazar
+  target:
+  - Florida congressional seat
+  speaker: []
+  speaker_is_political: n.a.
+  note: Salazar retained her congressional seat after a recount.
+1648:
+  action_type: other
+  intent: occurred
+  agent:
+  - Daniel Ortega
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Nicaraguan president Ortega reappeared publicly after more than two months away; no target is stated.
+1660:
+  action_type: significant_statement
+  intent: hypothetical
+  agent:
+  - Volodymyr Zelensky
+  target:
+  - testing the first European ballistic missile defense system
+  speaker:
+  - Volodymyr Zelensky
+  speaker_is_political: 'yes'
+  note: Zelensky expressed hope that the system could be tested this winter; no confirmed test schedule.
+1662:
+  action_type: other
+  intent: occurred
+  agent:
+  - sentinel at Tomb of the Unknown Soldier
+  target:
+  - Pete Hegseth
+  speaker:
+  - sentinel at Tomb of the Unknown Soldier
+  speaker_is_political: 'yes'
+  note: A sentry publicly reprimanded Hegseth and his party for talking and taking selfies at the Tomb.
+1665:
+  action_type: diplomatic_visit
+  intent: occurred
+  agent:
+  - Ursula von der Leyen
+  target:
+  - Romania
+  - Bulgaria
+  speaker: []
+  speaker_is_political: n.a.
+  note: European Commission president visited Romania and Bulgaria and reaffirmed EU solidarity.
+1666:
+  action_type: warning
+  intent: occurred
+  agent:
+  - G7 foreign ministers
+  target:
+  - China
+  speaker:
+  - G7 foreign ministers
+  speaker_is_political: 'yes'
+  note: G7 foreign ministers stated that Chinese actions east of Taiwan threaten stability.
+1672:
+  action_type: warning
+  intent: occurred
+  agent:
+  - United Nations
+  target:
+  - Lebanon
+  speaker:
+  - United Nations
+  speaker_is_political: 'yes'
+  note: UN warns that acute food shortages in Lebanon could escalate without urgent action.
+1691:
+  action_type: policy_change
+  intent: occurred
+  agent:
+  - Board of Governors of the Federal Reserve System
+  target:
+  - asset threshold affecting Reserve Bank stockholder dividend rates
+  speaker: []
+  speaker_is_political: n.a.
+  note: Federal Reserve Board published a final rule adjusting the asset threshold in Regulation I.
+1729:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Investment advice and market outlook for a publicly traded company.
+1737:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: ICC investigation into alleged crimes; crime-related legal proceedings are out of scope under the instructions.
+1741:
+  action_type: security_incident
+  intent: occurred
+  agent:
+  - Atlantic Asphalt tanker
+  target:
+  - American Heritage ferry and its passengers
+  speaker:
+  - Louisiana port authorities
+  speaker_is_political: 'yes'
+  note: Tanker collision sank passenger ferry; cause remains under investigation.
+1747:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose unknown because the oil-supply headline and attached Norway court story do not match.
+1752:
+  action_type: significant_statement
+  intent: occurred
+  agent:
+  - Scott Bessent
+  target:
+  - interest rate hikes
+  speaker:
+  - Scott Bessent
+  speaker_is_political: 'yes'
+  note: Treasury Secretary Bessent said excessive rate hikes would be inappropriate as the energy shock nears its end.
+1757:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose unknown because the terrorist-list headline and attached FAA suspension story do not match.
+1761:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose unknown because the cluster bundles multiple separate climate and policy actions.
+1767:
+  action_type: other
+  intent: occurred
+  agent:
+  - eight hunger-striking detainees
+  target:
+  - Venezuelan prison authorities
+  speaker:
+  - Venezuelan Prison Observatory
+  speaker_is_political: 'no'
+  note: The detainees began a hunger strike; a prison-monitoring NGO reports their health has deteriorated.
+1775:
+  action_type: significant_statement
+  intent: occurred
+  agent:
+  - Gadi Eisenkot
+  target:
+  - Benjamin Netanyahu
+  speaker:
+  - Gadi Eisenkot
+  speaker_is_political: 'yes'
+  note: Eisenkot called Netanyahu proposal for unity talks a propaganda maneuver and said negotiating teams already scheduled
+    a meeting.
+1789:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose unknown because the protest-arrest headline and attached cyberattack report do not match.
+1790:
+  action_type: security_incident
+  intent: occurred
+  agent:
+  - European Union forces
+  target:
+  - suspected Russian shadow-fleet tanker
+  speaker:
+  - Kaja Kallas
+  speaker_is_political: 'yes'
+  note: EU forces boarded a suspected Russian shadow-fleet tanker in the Mediterranean; Kallas reported it.
+1796:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Anniversary / media-culture coverage.
+1807:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Obituary of a Mexican drug-trade figure; crime and obituaries are out of scope.
+1810:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Cultural novelty / military gift-shop feature.
+1813:
+  action_type: security_incident
+  intent: occurred
+  agent:
+  - United Launch Alliance
+  target:
+  - Amazon Leo satellite payload
+  speaker: []
+  speaker_is_political: n.a.
+  note: Vulcan rocket failed shortly after liftoff and destroyed 40 Amazon satellites.
+1816:
+  action_type: summit
+  intent: occurred
+  agent:
+  - Southeast Asian heads of state
+  - global leaders
+  target:
+  - regional issues
+  speaker: []
+  speaker_is_political: n.a.
+  note: Regional and global leaders met at the ASEAN summit.
+1828:
+  action_type: military_action
+  intent: occurred
+  agent:
+  - Russia
+  target:
+  - Ukraine
+  speaker: []
+  speaker_is_political: n.a.
+  note: Multiple Russian attacks across Ukraine killed three people.
+1831:
+  action_type: warning
+  intent: occurred
+  agent:
+  - Swiss researchers
+  target:
+  - autonomous weapons
+  speaker:
+  - Swiss researchers
+  speaker_is_political: 'no'
+  note: Swiss researchers warn about risks from autonomous weapons.
+1832:
+  action_type: negotiation
+  intent: occurred
+  agent:
+  - EU foreign ministers
+  target:
+  - composition of the European team for Ukraine-Russia negotiations
+  speaker: []
+  speaker_is_political: n.a.
+  note: EU foreign ministers disagreed about the composition of the team that would negotiate on Ukraine.
+1834:
+  action_type: negotiation
+  intent: occurred
+  agent:
+  - United States
+  - China
+  target:
+  - military crisis pact
+  speaker: []
+  speaker_is_political: n.a.
+  note: US and Chinese officials are seeking common ground on a pact for military crises.
+1835:
+  action_type: significant_statement
+  intent: occurred
+  agent:
+  - European Union Agency for Cybersecurity
+  target:
+  - AI-related vulnerabilities
+  speaker:
+  - European Union Agency for Cybersecurity
+  speaker_is_political: 'yes'
+  note: EU cyber agency reports a sharp increase in vulnerabilities associated with AI.
+1836:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Cultural commemoration of Guatemalan writer Miguel Angel Asturias.
+1849:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Mass-shooting crime coverage; crime is explicitly out of scope.
+1865:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - cargo ship and crew
+  speaker:
+  - Bulgarian Transport Ministry
+  speaker_is_political: 'yes'
+  note: Cargo ship capsized off Bulgaria; all 12 crew members were rescued.
+1870:
+  action_type: policy_change
+  intent: hypothetical
+  agent:
+  - Marine Le Pen
+  target:
+  - French financial aid to Ukraine
+  speaker:
+  - Marine Le Pen
+  speaker_is_political: 'yes'
+  note: Le Pen says she would end Ukraine financial aid if elected.
+1875:
+  action_type: military_action
+  intent: announced_planned
+  agent:
+  - US Army
+  target:
+  - US troop shelters in Israel
+  - Saudi Arabia
+  - Lebanon
+  speaker:
+  - US Army
+  speaker_is_political: 'yes'
+  note: Army announced plans for 17 concrete bunkers to protect troops from indirect fire.
+1880:
+  action_type: security_incident
+  intent: occurred
+  agent:
+  - Paraguay government
+  target:
+  - former Paraguayan president
+  speaker: []
+  speaker_is_political: n.a.
+  note: Ousted president was transferred to a military prison.
+1886:
+  action_type: negotiation
+  intent: announced_planned
+  agent:
+  - Russia
+  target:
+  - Ukraine
+  speaker:
+  - Sergey Lavrov
+  speaker_is_political: 'yes'
+  note: Lavrov said Russia will negotiate to meet the objectives Putin set in 2024.
+1897:
+  action_type: sanctions
+  intent: occurred
+  agent:
+  - European Union
+  target:
+  - Russian individuals and entities
+  speaker: []
+  speaker_is_political: n.a.
+  note: EU approved new sanctions against Russian people and entities.
+1898:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Business and automotive-market analysis.
+1901:
+  action_type: significant_statement
+  intent: hypothetical
+  agent:
+  - Chinese spaceplanes
+  target:
+  - targets worldwide
+  speaker:
+  - study authors
+  speaker_is_political: 'no'
+  note: Study presents a hypothetical capability; the report says the observed spacecraft identity is not confirmed.
+1907:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: NewsNow category/index page with no specific event to label; intent recorded as publication.
+1915:
+  action_type: sanctions
+  intent: occurred
+  agent:
+  - European Union
+  target:
+  - Russian banks
+  - energy companies
+  - disinformation networks
+  speaker: []
+  speaker_is_political: n.a.
+  note: EU approved a new sanctions package targeting Russian entities and networks.
+1916:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Sports coverage of Formula One champion entering the Dakar Rally.
+1920:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Sports record in freediving.
+1921:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Crime-related allegation about Jeffrey Epstein; crime is explicitly out of scope.
+1927:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - Russian military aircraft and crew
+  speaker: []
+  speaker_is_political: n.a.
+  note: Russian military aircraft crashed; reports do not identify the cause.
+1928:
+  action_type: other
+  intent: announced_planned
+  agent:
+  - French public-sector unions
+  target:
+  - public-sector pay rises
+  speaker:
+  - French public-sector unions
+  speaker_is_political: 'no'
+  note: Unions called for a nationwide public-sector strike and demonstrations to press for pay rises.
+1934:
+  action_type: commentary
+  intent: occurred
+  agent: []
+  target:
+  - Russia frozen conflicts
+  speaker: []
+  speaker_is_political: n.a.
+  note: Analysis/commentary on unresolved conflicts involving Russia.
+1952:
+  action_type: agreement
+  intent: occurred
+  agent:
+  - United States
+  - allies
+  target:
+  - AI supply chain resilience against China
+  speaker: []
+  speaker_is_political: n.a.
+  note: US and allied governments signed an agreement to protect the AI supply chain from China.
+1958:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Headline is truncated and no article text is supplied; no specific action can be identified.
+1962:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Nature and cultural feature about Christmas Island red crabs.
+1972:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Video-game review and culture coverage.
+1978:
+  action_type: significant_statement
+  intent: reported_allegation
+  agent:
+  - Luiz Inacio Lula da Silva
+  target:
+  - Pedro Sanchez campaign
+  speaker:
+  - Luiz Inacio Lula da Silva
+  speaker_is_political: 'yes'
+  note: User chose significant_statement / reported_allegation; the lead claim of Lula participation is not corroborated by
+    the attached unrelated cluster items.
+1986:
+  action_type: deployment
+  intent: occurred
+  agent:
+  - NATO
+  target:
+  - Starlift satellite launch program
+  speaker: []
+  speaker_is_political: n.a.
+  note: NATO launched an 11-nation satellite program.
+1987:
+  action_type: security_incident
+  intent: reported_allegation
+  agent:
+  - United States forces
+  target:
+  - Ecuadorian fishing boat La Negra Francisca Duarte II
+  speaker:
+  - Ecuadorian fishermen
+  speaker_is_political: 'no'
+  note: Fishermen allege a US drone strike sank their vessel; they filed suit seeking compensation and an end to operations.
+1995:
+  action_type: bilateral_meeting
+  intent: occurred
+  agent:
+  - Sanae Takaichi
+  - Vladimir Putin
+  target:
+  - Japan-Russia relations
+  speaker: []
+  speaker_is_political: n.a.
+  note: Japanese Prime Minister Takaichi met Russian President Putin on the sidelines of the APEC summit.
+1999:
+  action_type: economic_action
+  intent: announced_planned
+  agent:
+  - US Department of Defense
+  target:
+  - US defense budget and military programs
+  speaker: []
+  speaker_is_political: n.a.
+  note: Pentagon budget proposal is expected to trigger negotiations over defense priorities in Congress.
+2004:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Business-to-business meeting about investment and trade.
+2024:
+  action_type: commentary
+  intent: occurred
+  agent: []
+  target:
+  - Russian strike drones and Western components
+  speaker: []
+  speaker_is_political: n.a.
+  note: Analysis of Western and Chinese components in Russian strike drones.
+2030:
+  action_type: warning
+  intent: occurred
+  agent:
+  - Government Accountability Office
+  target:
+  - Pentagon munitions production planning
+  speaker:
+  - Government Accountability Office
+  speaker_is_political: 'yes'
+  note: GAO warned that DoD lacks an overarching plan linking production and funding to requirements.
+2033:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Sports doping-ban coverage.
+2035:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - European Commission
+  speaker:
+  - Thomas Regnier
+  speaker_is_political: 'yes'
+  note: European Commission confirmed an AI-assisted cyberattack; perpetrator not identified.
+2043:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Financial-market and IPO analysis.
+2049:
+  action_type: other
+  intent: occurred
+  agent:
+  - Colombian unions
+  - opposition groups
+  target:
+  - tax reform
+  speaker: []
+  speaker_is_political: n.a.
+  note: Unions and opposition groups protested a proposed tax reform.
+2052:
+  action_type: summit
+  intent: announced_planned
+  agent:
+  - United Kingdom
+  - European Union
+  target:
+  - UK-EU relationship
+  speaker:
+  - Andy Burnham
+  speaker_is_political: 'yes'
+  note: UK-EU summit is scheduled for the following day; Burnham advocates rapprochement.
+2053:
+  action_type: commentary
+  intent: occurred
+  agent:
+  - column author
+  target:
+  - Gen Z protests in Europe and South Korea
+  speaker:
+  - column author
+  speaker_is_political: 'no'
+  note: Opinion column comparing youth protest movements.
+2054:
+  action_type: security_incident
+  intent: occurred
+  agent:
+  - US Army
+  target:
+  - residents of the Iowa town
+  speaker: []
+  speaker_is_political: n.a.
+  note: Army detonation left lead that may pose health risks to local residents.
+2055:
+  action_type: unknown
+  intent: occurred
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose unknown because only a NaturalNews headline is available and the underlying test claim cannot be assessed
+    from the case text.
+2059:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Criminal-assault court case; crime is explicitly out of scope.
+2068:
+  action_type: election
+  intent: announced_planned
+  agent:
+  - Dominique de Villepin
+  target:
+  - French presidency
+  speaker: []
+  speaker_is_political: n.a.
+  note: Former prime minister is expected to formally launch a presidential campaign.
+2069:
+  action_type: other
+  intent: occurred
+  agent:
+  - Pedro Sanchez
+  - Alberto Nunez Feijoo
+  target:
+  - undecided Spanish voters
+  speaker:
+  - Pedro Sanchez
+  - Alberto Nunez Feijoo
+  speaker_is_political: 'yes'
+  note: The two leading candidates held a televised election debate.
+2070:
+  action_type: policy_change
+  intent: announced_planned
+  agent:
+  - Netherlands government
+  target:
+  - Dutch defense industry
+  speaker: []
+  speaker_is_political: n.a.
+  note: Netherlands presented a funded plan to expand defense-industrial capacity by 2030.
+2088:
+  action_type: warning
+  intent: occurred
+  agent:
+  - Mark Rutte
+  target:
+  - incident in Poland
+  speaker:
+  - Mark Rutte
+  speaker_is_political: 'yes'
+  note: Rutte called the Poland incident dangerous and linked it to the war in Ukraine.
+2091:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Food and cultural feature about cheese.
+2098:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - US infrastructure and consumers
+  speaker: []
+  speaker_is_political: n.a.
+  note: User chose security_incident; reports describe outages but do not identify a specific cause or perpetrator.
+2105:
+  action_type: security_incident
+  intent: reported_allegation
+  agent: []
+  target:
+  - FBI National Crime Information Center
+  speaker:
+  - CNN
+  speaker_is_political: 'no'
+  note: CNN, citing people briefed on the FBI investigation, reported a suspected intrusion into the crime-information database;
+    perpetrator not identified.
+2124:
+  action_type: military_action
+  intent: occurred
+  agent:
+  - Israeli military
+  target:
+  - humanitarian aid vehicle and its occupants in Gaza
+  speaker: []
+  speaker_is_political: n.a.
+  note: Israeli forces bombed a vehicle distributing humanitarian aid, killing three people.
+2129:
+  action_type: commentary
+  intent: occurred
+  agent: []
+  target:
+  - FARC and the Colombia peace process
+  speaker: []
+  speaker_is_political: n.a.
+  note: Retrospective analysis of FARC ten years after the peace agreement.
+2135:
+  action_type: negotiation
+  intent: occurred
+  agent:
+  - COP31 negotiators
+  target:
+  - fossil-fuel phaseout
+  speaker: []
+  speaker_is_political: n.a.
+  note: COP31 draft omits the fossil-fuel phaseout language, reflecting a negotiating impasse.
+2139:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - workers at Indonesian confectionery factory
+  speaker: []
+  speaker_is_political: n.a.
+  note: Factory fire left dozens missing.
+2140:
+  action_type: arms_transfer
+  intent: announced_planned
+  agent:
+  - United Kingdom
+  target:
+  - Ukraine
+  speaker: []
+  speaker_is_political: n.a.
+  note: UK plans to produce long-range drones in Britain for Ukraine.
+2153:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Film and cultural-interview coverage.
+2161:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - Russian warship
+  speaker: []
+  speaker_is_political: n.a.
+  note: An explosion sank a Russian warship; cause and responsibility are not established in the lead.
+2163:
+  action_type: security_incident
+  intent: reported_allegation
+  agent: []
+  target:
+  - Russian ship in Benghazi
+  speaker:
+  - Eastern Libyan administration
+  speaker_is_political: 'yes'
+  note: Eastern Libyan authorities report an explosion and suspect a drone strike; attacker not identified.
+2167:
+  action_type: out_of_scope
+  intent: null
+  agent: []
+  target: []
+  speaker: []
+  speaker_is_political: n.a.
+  note: Humorous press-dinner / entertainment coverage.
+2172:
+  action_type: significant_statement
+  intent: called_for
+  agent:
+  - Colombian Ministry of Communications
+  target:
+  - Gustavo Petro X account
+  speaker:
+  - Colombian Ministry of Communications
+  speaker_is_political: 'yes'
+  note: Colombia requested that X suspend Petro account, citing possible incitement to violence.
+2173:
+  action_type: security_incident
+  intent: occurred
+  agent: []
+  target:
+  - workers at Indonesian confectionery factory
+  speaker: []
+  speaker_is_political: n.a.
+  note: Confectionery factory fire killed three people and left 36 missing.
