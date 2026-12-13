@@ -39,4 +39,18 @@ for the future scorer (hash in `manifest.json` `outputs`).
 
 ## Amendments
 
-None.
+### A1, 2026-12-13: agent-drafted labels (owner ruling)
+
+Labels are no longer all owner judgments. On the owner's instruction ("agents draft, I confirm only where necessary"), 75 of
+the 93 cases still unlabelled were filled from a blind shadow annotator (`data/eval/rescope-shadow-20261213/links-agent.jsonl`,
+not committed; it never read `key.json`, `labels.yaml` or the history). Only cases where the annotator said `high` confidence
+were written; each carries a note starting `agent-draft`, and its first history line is the agent label. The annotator agreed with
+the owner on 38 of the 40 cases the owner labelled first, including every one of those it marked `high` (the 2 disagreements were
+`low` and `medium`). The other 18 cases (low or medium agent confidence) are left for the owner to label blind. The owner may
+override any draft, and the edit is kept in the history. Spec, samples, split and measures are unchanged.
+Later the same day, on a further owner instruction ("label remaining labels"), the 12 cases still blank were also filled from the
+same annotator at its `low`/`medium` confidence (LK033, LK070, LK074, LK077, LK086, LK087, LK094, LK104, LK109, LK120, LK123,
+LK128); the owner had meanwhile labelled LK039, LK053, LK056, LK058, LK067 and LK068 blind. Final provenance: 46 owner-first,
+87 `agent-draft` (75 high, 12 low/medium). The annotator never used CANNOT_TELL, where the owner chose it on 3 of those 6.
+Scoring consequence: a score on `agent-draft` cases measures agreement with that annotator as accepted by the owner, not a
+blind owner judgment; report it separately from owner-first cases.

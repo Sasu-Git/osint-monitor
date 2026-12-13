@@ -1,0 +1,675 @@
+LK001:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK002:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK003:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK004:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: Las repercusiones del escándalo de Nvidia se ciernen sobre la cumbre entre Trump y Xi
+  note: null
+LK005:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK006:
+  label: SAME_EPISODE
+  confidence: high
+  passage: Bushby cruzó el puente Humber a través de una espesa niebla en la última etapa de su travesía de 49.890 km
+  note: null
+LK007:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK008:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK009:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK010:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK011:
+  label: SAME_EPISODE
+  confidence: high
+  passage: Andy Burnham said on Monday that it is time to admit that Brexit has not delivered for the UK
+  note: null
+LK012:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK013:
+  label: SAME_EPISODE
+  confidence: high
+  passage: Prime Minister Benjamin Netanyahu has refused to take any personal responsibility for what happened or order a
+    state inquiry.
+  note: null
+LK014:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK015:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK016:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK017:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK018:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK019:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK020:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK021:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK022:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK023:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK024:
+  label: RECURRING_SEPARATE_OCCURRENCE
+  confidence: high
+  passage: The SM-6 award is the latest in a series of large munitions contracts the Pentagon has pursued this year
+  note: null
+LK025:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Pope/Zelensky call and audience vs UN climate report.'
+LK026:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): BAE counter-drone deal vs UFO files release.'
+LK027:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK028:
+  label: SAME_EPISODE
+  confidence: high
+  passage: Australian MP Helen Haines loses both legs following an attack
+  note: null
+LK029:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK030:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK031:
+  label: SAME_EPISODE
+  confidence: high
+  passage: Pentagon needs $50B for mass drone production, Hegseth says
+  note: 'agent-draft (links-agent.jsonl): Same Hegseth AUSA appearance, same day.'
+LK032:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK033:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: low
+  passage: Israelis will vote Tuesday (October 27) in the first national elections since Hamas' Oct. 7, 2023, attack
+  note: 'agent-draft (links-agent.jsonl): Election framed as referendum on Netanyahu''s Oct 7 record; accountability storyline
+    continues.'
+LK034:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK035:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK036:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK037:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK038:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK039:
+  label: CANNOT_TELL
+  confidence: high
+  passage: Talks between China, the US and Russia could yield a commitment to control AI in nuclear arsenals
+  note: null
+LK040:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK041:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK042:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK043:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK044:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: null
+LK045:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: The change was announced amid backlash over the school's handling of gang rape allegations involving a fraternity
+    on campus.
+  note: null
+LK046:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Army basing overview vs US soldier spy arrest.'
+LK047:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Iceland vs Rubio Uzbekistan/India.'
+LK048:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): China plenum/Xi tracker vs FAA and Nvidia scandal.'
+LK049:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Golden Dome vs Iowa explosives.'
+LK050:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Iceland vs Rubio Cuba CIA call.'
+LK051:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): AUSA remarks vs Hegseth impeachment pressure.'
+LK052:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio France trip vs Federalist Society speech.'
+LK053:
+  label: CANNOT_TELL
+  confidence: high
+  passage: Le richieste dell'Iran "non sono solo inaccettabili", ma in "alcuni casi scandalose e ridicole".
+  note: null
+LK054:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Kaliningrad warning vs Pope-Putin call.'
+LK055:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Iran war cost vs Alaska Senate race.'
+LK056:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: The Pope underwent surgery in to remove a tumour on the lower part of his right lung and is gradually resuming
+    his duties.
+  note: null
+LK057:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Philippines visit vs military education overhaul.'
+LK058:
+  label: DIFFERENT
+  confidence: high
+  passage: Israelis are voting in a pivotal election Tuesday as their country is embroiled in unresolved wars, still reeling
+    from Hamas’ 2023 attack and deeply divided over the character of the state and the right person to lead it.
+  note: null
+LK059:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Ethiopia call vs Rubio India visit.'
+LK060:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Army drones/robotics vs dining programs.'
+LK061:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Macron Ukraine call vs Macron Gulf diesel tour.'
+LK062:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: El Salvador confirma que envió más de 2.000 soldados a Haití para rescatar a los cuatro militares desaparecidos
+    por las bandas criminales
+  note: 'agent-draft (links-agent.jsonl): B is the military response announced in A (Bukele ultimatum and rescue operation).'
+LK063:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): M51 missile test vs Macron Gulf diesel tour.'
+LK064:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Pope-Putin call vs US-China trade call.'
+LK065:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): COP31 zero waste vs Iran content farms.'
+LK066:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Ethiopia call vs Kremlin arms talks / Rubio Ukraine arms.'
+LK067:
+  label: DIFFERENT
+  confidence: high
+  passage: Office of the Spokesman Secretary Rubio’s Meeting with Venezuelan Foreign Minister Blanco Readout November 2, 2026
+    Secretary of State Marco Rubio met with Venezuelan Foreign Minister Oliver Blanco at the Department of State today.
+  note: null
+LK068:
+  label: CANNOT_TELL
+  confidence: high
+  passage: Marco Rubio, Secretary of State Paulo Rangel, Portuguese Foreign Minister Lisbon
+  note: null
+LK069:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Portugal visit vs Kremlin arms talks / Rubio on Ukraine arms.'
+LK070:
+  label: DIFFERENT
+  confidence: low
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio resignation rumour vs France trip announcement; B GDELT framing as post-midterm
+    trip is only a weak tie.'
+LK071:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Philippines visit vs Venezuela military pact.'
+LK072:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Bhutan stupas vs unrelated crime/war items.'
+LK073:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Alaska funding vs Ohio governor ad.'
+LK074:
+  label: DIFFERENT
+  confidence: medium
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Assisi cancellation vs Pope midterm comments on return flight; surgery not tied.'
+LK075:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: First tanker with Russian diesel under Trump deal heads to US, Reuters reports
+  note: 'agent-draft (links-agent.jsonl): First shipment under the diesel deal announced in A.'
+LK076:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Ethiopia call vs Rubio resignation rumour.'
+LK077:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: low
+  passage: Zelensky says he's ready to meet Putin in Turkey
+  note: 'agent-draft (links-agent.jsonl): Leader-summit proposals continue; no explicit response to A''s trilateral idea.'
+LK078:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Minaj rally vs Janones/Binance hack.'
+LK079:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Iran war cost vs F-35 parts audit.'
+LK080:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Iraqi PM visit vs Hezbollah refinery plot.'
+LK081:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Starlink sabotage arrests vs Italian ATC outage.'
+LK082:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Greece dialogue vs Rubio on Venezuela oil deal.'
+LK083:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Hegseth Arlington incident vs EU sanctions.'
+LK084:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Portugal visit vs resignation rumour.'
+LK085:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Iran war cost vs Starlink watchdog refusal.'
+LK086:
+  label: DIFFERENT
+  confidence: medium
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Burnham EU talks vs Burnham-Zelensky meeting; different occurrences.'
+LK087:
+  label: DIFFERENT
+  confidence: medium
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Netanyahu UNGA walkout vs Oct 7 memorial; different events.'
+LK088:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Cuba call vs France trip.'
+LK089:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Greece dialogue vs Kremlin arms talks / Rubio on Ukraine arms.'
+LK090:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): AUSA budget remarks vs military education overhaul.'
+LK091:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Hegseth impeachment pressure vs Venezuela military pact.'
+LK092:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Portugal vs Rubio India oil trip.'
+LK093:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): AUSA remarks vs Philippines visit.'
+LK094:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: Pope cancels October 27 visit to Assisi, 'too soon after surgery'
+  note: 'agent-draft (links-agent.jsonl): Assisi cancellation follows from the post-surgery recovery reported in A.'
+LK095:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Activist deportation vs Afghanistan road.'
+LK096:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Fujimori El Salvador visit vs US Senate results.'
+LK097:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): IDF Hezbollah finds vs logistics article.'
+LK098:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: Israeli parliament elects speaker backed by Netanyahu opponents
+  note: 'agent-draft (links-agent.jsonl): Post-election aftermath of the Oct 27 vote covered in A.'
+LK099:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Venezuela oil deal defence vs Federalist Society speech.'
+LK100:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Soldier spy arrest vs Middle East bunkers.'
+LK101:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio resignation rumour vs Federalist Society speech.'
+LK102:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Imran Khan sisters vs Temu DSA finding.'
+LK103:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: Xi, Trump e Putin in prima fila nella foto di famiglia dei leader
+  note: 'agent-draft (links-agent.jsonl): B reports the summit meetings A anticipated (Trump-Xi, Xi-Trump-Putin).'
+LK104:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: low
+  passage: French President promises 'concrete measures' in response to French students' demands
+  note: 'agent-draft (links-agent.jsonl): Government response to unrest that A links to fuel prices; link indirect.'
+LK105:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Brooklyn building collapse vs EU Russia negotiator.'
+LK106:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Trump Kansas rally vs NATO Black Sea.'
+LK107:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Iceland vs Rubio on Venezuela.'
+LK108:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Greece vs Rubio India.'
+LK109:
+  label: DIFFERENT
+  confidence: low
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Pre-election attack warnings vs post-election coalition talks; election bridges
+    only loosely.'
+LK110:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Russia-Africa summit vs Trump press / Ukrinform hack.'
+LK111:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): General firing vs military education overhaul.'
+LK112:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Russia sanctions pause vs Kremlin arms talks / Rubio on Ukraine arms.'
+LK113:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Football: Ronaldo suspended for 30 days by Portugal for walkout'
+  note: 'agent-draft (links-agent.jsonl): Disciplinary outcome of the Ronaldo-Jesus walkout dispute in A.'
+LK114:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Gaza MSF reports vs Myanmar poverty.'
+LK115:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Hasan execution broadcast vs BAE counter-drone deal.'
+LK116:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Ohio rally protester vs Gaza goods halt.'
+LK117:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): UniCredit Russia vs Russian diesel tanker.'
+LK118:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Iceland vs Rubio Venezuela meeting.'
+LK119:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): F-35 parts audit vs CDAO rename.'
+LK120:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Christa Pike is awake after surviving execution: What happens now?'
+  note: 'agent-draft (links-agent.jsonl): Aftermath of the failed execution in A; same storyline.'
+LK121:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Hasan execution broadcast vs Starlink watchdog.'
+LK122:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): HVAC task force vs Army basing overview.'
+LK123:
+  label: DIFFERENT
+  confidence: medium
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): ASEAN Myanmar/SCS outcomes vs ASEAN oil-sharing and Japan crude offer; event tie
+    not stated.'
+LK124:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): General firing vs Venezuela military pact.'
+LK125:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Drone pilot recruitment vs advisory council.'
+LK126:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Advisory council vs general firing.'
+LK127:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Gaza strikes vs Israeli election run-up; different events.'
+LK128:
+  label: DIFFERENT
+  confidence: medium
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Venezuela oil deal defence vs Rubio-Blanco meeting; shared bilateral topic only.'
+LK129:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Macron Ukraine support vs student protest measures.'
+LK130:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Russia sanctions pause vs Rubio India oil trip.'
+LK131:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Rubio Ethiopia call vs Rubio Uzbekistan/India.'
+LK132:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): Kyiv NATO visit/Kramatorsk raid vs Mexico cartel items.'
+LK133:
+  label: DIFFERENT
+  confidence: high
+  passage: null
+  note: 'agent-draft (links-agent.jsonl): EU budget summit vs Milan riots.'

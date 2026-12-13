@@ -38,4 +38,10 @@ for the future scorer (hash in `manifest.json` `outputs`).
 
 ## Amendments
 
-None.
+### A1, 2026-12-13: `explains` requires cause or background (owner ruling)
+
+Clarifies the `explains` mark; `SPEC.md`, case files, split and measures are unchanged (hashes above still hold). An earlier
+report counts as `explains` only if it supplies cause, background or precedent for why the development happened or what
+changed. A report that only announces, previews or restates the same event, without such cause or background, is not
+`explains`; mark it `partial` if it gives some relevant background, otherwise `irrelevant`. Made with 1 of 30 cases labelled
+(HX001); that label is unaffected by this ruling and the blind first-answer basis is unchanged.
