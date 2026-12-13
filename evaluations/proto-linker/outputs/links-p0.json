@@ -1,0 +1,807 @@
+{
+ "LK003": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 5.86,
+  "strict": true,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 21257,
+    "sentence": "++ L'appello di Rubio, 'collaborate con la Cia se volete un cambiamento a Cuba' ++",
+    "cue": "appello",
+    "anchors": [
+     "rubio"
+    ]
+   }
+  ]
+ },
+ "LK005": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 16.727,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK008": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 4.18,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK009": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 2.609,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK010": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 1.973,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK013": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 3.592,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK017": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 1.514,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK018": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 0.968,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK020": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 8.727,
+  "strict": false,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 23397,
+    "sentence": "Prime Minister Benjamin Netanyahu faces a fight for political survival in Israel's election on Tuesday (October 27), with voters weighing his leadership after the 2023 Hamas-led attacks, wars in Gaza and with Iran, and Israel's deepening international isolation.",
+    "cue": "after the",
+    "anchors": [
+     "benjamin netanyahu",
+     "netanyahu"
+    ]
+   },
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 24359,
+    "sentence": "Anxious Israelis watched election results take shape Wednesday after the highest turnout in over a quarter-century, as no clear winner emerged and weeks of negotiating could lie ahead for Prime Minister Benjamin Netanyahu and an array of opposition parties trying to unseat him.",
+    "cue": "after the",
+    "anchors": [
+     "benjamin netanyahu",
+     "netanyahu"
+    ]
+   }
+  ]
+ },
+ "LK022": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 8.668,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK023": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 22.613,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK024": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 6.954,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK027": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 2.555,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK028": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 1.431,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK030": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 20.798,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK033": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 15.812,
+  "strict": false,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 23397,
+    "sentence": "Prime Minister Benjamin Netanyahu faces a fight for political survival in Israel's election on Tuesday (October 27), with voters weighing his leadership after the 2023 Hamas-led attacks, wars in Gaza and with Iran, and Israel's deepening international isolation.",
+    "cue": "after the",
+    "anchors": [
+     "benjamin netanyahu",
+     "netanyahu"
+    ]
+   },
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 24359,
+    "sentence": "Anxious Israelis watched election results take shape Wednesday after the highest turnout in over a quarter-century, as no clear winner emerged and weeks of negotiating could lie ahead for Prime Minister Benjamin Netanyahu and an array of opposition parties trying to unseat him.",
+    "cue": "after the",
+    "anchors": [
+     "benjamin netanyahu",
+     "netanyahu"
+    ]
+   }
+  ]
+ },
+ "LK036": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 2.945,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK039": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 5.2,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK040": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 0.935,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK041": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 5.317,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK045": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 24.688,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK047": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 11.554,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK050": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 17.414,
+  "strict": true,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 21257,
+    "sentence": "++ L'appello di Rubio, 'collaborate con la Cia se volete un cambiamento a Cuba' ++",
+    "cue": "appello",
+    "anchors": [
+     "rubio"
+    ]
+   }
+  ]
+ },
+ "LK052": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 7.324,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK053": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 2.158,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK054": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 16.051,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK056": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 3.336,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK058": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 17.758,
+  "strict": false,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 23397,
+    "sentence": "Prime Minister Benjamin Netanyahu faces a fight for political survival in Israel's election on Tuesday (October 27), with voters weighing his leadership after the 2023 Hamas-led attacks, wars in Gaza and with Iran, and Israel's deepening international isolation.",
+    "cue": "after the",
+    "anchors": [
+     "benjamin netanyahu",
+     "netanyahu"
+    ]
+   },
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 24359,
+    "sentence": "Anxious Israelis watched election results take shape Wednesday after the highest turnout in over a quarter-century, as no clear winner emerged and weeks of negotiating could lie ahead for Prime Minister Benjamin Netanyahu and an array of opposition parties trying to unseat him.",
+    "cue": "after the",
+    "anchors": [
+     "benjamin netanyahu",
+     "netanyahu"
+    ]
+   }
+  ]
+ },
+ "LK059": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 6.867,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK061": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 13.266,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK063": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 12.412,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK064": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 21.126,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK066": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 5.67,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK067": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 9.899,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK068": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 2.801,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK069": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 12.012,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK070": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 0.782,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK073": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 16.245,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK074": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 25.044,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK075": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 11.834,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK076": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 22.22,
+  "strict": true,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 32911,
+    "sentence": "Tras las elecciones de medio mandato en Estados Unidos, el secretario de Estado, Marco Rubio, estaría sopesando la posibilidad de “abandonar la Administración” del presidente Donald Trump, según una exclusiva de ‘Bloomberg’.",
+    "cue": "tras las",
+    "anchors": [
+     "marco rubio",
+     "rubio"
+    ]
+   }
+  ]
+ },
+ "LK080": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 6.209,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK082": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 21.396,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK083": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 3.493,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK084": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 28.562,
+  "strict": true,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 32911,
+    "sentence": "Tras las elecciones de medio mandato en Estados Unidos, el secretario de Estado, Marco Rubio, estaría sopesando la posibilidad de “abandonar la Administración” del presidente Donald Trump, según una exclusiva de ‘Bloomberg’.",
+    "cue": "tras las",
+    "anchors": [
+     "marco rubio",
+     "rubio"
+    ]
+   }
+  ]
+ },
+ "LK086": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 1.65,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK087": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 10.598,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK088": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 13.868,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK089": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 14.814,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK092": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 13.209,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK094": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 1.495,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK095": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 5.213,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK097": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 2.76,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK098": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 23.073,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK099": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 18.073,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK101": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 8.105,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK103": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 9.414,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK104": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 7.662,
+  "strict": true,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 22853,
+    "sentence": "French President Emmanuel Macron promised on Monday that his government would announce a package of measures in response to weeks of street protests over a broad set of grievances, while acknowledging the risk of more unrest ahead.",
+    "cue": "in response to",
+    "anchors": [
+     "emmanuel macron",
+     "macron"
+    ]
+   }
+  ]
+ },
+ "LK107": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 20.533,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK108": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 16.01,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK109": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 24.121,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK112": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 3.365,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK113": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 12.914,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK114": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 2.552,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK116": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 2.062,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ },
+ "LK117": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 15.927,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK118": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 27.313,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK120": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 7.773,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK127": {
+  "stratum": "S2_NEAR",
+  "n_shared": 1,
+  "gap_days": 15.181,
+  "strict": false,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK128": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 6.78,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK129": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 20.928,
+  "strict": true,
+  "loose": true,
+  "label": "FOLLOW_UP_SAME_STORYLINE",
+  "passages": [
+   {
+    "kind": "response",
+    "side": "B",
+    "item_id": 22853,
+    "sentence": "French President Emmanuel Macron promised on Monday that his government would announce a package of measures in response to weeks of street protests over a broad set of grievances, while acknowledging the risk of more unrest ahead.",
+    "cue": "in response to",
+    "anchors": [
+     "emmanuel macron",
+     "macron"
+    ]
+   }
+  ]
+ },
+ "LK130": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 4.561,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK131": {
+  "stratum": "S1_STRICT",
+  "n_shared": 2,
+  "gap_days": 3.274,
+  "strict": true,
+  "loose": true,
+  "label": "PENDING",
+  "passages": []
+ },
+ "LK133": {
+  "stratum": "S3_RANDOM",
+  "n_shared": 0,
+  "gap_days": 4.72,
+  "strict": false,
+  "loose": false,
+  "label": "NOT_CANDIDATE",
+  "passages": []
+ }
+}
