@@ -45,3 +45,21 @@ report counts as `explains` only if it supplies cause, background or precedent f
 changed. A report that only announces, previews or restates the same event, without such cause or background, is not
 `explains`; mark it `partial` if it gives some relevant background, otherwise `irrelevant`. Made with 1 of 30 cases labelled
 (HX001); that label is unaffected by this ruling and the blind first-answer basis is unchanged.
+
+### A2, 2026-12-13: 29 cases agent-drafted on owner instruction
+
+On the owner's instruction ("have agents draft remaining history labels"), HX002 to HX030 (29 cases) were drafted by an agent
+annotator and written through the label server's own save path (`label_server.py` / `labelkit.py`: same validation and
+format; each note starts "agent-draft (confidence)"). HX001 is the owner's own label and was not overwritten. Spec, case files,
+split and measures are unchanged.
+
+- Blindness: the annotator read `SPEC.md`, this file (incl. A1), `cases.json` and `label_server.py` only. It did not read
+  `key.json` (retrieval sources), nor the owner's HX001 label or `label-history.jsonl` before drafting. Raw output:
+  `data/eval/rescope-shadow-20261213/history-agent.jsonl` (gitignored).
+- Calibration: after the 29 drafts the annotator drafted HX001 blind, then compared with the owner label. Exact mark agreement
+  3 of 5 candidates (c1 partial/partial, c2 irrelevant/irrelevant, c5 partial/partial; c3 agent partial vs owner explains; c4
+  agent irrelevant vs owner partial). Strict relevance (explains vs not) agrees 4 of 5; lenient (explains or partial vs
+  irrelevant) agrees 4 of 5. The agent was more conservative than the owner on explains. Descriptive only; no threshold.
+- Scoring: scoring on the 29 agent-draft cases measures agreement with the annotator as accepted by the owner, not owner-first
+  judgement. It is reported separately from owner-first cases (currently HX001 only). The primary basis stays the first answer
+  per case in `label-history.jsonl`; for HX002 to HX030 that first answer is the agent draft.
