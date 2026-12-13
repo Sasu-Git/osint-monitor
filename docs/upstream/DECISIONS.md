@@ -366,3 +366,25 @@ checks apply.
   (`eval/chrono-replay-instrumentation` `3476746`).
 - Still not: Situation v2 resume, chaining guard, topic/location fit or score before complete labels, new confidence or
   coverage thresholds, regrouping, component-evidence storage change, partial labels for model selection.
+
+---
+
+## Owner rulings, 2026-12-13 and their execution
+
+- **Gold labels: FROZEN.** Topic 130/130 and location 133/133 (`eval/upstream-gold-20261123` `7208e12`); long-horizon
+  identity 157/157 (`eval/long-horizon-identity` `c09dd87`). Labelling pages read-only.
+- **Baselines scored (descriptive, no verdict).** Long-horizon identity (`abf9be4`, local): stored Developments keep
+  156/157 pairs together; over-merge 112/113 strict, 41/42 with follow-ups as same; 69% of Developments contaminated
+  strict, 31% sensitivity. Topic stored `event_type` (`7a027c0`, local): coverage 0.423, precision 0.182 [0.085, 0.286].
+  Location deployed map: exact country 0.481 [0.40, 0.56]; MULTI recall 0/5.
+- **Scoring rules for topic/location models (owner approved the recommendation):**
+  1. Confidence bands: fitted by a rule over the **development split only**; never chosen from acceptance results.
+  2. Topic precision bar: **>= 0.90 on high+medium**, per basis (FREEZE.md value confirmed; SPEC section 8 "OPEN" closed).
+  3. Location: model must **beat the deployed map on the acceptance split by a margin**, with NONE, MULTI and
+     SEA_OR_REGION/DISPUTED reported as separate counts. **Margin value: OPEN** (owner to set before first acceptance
+     score).
+  4. A silent map counts as an emitted `NONE` (baseline convention kept).
+  5. Containment-aware metric: **none**; exact match only.
+- **Still open, not blocking a model build:** location margin value; model id/factory per track; intent/role/speaker
+  gates; `other`/`unknown` and MULTI-class conventions in headline precision; long-horizon guard thresholds (O5) and
+  population weighting.
