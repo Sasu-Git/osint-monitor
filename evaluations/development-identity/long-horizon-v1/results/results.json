@@ -1,0 +1,3809 @@
+{
+ "hash_checks": [
+  {
+   "file": "SPEC.md",
+   "expected": "3c1e00fb118b0274f9261292270acec86240d44bb07676326edee5e1a7488778",
+   "got": "3c1e00fb118b0274f9261292270acec86240d44bb07676326edee5e1a7488778",
+   "ok": true
+  },
+  {
+   "file": "SAMPLE.md",
+   "expected": "37cd7ae551117b1b7b7152121123f0ab6284362795a55251506f16f5a9fef272",
+   "got": "37cd7ae551117b1b7b7152121123f0ab6284362795a55251506f16f5a9fef272",
+   "ok": true
+  },
+  {
+   "file": "build_sample.py",
+   "expected": "e6c686ec0cf1b9660e15d8ed643ad218066f8e436c61e0ee33c60396faea0eb9",
+   "got": "e6c686ec0cf1b9660e15d8ed643ad218066f8e436c61e0ee33c60396faea0eb9",
+   "ok": true
+  },
+  {
+   "file": "label_server.py",
+   "expected": "e9c7719bbdd45ef195dfbe362b7ba7ff00307e4f6e38e5eb48ff94501c48e8fe",
+   "got": "e9c7719bbdd45ef195dfbe362b7ba7ff00307e4f6e38e5eb48ff94501c48e8fe",
+   "ok": true
+  },
+  {
+   "file": "cases.json",
+   "expected": "c1d41fe7fc2361817b460bb1172d154803ed9788f5dbaf0367b1c1c43cf338fb",
+   "got": "c1d41fe7fc2361817b460bb1172d154803ed9788f5dbaf0367b1c1c43cf338fb",
+   "ok": true
+  },
+  {
+   "file": "key.json",
+   "expected": "ba1f0bc4c444b588c417bf3608f2e387b6e5068a2c2be9a89610e1cb84980981",
+   "got": "ba1f0bc4c444b588c417bf3608f2e387b6e5068a2c2be9a89610e1cb84980981",
+   "ok": true
+  },
+  {
+   "file": "split.json",
+   "expected": "20d34a6da64b012428f6b92bf8a5e16c9ff09678741d8402021e104f87fa8710",
+   "got": "20d34a6da64b012428f6b92bf8a5e16c9ff09678741d8402021e104f87fa8710",
+   "ok": true
+  },
+  {
+   "file": "manifest.json",
+   "expected": "c29a2023b4a9d0107ca0cb28fe45ba2d73cff9e10cae88855060625637959c07",
+   "got": "c29a2023b4a9d0107ca0cb28fe45ba2d73cff9e10cae88855060625637959c07",
+   "ok": true
+  },
+  {
+   "file": "labels.yaml",
+   "expected": "8c1d139521eecb8f7a8530ec4e78c5c2856b8e71c39cdf5e2996ce9e26966144",
+   "got": "8c1d139521eecb8f7a8530ec4e78c5c2856b8e71c39cdf5e2996ce9e26966144",
+   "ok": true
+  },
+  {
+   "file": "label-history.jsonl",
+   "expected": "79fb14bc89717cddc98ff88ac905bf550f5ecf37f20cbb0b362845c57e456973",
+   "got": "79fb14bc89717cddc98ff88ac905bf550f5ecf37f20cbb0b362845c57e456973",
+   "ok": true
+  }
+ ],
+ "snapshot_sha256_ok": true,
+ "stored_decision_kept_together": {
+  "kept": 156,
+  "of": 157
+ },
+ "first_vs_final_changes": {
+  "cases_changed": 1,
+  "changed": {
+   "LH099": [
+    "DIFFERENT",
+    "SAME_EPISODE"
+   ]
+  },
+  "history_rows": 158
+ },
+ "cannot_tell": {
+  "primary": {
+   "development": 0,
+   "acceptance": 5,
+   "all": 5
+  },
+  "final": {
+   "development": 0,
+   "acceptance": 5,
+   "all": 5
+  }
+ },
+ "verdicts": "none (no approved or PROPOSED threshold, SPEC O5)",
+ "results": {
+  "primary_first_answer|strict|development": {
+   "n_cases_scored": 74,
+   "n_developments": 51,
+   "gold_counts": {
+    "RECURRING_SEPARATE_OCCURRENCE": 3,
+    "DIFFERENT": 20,
+    "FOLLOW_UP_SAME_STORYLINE": 30,
+    "SAME_EPISODE": 21
+   },
+   "over_merge": {
+    "k": 53,
+    "n": 53,
+    "rate": 1.0,
+    "wilson95": [
+     0.932,
+     1.0
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 21,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.155
+    ]
+   },
+   "balanced_error": 0.5,
+   "dev_level_contamination": {
+    "k": 33,
+    "n": 51,
+    "rate": 0.647,
+    "wilson95": [
+     0.51,
+     0.764
+    ]
+   },
+   "dev_with_not_same": 33,
+   "confusion": {
+    "gold_same": {
+     "kept": 21,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 53,
+     "separated": 0
+    }
+   },
+   "over_merge_by_gold_label": {
+    "FOLLOW_UP_SAME_STORYLINE": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "wilson95": [
+      0.886,
+      1.0
+     ]
+    },
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "wilson95": [
+      0.438,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "wilson95": [
+      0.839,
+      1.0
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.61,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 9,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.299
+      ]
+     },
+     "n_cases": 15
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 36,
+      "n": 36,
+      "rate": 1.0,
+      "wilson95": [
+       0.904,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 11,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.259
+      ]
+     },
+     "n_cases": 47
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.722,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     },
+     "n_cases": 11
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 1
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.61,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 9,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.299
+      ]
+     },
+     "n_cases": 15
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 15
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.562
+      ]
+     },
+     "n_cases": 12
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "wilson95": [
+       0.741,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     },
+     "n_cases": 12
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0,
+      "wilson95": [
+       0.824,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 20
+    }
+   }
+  },
+  "primary_first_answer|strict|acceptance": {
+   "n_cases_scored": 78,
+   "n_developments": 51,
+   "gold_counts": {
+    "SAME_EPISODE": 18,
+    "FOLLOW_UP_SAME_STORYLINE": 41,
+    "DIFFERENT": 18,
+    "RECURRING_SEPARATE_OCCURRENCE": 1
+   },
+   "over_merge": {
+    "k": 59,
+    "n": 60,
+    "rate": 0.983,
+    "wilson95": [
+     0.911,
+     0.997
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.176
+    ]
+   },
+   "balanced_error": 0.491,
+   "dev_level_contamination": {
+    "k": 37,
+    "n": 51,
+    "rate": 0.725,
+    "wilson95": [
+     0.591,
+     0.829
+    ]
+   },
+   "dev_with_not_same": 37,
+   "confusion": {
+    "gold_same": {
+     "kept": 18,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 59,
+     "separated": 1
+    }
+   },
+   "over_merge_by_gold_label": {
+    "FOLLOW_UP_SAME_STORYLINE": {
+     "k": 41,
+     "n": 41,
+     "rate": 1.0,
+     "wilson95": [
+      0.914,
+      1.0
+     ]
+    },
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.207,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 17,
+     "n": 18,
+     "rate": 0.944,
+     "wilson95": [
+      0.742,
+      0.99
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 15
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 37,
+      "n": 38,
+      "rate": 0.974,
+      "wilson95": [
+       0.865,
+       0.995
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "n_cases": 50
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "wilson95": [
+       0.741,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 11
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 2
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 15
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+       0.676,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 14
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 12,
+      "n": 13,
+      "rate": 0.923,
+      "wilson95": [
+       0.667,
+       0.986
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.562
+      ]
+     },
+     "n_cases": 16
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 11
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 21,
+      "n": 21,
+      "rate": 1.0,
+      "wilson95": [
+       0.845,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     },
+     "n_cases": 22
+    }
+   }
+  },
+  "primary_first_answer|strict|all": {
+   "n_cases_scored": 152,
+   "n_developments": 102,
+   "gold_counts": {
+    "SAME_EPISODE": 39,
+    "RECURRING_SEPARATE_OCCURRENCE": 4,
+    "DIFFERENT": 38,
+    "FOLLOW_UP_SAME_STORYLINE": 71
+   },
+   "over_merge": {
+    "k": 112,
+    "n": 113,
+    "rate": 0.991,
+    "wilson95": [
+     0.952,
+     0.998
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 39,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.09
+    ]
+   },
+   "balanced_error": 0.495,
+   "dev_level_contamination": {
+    "k": 70,
+    "n": 102,
+    "rate": 0.686,
+    "wilson95": [
+     0.591,
+     0.768
+    ]
+   },
+   "dev_with_not_same": 70,
+   "confusion": {
+    "gold_same": {
+     "kept": 39,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 112,
+     "separated": 1
+    }
+   },
+   "over_merge_by_gold_label": {
+    "FOLLOW_UP_SAME_STORYLINE": {
+     "k": 71,
+     "n": 71,
+     "rate": 1.0,
+     "wilson95": [
+      0.949,
+      1.0
+     ]
+    },
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "wilson95": [
+      0.51,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 37,
+     "n": 38,
+     "rate": 0.974,
+     "wilson95": [
+      0.865,
+      0.995
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.796,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 15,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.204
+      ]
+     },
+     "n_cases": 30
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 73,
+      "n": 74,
+      "rate": 0.986,
+      "wilson95": [
+       0.927,
+       0.998
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 23,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.143
+      ]
+     },
+     "n_cases": 97
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 21,
+      "n": 21,
+      "rate": 1.0,
+      "wilson95": [
+       0.845,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     },
+     "n_cases": 22
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 3
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.796,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 15,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.204
+      ]
+     },
+     "n_cases": 30
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 17,
+      "n": 17,
+      "rate": 1.0,
+      "wilson95": [
+       0.816,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "n_cases": 29
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 21,
+      "n": 22,
+      "rate": 0.955,
+      "wilson95": [
+       0.782,
+       0.992
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 28
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "wilson95": [
+       0.839,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.562
+      ]
+     },
+     "n_cases": 23
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 39,
+      "n": 39,
+      "rate": 1.0,
+      "wilson95": [
+       0.91,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.562
+      ]
+     },
+     "n_cases": 42
+    }
+   },
+   "population_weighted": {
+    "over_merge_w": 0.995,
+    "over_split_w": 0.0,
+    "note": "descriptive; pool sizes are whole-pool, strata drawn without replacement, no interval"
+   }
+  },
+  "primary_first_answer|sens|development": {
+   "n_cases_scored": 74,
+   "n_developments": 51,
+   "gold_counts": {
+    "RECURRING_SEPARATE_OCCURRENCE": 3,
+    "DIFFERENT": 20,
+    "FOLLOW_UP_SAME_STORYLINE": 30,
+    "SAME_EPISODE": 21
+   },
+   "over_merge": {
+    "k": 23,
+    "n": 23,
+    "rate": 1.0,
+    "wilson95": [
+     0.857,
+     1.0
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 51,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.07
+    ]
+   },
+   "balanced_error": 0.5,
+   "dev_level_contamination": {
+    "k": 17,
+    "n": 51,
+    "rate": 0.333,
+    "wilson95": [
+     0.22,
+     0.47
+    ]
+   },
+   "dev_with_not_same": 17,
+   "confusion": {
+    "gold_same": {
+     "kept": 51,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 23,
+     "separated": 0
+    }
+   },
+   "over_merge_by_gold_label": {
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "wilson95": [
+      0.438,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "wilson95": [
+      0.839,
+      1.0
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 15
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 17,
+      "n": 17,
+      "rate": 1.0,
+      "wilson95": [
+       0.816,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.114
+      ]
+     },
+     "n_cases": 47
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 8,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "n_cases": 11
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 1
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 15
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 15
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.278
+      ]
+     },
+     "n_cases": 12
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.722,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 12
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "wilson95": [
+       0.646,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 20
+    }
+   }
+  },
+  "primary_first_answer|sens|acceptance": {
+   "n_cases_scored": 78,
+   "n_developments": 51,
+   "gold_counts": {
+    "SAME_EPISODE": 18,
+    "FOLLOW_UP_SAME_STORYLINE": 41,
+    "DIFFERENT": 18,
+    "RECURRING_SEPARATE_OCCURRENCE": 1
+   },
+   "over_merge": {
+    "k": 18,
+    "n": 19,
+    "rate": 0.947,
+    "wilson95": [
+     0.754,
+     0.991
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 59,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.061
+    ]
+   },
+   "balanced_error": 0.473,
+   "dev_level_contamination": {
+    "k": 15,
+    "n": 51,
+    "rate": 0.294,
+    "wilson95": [
+     0.187,
+     0.43
+    ]
+   },
+   "dev_with_not_same": 15,
+   "confusion": {
+    "gold_same": {
+     "kept": 59,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 18,
+     "separated": 1
+    }
+   },
+   "over_merge_by_gold_label": {
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.207,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 17,
+     "n": 18,
+     "rate": 0.944,
+     "wilson95": [
+      0.742,
+      0.99
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "n_cases": 15
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 12,
+      "n": 13,
+      "rate": 0.923,
+      "wilson95": [
+       0.667,
+       0.986
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 37,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.094
+      ]
+     },
+     "n_cases": 50
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 8,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "n_cases": 11
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 2
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "n_cases": 15
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 11,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.259
+      ]
+     },
+     "n_cases": 14
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 2,
+      "n": 3,
+      "rate": 0.667,
+      "wilson95": [
+       0.208,
+       0.939
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 16
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 11
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 17,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.184
+      ]
+     },
+     "n_cases": 22
+    }
+   }
+  },
+  "primary_first_answer|sens|all": {
+   "n_cases_scored": 152,
+   "n_developments": 102,
+   "gold_counts": {
+    "SAME_EPISODE": 39,
+    "RECURRING_SEPARATE_OCCURRENCE": 4,
+    "DIFFERENT": 38,
+    "FOLLOW_UP_SAME_STORYLINE": 71
+   },
+   "over_merge": {
+    "k": 41,
+    "n": 42,
+    "rate": 0.976,
+    "wilson95": [
+     0.877,
+     0.996
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 110,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.034
+    ]
+   },
+   "balanced_error": 0.488,
+   "dev_level_contamination": {
+    "k": 32,
+    "n": 102,
+    "rate": 0.314,
+    "wilson95": [
+     0.232,
+     0.409
+    ]
+   },
+   "dev_with_not_same": 32,
+   "confusion": {
+    "gold_same": {
+     "kept": 110,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 41,
+     "separated": 1
+    }
+   },
+   "over_merge_by_gold_label": {
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "wilson95": [
+      0.51,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 37,
+     "n": 38,
+     "rate": 0.974,
+     "wilson95": [
+      0.865,
+      0.995
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.133
+      ]
+     },
+     "n_cases": 30
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 29,
+      "n": 30,
+      "rate": 0.967,
+      "wilson95": [
+       0.833,
+       0.994
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 67,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.054
+      ]
+     },
+     "n_cases": 97
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.61,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 16,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.194
+      ]
+     },
+     "n_cases": 22
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 3
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.133
+      ]
+     },
+     "n_cases": 30
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 24,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.138
+      ]
+     },
+     "n_cases": 29
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 4,
+      "n": 5,
+      "rate": 0.8,
+      "wilson95": [
+       0.376,
+       0.964
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 23,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.143
+      ]
+     },
+     "n_cases": 28
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.796,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 8,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "n_cases": 23
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "wilson95": [
+       0.757,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.114
+      ]
+     },
+     "n_cases": 42
+    }
+   },
+   "population_weighted": {
+    "over_merge_w": 0.986,
+    "over_split_w": 0.0,
+    "note": "descriptive; pool sizes are whole-pool, strata drawn without replacement, no interval"
+   }
+  },
+  "secondary_final|strict|development": {
+   "n_cases_scored": 74,
+   "n_developments": 51,
+   "gold_counts": {
+    "RECURRING_SEPARATE_OCCURRENCE": 3,
+    "DIFFERENT": 20,
+    "FOLLOW_UP_SAME_STORYLINE": 30,
+    "SAME_EPISODE": 21
+   },
+   "over_merge": {
+    "k": 53,
+    "n": 53,
+    "rate": 1.0,
+    "wilson95": [
+     0.932,
+     1.0
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 21,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.155
+    ]
+   },
+   "balanced_error": 0.5,
+   "dev_level_contamination": {
+    "k": 33,
+    "n": 51,
+    "rate": 0.647,
+    "wilson95": [
+     0.51,
+     0.764
+    ]
+   },
+   "dev_with_not_same": 33,
+   "confusion": {
+    "gold_same": {
+     "kept": 21,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 53,
+     "separated": 0
+    }
+   },
+   "over_merge_by_gold_label": {
+    "FOLLOW_UP_SAME_STORYLINE": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "wilson95": [
+      0.886,
+      1.0
+     ]
+    },
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "wilson95": [
+      0.438,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "wilson95": [
+      0.839,
+      1.0
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.61,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 9,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.299
+      ]
+     },
+     "n_cases": 15
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 36,
+      "n": 36,
+      "rate": 1.0,
+      "wilson95": [
+       0.904,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 11,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.259
+      ]
+     },
+     "n_cases": 47
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.722,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     },
+     "n_cases": 11
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 1
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.61,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 9,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.299
+      ]
+     },
+     "n_cases": 15
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 15
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.562
+      ]
+     },
+     "n_cases": 12
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "wilson95": [
+       0.741,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     },
+     "n_cases": 12
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0,
+      "wilson95": [
+       0.824,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 20
+    }
+   }
+  },
+  "secondary_final|strict|acceptance": {
+   "n_cases_scored": 78,
+   "n_developments": 51,
+   "gold_counts": {
+    "SAME_EPISODE": 19,
+    "FOLLOW_UP_SAME_STORYLINE": 41,
+    "DIFFERENT": 17,
+    "RECURRING_SEPARATE_OCCURRENCE": 1
+   },
+   "over_merge": {
+    "k": 58,
+    "n": 59,
+    "rate": 0.983,
+    "wilson95": [
+     0.91,
+     0.997
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 19,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.168
+    ]
+   },
+   "balanced_error": 0.491,
+   "dev_level_contamination": {
+    "k": 36,
+    "n": 51,
+    "rate": 0.706,
+    "wilson95": [
+     0.57,
+     0.813
+    ]
+   },
+   "dev_with_not_same": 36,
+   "confusion": {
+    "gold_same": {
+     "kept": 19,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 58,
+     "separated": 1
+    }
+   },
+   "over_merge_by_gold_label": {
+    "FOLLOW_UP_SAME_STORYLINE": {
+     "k": 41,
+     "n": 41,
+     "rate": 1.0,
+     "wilson95": [
+      0.914,
+      1.0
+     ]
+    },
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.207,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 16,
+     "n": 17,
+     "rate": 0.941,
+     "wilson95": [
+      0.73,
+      0.99
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 15
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 36,
+      "n": 37,
+      "rate": 0.973,
+      "wilson95": [
+       0.862,
+       0.995
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 50
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "wilson95": [
+       0.741,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 11
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 2
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 15
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "wilson95": [
+       0.646,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 7,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.354
+      ]
+     },
+     "n_cases": 14
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 12,
+      "n": 13,
+      "rate": 0.923,
+      "wilson95": [
+       0.667,
+       0.986
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.562
+      ]
+     },
+     "n_cases": 16
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+       0.701,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 11
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 21,
+      "n": 21,
+      "rate": 1.0,
+      "wilson95": [
+       0.845,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     },
+     "n_cases": 22
+    }
+   }
+  },
+  "secondary_final|strict|all": {
+   "n_cases_scored": 152,
+   "n_developments": 102,
+   "gold_counts": {
+    "SAME_EPISODE": 40,
+    "RECURRING_SEPARATE_OCCURRENCE": 4,
+    "DIFFERENT": 37,
+    "FOLLOW_UP_SAME_STORYLINE": 71
+   },
+   "over_merge": {
+    "k": 111,
+    "n": 112,
+    "rate": 0.991,
+    "wilson95": [
+     0.951,
+     0.998
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "wilson95": [
+     -0.0,
+     0.088
+    ]
+   },
+   "balanced_error": 0.495,
+   "dev_level_contamination": {
+    "k": 69,
+    "n": 102,
+    "rate": 0.676,
+    "wilson95": [
+     0.581,
+     0.759
+    ]
+   },
+   "dev_with_not_same": 69,
+   "confusion": {
+    "gold_same": {
+     "kept": 40,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 111,
+     "separated": 1
+    }
+   },
+   "over_merge_by_gold_label": {
+    "FOLLOW_UP_SAME_STORYLINE": {
+     "k": 71,
+     "n": 71,
+     "rate": 1.0,
+     "wilson95": [
+      0.949,
+      1.0
+     ]
+    },
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "wilson95": [
+      0.51,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 36,
+     "n": 37,
+     "rate": 0.973,
+     "wilson95": [
+      0.862,
+      0.995
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.796,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 15,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.204
+      ]
+     },
+     "n_cases": 30
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 72,
+      "n": 73,
+      "rate": 0.986,
+      "wilson95": [
+       0.926,
+       0.998
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 24,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.138
+      ]
+     },
+     "n_cases": 97
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 21,
+      "n": 21,
+      "rate": 1.0,
+      "wilson95": [
+       0.845,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     },
+     "n_cases": 22
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 3
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.796,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 15,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.204
+      ]
+     },
+     "n_cases": 30
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 16,
+      "n": 16,
+      "rate": 1.0,
+      "wilson95": [
+       0.806,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 29
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 21,
+      "n": 22,
+      "rate": 0.955,
+      "wilson95": [
+       0.782,
+       0.992
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 28
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "wilson95": [
+       0.839,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.562
+      ]
+     },
+     "n_cases": 23
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 39,
+      "n": 39,
+      "rate": 1.0,
+      "wilson95": [
+       0.91,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.562
+      ]
+     },
+     "n_cases": 42
+    }
+   },
+   "population_weighted": {
+    "over_merge_w": 0.995,
+    "over_split_w": 0.0,
+    "note": "descriptive; pool sizes are whole-pool, strata drawn without replacement, no interval"
+   }
+  },
+  "secondary_final|sens|development": {
+   "n_cases_scored": 74,
+   "n_developments": 51,
+   "gold_counts": {
+    "RECURRING_SEPARATE_OCCURRENCE": 3,
+    "DIFFERENT": 20,
+    "FOLLOW_UP_SAME_STORYLINE": 30,
+    "SAME_EPISODE": 21
+   },
+   "over_merge": {
+    "k": 23,
+    "n": 23,
+    "rate": 1.0,
+    "wilson95": [
+     0.857,
+     1.0
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 51,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.07
+    ]
+   },
+   "balanced_error": 0.5,
+   "dev_level_contamination": {
+    "k": 17,
+    "n": 51,
+    "rate": 0.333,
+    "wilson95": [
+     0.22,
+     0.47
+    ]
+   },
+   "dev_with_not_same": 17,
+   "confusion": {
+    "gold_same": {
+     "kept": 51,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 23,
+     "separated": 0
+    }
+   },
+   "over_merge_by_gold_label": {
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 3,
+     "n": 3,
+     "rate": 1.0,
+     "wilson95": [
+      0.438,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "wilson95": [
+      0.839,
+      1.0
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 15
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 17,
+      "n": 17,
+      "rate": 1.0,
+      "wilson95": [
+       0.816,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.114
+      ]
+     },
+     "n_cases": 47
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 8,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "n_cases": 11
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "n_cases": 1
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 15
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 15
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.278
+      ]
+     },
+     "n_cases": 12
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.722,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 12
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "wilson95": [
+       0.646,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 20
+    }
+   }
+  },
+  "secondary_final|sens|acceptance": {
+   "n_cases_scored": 78,
+   "n_developments": 51,
+   "gold_counts": {
+    "SAME_EPISODE": 19,
+    "FOLLOW_UP_SAME_STORYLINE": 41,
+    "DIFFERENT": 17,
+    "RECURRING_SEPARATE_OCCURRENCE": 1
+   },
+   "over_merge": {
+    "k": 17,
+    "n": 18,
+    "rate": 0.944,
+    "wilson95": [
+     0.742,
+     0.99
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "wilson95": [
+     -0.0,
+     0.06
+    ]
+   },
+   "balanced_error": 0.472,
+   "dev_level_contamination": {
+    "k": 14,
+    "n": 51,
+    "rate": 0.275,
+    "wilson95": [
+     0.171,
+     0.409
+    ]
+   },
+   "dev_with_not_same": 14,
+   "confusion": {
+    "gold_same": {
+     "kept": 60,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 17,
+     "separated": 1
+    }
+   },
+   "over_merge_by_gold_label": {
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.207,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 16,
+     "n": 17,
+     "rate": 0.941,
+     "wilson95": [
+      0.73,
+      0.99
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "n_cases": 15
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 11,
+      "n": 12,
+      "rate": 0.917,
+      "wilson95": [
+       0.646,
+       0.985
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 38,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.092
+      ]
+     },
+     "n_cases": 50
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 8,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "n_cases": 11
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 2
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.438,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "n_cases": 15
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "n_cases": 14
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 2,
+      "n": 3,
+      "rate": 0.667,
+      "wilson95": [
+       0.208,
+       0.939
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.228
+      ]
+     },
+     "n_cases": 16
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.39
+      ]
+     },
+     "n_cases": 11
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 17,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.184
+      ]
+     },
+     "n_cases": 22
+    }
+   }
+  },
+  "secondary_final|sens|all": {
+   "n_cases_scored": 152,
+   "n_developments": 102,
+   "gold_counts": {
+    "SAME_EPISODE": 40,
+    "RECURRING_SEPARATE_OCCURRENCE": 4,
+    "DIFFERENT": 37,
+    "FOLLOW_UP_SAME_STORYLINE": 71
+   },
+   "over_merge": {
+    "k": 40,
+    "n": 41,
+    "rate": 0.976,
+    "wilson95": [
+     0.874,
+     0.996
+    ]
+   },
+   "over_split": {
+    "k": 0,
+    "n": 111,
+    "rate": 0.0,
+    "wilson95": [
+     -0.0,
+     0.033
+    ]
+   },
+   "balanced_error": 0.488,
+   "dev_level_contamination": {
+    "k": 31,
+    "n": 102,
+    "rate": 0.304,
+    "wilson95": [
+     0.223,
+     0.399
+    ]
+   },
+   "dev_with_not_same": 31,
+   "confusion": {
+    "gold_same": {
+     "kept": 111,
+     "separated": 0
+    },
+    "gold_not_same": {
+     "kept": 40,
+     "separated": 1
+    }
+   },
+   "over_merge_by_gold_label": {
+    "RECURRING_SEPARATE_OCCURRENCE": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "wilson95": [
+      0.51,
+      1.0
+     ]
+    },
+    "DIFFERENT": {
+     "k": 36,
+     "n": 37,
+     "rate": 0.973,
+     "wilson95": [
+      0.862,
+      0.995
+     ]
+    }
+   },
+   "by_band": {
+    "G1_6h_48h": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.133
+      ]
+     },
+     "n_cases": 30
+    },
+    "G2_2d_7d": {
+     "over_merge": {
+      "k": 28,
+      "n": 29,
+      "rate": 0.966,
+      "wilson95": [
+       0.828,
+       0.994
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 68,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.053
+      ]
+     },
+     "n_cases": 97
+    },
+    "G3_7d_21d": {
+     "over_merge": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.61,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 16,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.194
+      ]
+     },
+     "n_cases": 22
+    },
+    "G4_21d_plus": {
+     "over_merge": {
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.658
+      ]
+     },
+     "n_cases": 3
+    }
+   },
+   "by_stratum": {
+    "A_SHORT": {
+     "over_merge": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.566,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.133
+      ]
+     },
+     "n_cases": 30
+    },
+    "B_CONTINUOUS_MULTIDAY": {
+     "over_merge": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "wilson95": [
+       0.51,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.133
+      ]
+     },
+     "n_cases": 29
+    },
+    "C_RECURRING_GAP": {
+     "over_merge": {
+      "k": 4,
+      "n": 5,
+      "rate": 0.8,
+      "wilson95": [
+       0.376,
+       0.964
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 23,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.143
+      ]
+     },
+     "n_cases": 28
+    },
+    "D_DRIFT_MULTIDAY": {
+     "over_merge": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.796,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 8,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "n_cases": 23
+    },
+    "E_CHAIN_FAILURE": {
+     "over_merge": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "wilson95": [
+       0.757,
+       1.0
+      ]
+     },
+     "over_split": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       -0.0,
+       0.114
+      ]
+     },
+     "n_cases": 42
+    }
+   },
+   "population_weighted": {
+    "over_merge_w": 0.986,
+    "over_split_w": 0.0,
+    "note": "descriptive; pool sizes are whole-pool, strata drawn without replacement, no interval"
+   }
+  }
+ },
+ "acceptance_disagreements_primary_strict": [
+  {
+   "case": "LH005",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 122,
+   "a": "Pot banging protests across Spain over housing crisis",
+   "b": "Spanish Prime Minister Pedro Sanchez announces snap election"
+  },
+  {
+   "case": "LH007",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 660,
+   "a": "Pakistan condemns Indian defence ministers remarks threatening militar",
+   "b": "Pakistan risks deeper instability as political feud threatens countert"
+  },
+  {
+   "case": "LH017",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1793,
+   "a": "Top tax accountant exam scorer in South Korea admits to using AI to ch",
+   "b": "Fears of AI cheating hit South Korea college entrance exam"
+  },
+  {
+   "case": "LH018",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 771,
+   "a": "Joint statement by Presidents von der Leyen and Costa",
+   "b": "Presentation of letters of credence to the President of the European C"
+  },
+  {
+   "case": "LH023",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 398,
+   "a": "Trump claims Russia and Ukraine agreed to 'energy ceasefire'",
+   "b": "Trump bashes Zelensky, defends waiving Russia sanctions"
+  },
+  {
+   "case": "LH024",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1871,
+   "a": "UEFA backs France’s Philippe Diallo to challenge Infantino in FIFA ele",
+   "b": "FIFA confirms Diallo, Tashima as Infantino’s challengers at 2027 elect"
+  },
+  {
+   "case": "LH029",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 1251,
+   "a": "Paraguay seizes major digital bank tied to president, leaving millions",
+   "b": "Paraguays $700M Pension Crisis: New Bank Cards Issued, But Big Questio"
+  },
+  {
+   "case": "LH033",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1777,
+   "a": "Iraqi troops deploy to Jurf Al-Sakhar amid oil smuggling probe",
+   "b": "Iraqi Forces Enter Jurf al-Sakhar After 12 Years of Kataib Hezbollah C"
+  },
+  {
+   "case": "LH037",
+   "gold": "RECURRING_SEPARATE_OCCURRENCE",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 90,
+   "a": "MI5 warns UK academics to cut ties with Chinese group over alleged spy",
+   "b": "Chinese hackers impersonated AI experts to target US policy minds"
+  },
+  {
+   "case": "LH041",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 122,
+   "a": "Pot banging protests across Spain over housing crisis",
+   "b": "Why has Spain's PM called a snap election?"
+  },
+  {
+   "case": "LH042",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1493,
+   "a": "EU Agenda: Week Ahead - 9-14 November 2026 - EUbusiness.com | EU news,",
+   "b": "Weekend Entertainment Roundup for November 12, 2026"
+  },
+  {
+   "case": "LH043",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1493,
+   "a": "EU Agenda: Week Ahead - 9-14 November 2026 - EUbusiness.com | EU news,",
+   "b": "Daily News 10 / 11 / 2026"
+  },
+  {
+   "case": "LH045",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1871,
+   "a": "UEFA backs France’s Philippe Diallo to challenge Infantino in FIFA ele",
+   "b": "Infantino to face France's Diallo and Japan's Tashima in FIFA presiden"
+  },
+  {
+   "case": "LH046",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 468,
+   "a": "Global action to end violence against children is lagging behind risks",
+   "b": "Security Council Hears Calls for Greater Synergy among Parallel Diplom"
+  },
+  {
+   "case": "LH048",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G4_21d_plus",
+   "dev": 398,
+   "a": "Trump claims Russia and Ukraine agreed to 'energy ceasefire'",
+   "b": "En directo: Trump es recibido por Xi Jinping y estrecha la mano a Puti"
+  },
+  {
+   "case": "LH049",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 416,
+   "a": "Trump faces growing backlash over plans to import diesel from Russia",
+   "b": "Ukraine continues to receive US intelligence; Trump defends diesel dea"
+  },
+  {
+   "case": "LH051",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 421,
+   "a": "Keiko Fujimori endurece las normas escolares en Perú: las medidas incl",
+   "b": "Perù, Fujimori coordina con Rodríguez espulsione venezuelani irregolar"
+  },
+  {
+   "case": "LH053",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 725,
+   "a": "EU invests over €390 million in 135 new climate and environment projec",
+   "b": "EU revises Arctic strategy as pressure from Russia, US grows"
+  },
+  {
+   "case": "LH054",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 786,
+   "a": "Musk ordered slowdown of Starlink service Ukraine military relies on, ",
+   "b": "Putin calls Musk 'genius' as Ukraine recovers from Starshield throttli"
+  },
+  {
+   "case": "LH056",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1482,
+   "a": "Hegseth Requests $350 Billion for Military, Defends Decisions as Democ",
+   "b": "Trump backs Hegseth as Republican congressman pushes impeachment over "
+  },
+  {
+   "case": "LH057",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 416,
+   "a": "Trump faces growing backlash over plans to import diesel from Russia",
+   "b": "Rubio: Trump to review Russia sanctions impact"
+  },
+  {
+   "case": "LH058",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 949,
+   "a": "Obama and Trump Hold Rival Midterm Rallies",
+   "b": "USA: Barack Obama slams Donald Trump in final midterm push"
+  },
+  {
+   "case": "LH060",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 1161,
+   "a": "Iran warns of unfettered retaliation if attacked as mediators try for ",
+   "b": "Iran vows to rain down hell if US escalates war"
+  },
+  {
+   "case": "LH061",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1411,
+   "a": "Sudan’s suffering is plain for all to see say aid teams, as brutal war",
+   "b": "Sudans Suffering Is Plain For All To See Say Aid Teams, As Brutal War "
+  },
+  {
+   "case": "LH064",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 225,
+   "a": "South Korea says it received 'insufficient' apology from Ukraine over ",
+   "b": "South Korea recalls envoy to Ukraine amid growing friction"
+  },
+  {
+   "case": "LH065",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 812,
+   "a": "US congressional candidate Brad Lander freed after West Bank detention",
+   "b": "West Bank: Families forcibly displaced in Hebron"
+  },
+  {
+   "case": "LH068",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 1755,
+   "a": "South Sudan postpones first national elections until February",
+   "b": "South Sudan begins voter registration - Radio Tamazuj"
+  },
+  {
+   "case": "LH069",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1552,
+   "a": "India offers to mediate on food corridors as Russia-Ukraine talks near",
+   "b": "Ukraine urges US to speed up interceptor deliveries as Russia targets "
+  },
+  {
+   "case": "LH070",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 850,
+   "a": "Cinco claves de la crisis cibernética de PHP que encendió alarmas a ni",
+   "b": "Singapore pushes for quick action on PHP security flaws as hackers pro"
+  },
+  {
+   "case": "LH071",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1326,
+   "a": "'Security guarantees must be ironclad' — Zelensky speaks to Trump's en",
+   "b": "PM Modi speaks with Zelenskyy, discusses efforts for Russia-Ukraine pe"
+  },
+  {
+   "case": "LH074",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 398,
+   "a": "Trump claims Russia and Ukraine agreed to 'energy ceasefire'",
+   "b": "Ukraine resumes strikes on Russian refineries, anger mounts with Trump"
+  },
+  {
+   "case": "LH076",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 782,
+   "a": "Black Sea strikes fueling global food storm: EU",
+   "b": "Press release - Black Sea attacks: MEPs say the EU must consider a nav"
+  },
+  {
+   "case": "LH078",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 398,
+   "a": "Trump claims Russia and Ukraine agreed to 'energy ceasefire'",
+   "b": "Starlink restrictions affecting Ukraines front line operations"
+  },
+  {
+   "case": "LH082",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1144,
+   "a": "Musk lancia l'allarme, se vincono i democratici è la fine della democr",
+   "b": "Chris Pappas hace historia en el Senado y lanza duro mensaje contra Tr"
+  },
+  {
+   "case": "LH084",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 128,
+   "a": "Ethiopia’s government forces retake airport from Tigray rebels in Meke",
+   "b": "What’s happening in Ethiopia?"
+  },
+  {
+   "case": "LH089",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1326,
+   "a": "'Security guarantees must be ironclad' — Zelensky speaks to Trump's en",
+   "b": "Zelenskyy Walks Diplomatic Tightrope Amidst New Attempts By Washington"
+  },
+  {
+   "case": "LH092",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1251,
+   "a": "Paraguay seizes major digital bank tied to president, leaving millions",
+   "b": "Paraguay, arrestato l'ex presidente Peña per il caso Ueno Bank"
+  },
+  {
+   "case": "LH099",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1577,
+   "a": "Where to Find Free Meals and Deals for Veterans Day 2026",
+   "b": "Live updates: Trump marks Veterans Day with speech at Arlington Nation"
+  },
+  {
+   "case": "LH102",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 780,
+   "a": "Kenya confirms eighth Ebola case amid widening regional outbreak",
+   "b": "Attackers kill nurse, injure health worker responding to DRC Ebola cas"
+  },
+  {
+   "case": "LH103",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G4_21d_plus",
+   "dev": 398,
+   "a": "Trump claims Russia and Ukraine agreed to 'energy ceasefire'",
+   "b": "Chinas Xi to host historic summit with Trump, Putin"
+  },
+  {
+   "case": "LH105",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 1971,
+   "a": "It was the whole team: Cameron Bancroft blows lid off Australias sandp",
+   "b": "Cummins remains firm on sandpaper stance as Bancrofts revelations deep"
+  },
+  {
+   "case": "LH106",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 1161,
+   "a": "Iran warns of unfettered retaliation if attacked as mediators try for ",
+   "b": "Arab News | Iran security chief threatens to strike US bases in Europe"
+  },
+  {
+   "case": "LH110",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 416,
+   "a": "Trump faces growing backlash over plans to import diesel from Russia",
+   "b": "Column: The abhorrent Russian diesel deal wont lower gas prices"
+  },
+  {
+   "case": "LH113",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 225,
+   "a": "South Korea says it received 'insufficient' apology from Ukraine over ",
+   "b": "South Korea to recall ambassador from Ukraine amid POW dispute"
+  },
+  {
+   "case": "LH115",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 149,
+   "a": "Spagna, il Psoe in pressing su Sanchez per il voto anticipato. La dest",
+   "b": "Il Tribunale Supremo ha revocato l'ordine di arresto per Puigdemont"
+  },
+  {
+   "case": "LH118",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 497,
+   "a": "China chip exports jump 136% to US$45b as AI frenzy jacks up prices",
+   "b": "China maps Israeli spoofing with flight data; new US press secretary: "
+  },
+  {
+   "case": "LH123",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 812,
+   "a": "US congressional candidate Brad Lander freed after West Bank detention",
+   "b": "Israeli settler take-over"
+  },
+  {
+   "case": "LH131",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1777,
+   "a": "Iraqi troops deploy to Jurf Al-Sakhar amid oil smuggling probe",
+   "b": "Iraq's risky standoff: The state vs. Iran-allied militias"
+  },
+  {
+   "case": "LH134",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 1161,
+   "a": "Iran warns of unfettered retaliation if attacked as mediators try for ",
+   "b": "Democratic sweep of Congress ushers in a new era as Trump acknowledges"
+  },
+  {
+   "case": "LH135",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 100,
+   "a": "US Navy launches drone command that could reshape Taiwan war planning",
+   "b": "How Hegseth envisions a new Autonomous Warfare Command"
+  },
+  {
+   "case": "LH139",
+   "gold": "DIFFERENT",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 812,
+   "a": "US congressional candidate Brad Lander freed after West Bank detention",
+   "b": "Mueren tres palestinos, entre ellos un niño, en nuevos ataques del Ejé"
+  },
+  {
+   "case": "LH141",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 398,
+   "a": "Trump claims Russia and Ukraine agreed to 'energy ceasefire'",
+   "b": "Trump defends Russian sanctions relief, lashes out at Zelenskyy"
+  },
+  {
+   "case": "LH144",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 1909,
+   "a": "Putins price for peace in Ukraine: Roll NATO back to 1997",
+   "b": "UK pledges over 1,000 short-range missiles for Ukraine in 240 million-"
+  },
+  {
+   "case": "LH146",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 780,
+   "a": "Kenya confirms eighth Ebola case amid widening regional outbreak",
+   "b": "Many feared trapped after multistorey building collapses in Kenya"
+  },
+  {
+   "case": "LH148",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G2_2d_7d",
+   "dev": 949,
+   "a": "Obama and Trump Hold Rival Midterm Rallies",
+   "b": "US midterms: Six days left – who leads in the polls as Trump, Obama ra"
+  },
+  {
+   "case": "LH149",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 786,
+   "a": "Musk ordered slowdown of Starlink service Ukraine military relies on, ",
+   "b": "Putin salutes Musks genius as Russia plays catch-up with Starlink"
+  },
+  {
+   "case": "LH152",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 143,
+   "a": "Pakistan vs. Afghanistan: From allies and neighbors to war",
+   "b": "Pakistan Army: Disappearing The Living And Raising The Dead - OpEd"
+  },
+  {
+   "case": "LH155",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G3_7d_21d",
+   "dev": 1251,
+   "a": "Paraguay seizes major digital bank tied to president, leaving millions",
+   "b": "Pedro Alliana se distancia de Santiago Peña tras el escándalo del Ueno"
+  },
+  {
+   "case": "LH157",
+   "gold": "FOLLOW_UP_SAME_STORYLINE",
+   "system": "KEPT_TOGETHER",
+   "band": "G1_6h_48h",
+   "dev": 509,
+   "a": "UK sanctions Dutch businessman exposed by Kyiv Independent for shippin",
+   "b": "EU backs new sanctions as Russia-Ukraine war continues"
+  }
+ ]
+}
