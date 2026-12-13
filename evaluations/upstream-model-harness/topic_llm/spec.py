@@ -72,9 +72,7 @@ def _taxonomy_block() -> str:
 
 PROMPT_TEMPLATE = (
     "/no_think\n"
-    "You classify one news headline for a geopolitical monitoring system.\n"
-    "Language of the headline: {lang_name}.\n"
-    "Headline: {title}\n\n"
+    "You classify one news headline for a geopolitical monitoring system.\n\n"
     "1. action_type: choose exactly one label (the label is the word before the colon):\n"
     "{taxonomy}\n\n"
     "2. intent: choose exactly one:\n"
@@ -82,7 +80,9 @@ PROMPT_TEMPLATE = (
     "3. agent: who performs the action; target: whom the action is directed at; speaker: who is quoted or says it. "
     "Copy names as written in the headline, separate several names with ';', leave an empty string when absent. "
     "A place name is not an agent.\n\n"
-    "Answer with one JSON object with keys action_type, intent, agent, target, speaker and nothing else."
+    "Answer with one JSON object with keys action_type, intent, agent, target, speaker and nothing else.\n\n"
+    "Language of the headline: {lang_name}.\n"
+    "Headline: {title}\n"
 )
 
 
