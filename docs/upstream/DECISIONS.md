@@ -392,3 +392,28 @@ checks apply.
   (same = SAME_EPISODE). Gate on acceptance split: over-merge <= 0.50 AND over-split <= 2/18. Sensitivity projection and
   final answers reported, not gating. Workflow: harness -> candidate guards designed and scored on development split
   only -> one guard frozen -> acceptance scored once. No production guard without a further owner call (D398 rule).
+
+---
+
+## Owner rulings, 2026-12-13 (second round): re-scope A+B
+
+- **Guard track: negative** (`eval/long-horizon-identity` `e1392f2`). No candidate met the development limits; best
+  point G4 tau 0.45 / 96 h, over-merge 27/53, over-split 3/21. Acceptance half never replayed. Nothing frozen.
+- **T4(a) topic classifier: failed the development bar** (`eval/topic-classifier-t4a` `7baf805`). Typed precision 0.122
+  at coverage 0.788, against the baseline 0.182 / 0.423. No feasible band. Intent 0.75 equals the majority guess.
+  Passing tests show the code behaves as tested, not that its labels are accurate.
+- **Ruling:**
+  - Freeze open-ended L2-L4 tuning and start re-scope A+B, per `docs/upstream/RESCOPE-20261213.md` (DRAFT; R1-R10
+    pending).
+  - Keep the collection pipeline, the gold sets and a minimal evidence layer.
+  - Watchlists for named situations. Time windows retrieve candidates and do not end Developments. An UNASSIGNED path
+    for relevant reports that match no watchlist.
+  - Classifier output is a provisional hint with source and confidence; `unknown` or abstain otherwise. Never presented
+    as an established fact.
+  - One bounded laptop screening of a small local LLM on the development split, using the classifier's inputs only. The
+    acceptance half stays untouched until approach and criteria are fixed. No model on the VM without approval.
+  - Main effort moves to L5: cited briefings and forecasts with explicit assumptions, and predictions scored against
+    outcomes under a defined horizon and resolution rule. The local LLM is revisited only if it materially improves
+    those outputs and clears agreed holdout criteria.
+- **Found:** no archived predictions exist. `reports/` is absent from the repo, and the 11-23 VM snapshot holds 0
+  `briefings` rows (the scheduled briefing job has no API key on the VM). Scoring starts from a new ledger.
