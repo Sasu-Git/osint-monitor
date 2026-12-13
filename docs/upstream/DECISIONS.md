@@ -450,3 +450,24 @@ migration or deployment is authorized.
   the judge step.
 - **Superseded:** the watchlists-first draft (`RESCOPE-20261213.md`) and `BLOCKER-MAP.md` (2026-11-14) are kept as
   history.
+
+---
+
+## Owner rulings, 2026-12-13 (fourth round): impact-review amendments
+
+Source: `IMPACT-REVIEW-20261213.md` (`52126ad`).
+
+- **Review load: (c).** Candidates require at least 2 shared PERSON/ORG principals, with hubs filtered out; about 65
+  pairs a day as a proxy. The owner reviews the top 20 pairs a day by evidence strength. The rest stay pending and are
+  never auto-linked. The cap is adjustable.
+- **T6: (c).** The type hint becomes a logged flag only; it no longer raises the threshold. It fired on 24.8% of
+  Developments at a type precision of 0.182 and would have moved 21.1% of PROBABLE Developments. Threshold triggers are
+  now T1-T5 plus T7.
+- **Still open (impact review section 7):**
+  - a name for the new record ("Occurrence" collides with P7 at `development_segmentation.py:119`);
+  - Storyline stored or only a view;
+  - how T3 counts a toll;
+  - an office-holder registry for T2;
+  - whether the 29 two-origin CONFIRMED cases fall under the three-lineage rule;
+  - versions written on change only;
+  - an ACLED `event_date` field.
