@@ -1,0 +1,1238 @@
+{
+ "n_development": 52,
+ "bands": {
+  "high_min": 3.0,
+  "medium_min": 3.0
+ },
+ "model_id": "topic-llm-qwen3-4b-screen-v1",
+ "calibration_sha256": "e0fd9333c47de5ed5f88adba3259c83056951015ff628bdb32c68e22eb5f9a87",
+ "features_hash": "c25efee60bfcd4bd56edb9ee770c8e80281e8369b41d37c42ce7cabaf658a89c",
+ "per_basis": {
+  "primary": {
+   "high_medium": {
+    "n": 52,
+    "emitted": 0,
+    "correct": 0,
+    "coverage": 0.0,
+    "precision": null,
+    "recall": 0.0,
+    "precision_wilson": null,
+    "coverage_wilson": [
+     0.0,
+     0.0688
+    ],
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 0,
+      "correct": 0,
+      "precision": null,
+      "coverage": 0.0,
+      "precision_wilson": null
+     },
+     "es": {
+      "n": 13,
+      "emitted": 0,
+      "correct": 0,
+      "precision": null,
+      "coverage": 0.0,
+      "precision_wilson": null
+     },
+     "it": {
+      "n": 11,
+      "emitted": 0,
+      "correct": 0,
+      "precision": null,
+      "coverage": 0.0,
+      "precision_wilson": null
+     }
+    }
+   },
+   "all_typed": {
+    "n": 52,
+    "emitted": 25,
+    "correct": 13,
+    "coverage": 0.4807692307692308,
+    "precision": 0.52,
+    "recall": 0.2708333333333333,
+    "precision_wilson": [
+     0.335,
+     0.6997
+    ],
+    "coverage_wilson": [
+     0.351,
+     0.6131
+    ],
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 13,
+      "correct": 8,
+      "precision": 0.6153846153846154,
+      "coverage": 0.4642857142857143,
+      "precision_wilson": [
+       0.3552,
+       0.8229
+      ]
+     },
+     "es": {
+      "n": 13,
+      "emitted": 6,
+      "correct": 3,
+      "precision": 0.5,
+      "coverage": 0.46153846153846156,
+      "precision_wilson": [
+       0.1876,
+       0.8124
+      ]
+     },
+     "it": {
+      "n": 11,
+      "emitted": 6,
+      "correct": 2,
+      "precision": 0.3333333333333333,
+      "coverage": 0.5454545454545454,
+      "precision_wilson": [
+       0.0968,
+       0.7
+      ]
+     }
+    }
+   },
+   "per_class": {
+    "other": {
+     "predicted": 1,
+     "tp": 1,
+     "support": 7,
+     "precision": 1.0,
+     "recall": 0.14285714285714285,
+     "precision_wilson": [
+      0.2065,
+      1.0
+     ],
+     "recall_wilson": [
+      0.0257,
+      0.5131
+     ]
+    },
+    "out_of_scope": {
+     "predicted": 4,
+     "tp": 3,
+     "support": 8,
+     "precision": 0.75,
+     "recall": 0.375,
+     "precision_wilson": [
+      0.3006,
+      0.9544
+     ],
+     "recall_wilson": [
+      0.1368,
+      0.6943
+     ]
+    },
+    "unknown_abstain": {
+     "predicted": 27,
+     "tp": 3,
+     "support": 4,
+     "precision": 0.1111111111111111,
+     "recall": 0.75,
+     "reasons": {
+      "CONFLICTING_ITEMS": 27
+     }
+    }
+   },
+   "intent": {
+    "n": 44,
+    "accuracy": 0.7272727272727273,
+    "macro_f1_over_gold_classes": 0.25778331257783316,
+    "per_class": {
+     "announced_planned": {
+      "support": 6,
+      "tp": 1,
+      "predicted": 5,
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "f1": 0.1818181818181818
+     },
+     "hypothetical": {
+      "support": 3,
+      "tp": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "occurred": {
+      "support": 34,
+      "tp": 31,
+      "predicted": 39,
+      "precision": 0.7948717948717948,
+      "recall": 0.9117647058823529,
+      "f1": 0.8493150684931507
+     },
+     "reported_allegation": {
+      "support": 1,
+      "tp": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     }
+    },
+    "confusion": {
+     "announced_planned->announced_planned": 1,
+     "announced_planned->occurred": 5,
+     "hypothetical->occurred": 3,
+     "occurred->announced_planned": 3,
+     "occurred->occurred": 31,
+     "reported_allegation->announced_planned": 1
+    },
+    "gold_intent_classes_absent_in_dev": [
+     "threatened",
+     "called_for",
+     "denied"
+    ]
+   },
+   "roles": {
+    "no_alias": {
+     "agent": {
+      "precision": 0.11409395973154363,
+      "recall": 0.38461538461538464,
+      "f1": 0.17598343685300208,
+      "pred_n": 149,
+      "gold_n": 39
+     },
+     "target": {
+      "precision": 0.11764705882352941,
+      "recall": 0.25,
+      "f1": 0.15999999999999998,
+      "pred_n": 85,
+      "gold_n": 40
+     },
+     "speaker": {
+      "precision": 0.045454545454545456,
+      "recall": 0.05263157894736842,
+      "f1": 0.04878048780487805,
+      "pred_n": 22,
+      "gold_n": 19
+     }
+    },
+    "alias": {
+     "agent": {
+      "precision": 0.1476510067114094,
+      "recall": 0.48717948717948717,
+      "f1": 0.22661968013011655,
+      "pred_n": 149,
+      "gold_n": 39
+     },
+     "target": {
+      "precision": 0.11764705882352941,
+      "recall": 0.25,
+      "f1": 0.15999999999999998,
+      "pred_n": 85,
+      "gold_n": 40
+     },
+     "speaker": {
+      "precision": 0.09090909090909091,
+      "recall": 0.10526315789473684,
+      "f1": 0.0975609756097561,
+      "pred_n": 22,
+      "gold_n": 19
+     }
+    }
+   },
+   "confusion_all_typed": {
+    "arms_transfer": {
+     "ABSTAIN": 1
+    },
+    "bilateral_meeting": {
+     "bilateral_meeting": 1
+    },
+    "commentary": {
+     "ABSTAIN": 3,
+     "significant_statement": 1
+    },
+    "economic_action": {
+     "policy_change": 1
+    },
+    "military_action": {
+     "ABSTAIN": 1,
+     "military_action": 1
+    },
+    "multilateral_meeting": {
+     "ABSTAIN": 1
+    },
+    "negotiation": {
+     "ABSTAIN": 1,
+     "multilateral_meeting": 1,
+     "policy_change": 1
+    },
+    "other": {
+     "ABSTAIN": 6,
+     "other": 1
+    },
+    "out_of_scope": {
+     "ABSTAIN": 3,
+     "out_of_scope": 3,
+     "policy_change": 1,
+     "threat": 1
+    },
+    "policy_change": {
+     "ABSTAIN": 2,
+     "economic_action": 1,
+     "policy_change": 3
+    },
+    "sanctions": {
+     "sanctions": 1
+    },
+    "security_incident": {
+     "ABSTAIN": 2,
+     "military_action": 1,
+     "negotiation": 1,
+     "out_of_scope": 1,
+     "security_incident": 3
+    },
+    "significant_statement": {
+     "ABSTAIN": 3
+    },
+    "summit": {
+     "ABSTAIN": 1
+    },
+    "unknown": {
+     "ABSTAIN": 3,
+     "security_incident": 1
+    },
+    "warning": {
+     "significant_statement": 1
+    }
+   }
+  },
+  "secondary": {
+   "high_medium": {
+    "n": 52,
+    "emitted": 0,
+    "correct": 0,
+    "coverage": 0.0,
+    "precision": null,
+    "recall": 0.0,
+    "precision_wilson": null,
+    "coverage_wilson": [
+     0.0,
+     0.0688
+    ],
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 0,
+      "correct": 0,
+      "precision": null,
+      "coverage": 0.0,
+      "precision_wilson": null
+     },
+     "es": {
+      "n": 13,
+      "emitted": 0,
+      "correct": 0,
+      "precision": null,
+      "coverage": 0.0,
+      "precision_wilson": null
+     },
+     "it": {
+      "n": 11,
+      "emitted": 0,
+      "correct": 0,
+      "precision": null,
+      "coverage": 0.0,
+      "precision_wilson": null
+     }
+    }
+   },
+   "all_typed": {
+    "n": 52,
+    "emitted": 25,
+    "correct": 13,
+    "coverage": 0.4807692307692308,
+    "precision": 0.52,
+    "recall": 0.2708333333333333,
+    "precision_wilson": [
+     0.335,
+     0.6997
+    ],
+    "coverage_wilson": [
+     0.351,
+     0.6131
+    ],
+    "by_language": {
+     "en": {
+      "n": 28,
+      "emitted": 13,
+      "correct": 8,
+      "precision": 0.6153846153846154,
+      "coverage": 0.4642857142857143,
+      "precision_wilson": [
+       0.3552,
+       0.8229
+      ]
+     },
+     "es": {
+      "n": 13,
+      "emitted": 6,
+      "correct": 3,
+      "precision": 0.5,
+      "coverage": 0.46153846153846156,
+      "precision_wilson": [
+       0.1876,
+       0.8124
+      ]
+     },
+     "it": {
+      "n": 11,
+      "emitted": 6,
+      "correct": 2,
+      "precision": 0.3333333333333333,
+      "coverage": 0.5454545454545454,
+      "precision_wilson": [
+       0.0968,
+       0.7
+      ]
+     }
+    }
+   },
+   "per_class": {
+    "other": {
+     "predicted": 1,
+     "tp": 1,
+     "support": 7,
+     "precision": 1.0,
+     "recall": 0.14285714285714285,
+     "precision_wilson": [
+      0.2065,
+      1.0
+     ],
+     "recall_wilson": [
+      0.0257,
+      0.5131
+     ]
+    },
+    "out_of_scope": {
+     "predicted": 4,
+     "tp": 3,
+     "support": 8,
+     "precision": 0.75,
+     "recall": 0.375,
+     "precision_wilson": [
+      0.3006,
+      0.9544
+     ],
+     "recall_wilson": [
+      0.1368,
+      0.6943
+     ]
+    },
+    "unknown_abstain": {
+     "predicted": 27,
+     "tp": 3,
+     "support": 4,
+     "precision": 0.1111111111111111,
+     "recall": 0.75,
+     "reasons": {
+      "CONFLICTING_ITEMS": 27
+     }
+    }
+   },
+   "intent": {
+    "n": 44,
+    "accuracy": 0.7272727272727273,
+    "macro_f1_over_gold_classes": 0.25778331257783316,
+    "per_class": {
+     "announced_planned": {
+      "support": 6,
+      "tp": 1,
+      "predicted": 5,
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "f1": 0.1818181818181818
+     },
+     "hypothetical": {
+      "support": 3,
+      "tp": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "occurred": {
+      "support": 34,
+      "tp": 31,
+      "predicted": 39,
+      "precision": 0.7948717948717948,
+      "recall": 0.9117647058823529,
+      "f1": 0.8493150684931507
+     },
+     "reported_allegation": {
+      "support": 1,
+      "tp": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     }
+    },
+    "confusion": {
+     "announced_planned->announced_planned": 1,
+     "announced_planned->occurred": 5,
+     "hypothetical->occurred": 3,
+     "occurred->announced_planned": 3,
+     "occurred->occurred": 31,
+     "reported_allegation->announced_planned": 1
+    },
+    "gold_intent_classes_absent_in_dev": [
+     "threatened",
+     "called_for",
+     "denied"
+    ]
+   },
+   "roles": {
+    "no_alias": {
+     "agent": {
+      "precision": 0.11409395973154363,
+      "recall": 0.38461538461538464,
+      "f1": 0.17598343685300208,
+      "pred_n": 149,
+      "gold_n": 39
+     },
+     "target": {
+      "precision": 0.11764705882352941,
+      "recall": 0.25,
+      "f1": 0.15999999999999998,
+      "pred_n": 85,
+      "gold_n": 40
+     },
+     "speaker": {
+      "precision": 0.045454545454545456,
+      "recall": 0.05263157894736842,
+      "f1": 0.04878048780487805,
+      "pred_n": 22,
+      "gold_n": 19
+     }
+    },
+    "alias": {
+     "agent": {
+      "precision": 0.1476510067114094,
+      "recall": 0.48717948717948717,
+      "f1": 0.22661968013011655,
+      "pred_n": 149,
+      "gold_n": 39
+     },
+     "target": {
+      "precision": 0.11764705882352941,
+      "recall": 0.25,
+      "f1": 0.15999999999999998,
+      "pred_n": 85,
+      "gold_n": 40
+     },
+     "speaker": {
+      "precision": 0.09090909090909091,
+      "recall": 0.10526315789473684,
+      "f1": 0.0975609756097561,
+      "pred_n": 22,
+      "gold_n": 19
+     }
+    }
+   },
+   "confusion_all_typed": {
+    "arms_transfer": {
+     "ABSTAIN": 1
+    },
+    "bilateral_meeting": {
+     "bilateral_meeting": 1
+    },
+    "commentary": {
+     "ABSTAIN": 3,
+     "significant_statement": 1
+    },
+    "economic_action": {
+     "policy_change": 1
+    },
+    "military_action": {
+     "ABSTAIN": 1,
+     "military_action": 1
+    },
+    "multilateral_meeting": {
+     "ABSTAIN": 1
+    },
+    "negotiation": {
+     "ABSTAIN": 1,
+     "multilateral_meeting": 1,
+     "policy_change": 1
+    },
+    "other": {
+     "ABSTAIN": 6,
+     "other": 1
+    },
+    "out_of_scope": {
+     "ABSTAIN": 3,
+     "out_of_scope": 3,
+     "policy_change": 1,
+     "threat": 1
+    },
+    "policy_change": {
+     "ABSTAIN": 2,
+     "economic_action": 1,
+     "policy_change": 3
+    },
+    "sanctions": {
+     "sanctions": 1
+    },
+    "security_incident": {
+     "ABSTAIN": 2,
+     "military_action": 1,
+     "negotiation": 1,
+     "out_of_scope": 1,
+     "security_incident": 3
+    },
+    "significant_statement": {
+     "ABSTAIN": 3
+    },
+    "summit": {
+     "ABSTAIN": 1
+    },
+    "unknown": {
+     "ABSTAIN": 3,
+     "security_incident": 1
+    },
+    "warning": {
+     "significant_statement": 1
+    }
+   }
+  }
+ },
+ "abstain_reasons": {
+  "typed": 25,
+  "CONFLICTING_ITEMS": 27
+ },
+ "item_flags": {},
+ "score_ranked_precision_descriptive": [
+  {
+   "top_k": 3,
+   "primary": 0.3333333333333333,
+   "secondary": 0.3333333333333333
+  },
+  {
+   "top_k": 5,
+   "primary": 0.4,
+   "secondary": 0.4
+  },
+  {
+   "top_k": 8,
+   "primary": 0.5,
+   "secondary": 0.5
+  },
+  {
+   "top_k": 10,
+   "primary": 0.6,
+   "secondary": 0.6
+  },
+  {
+   "top_k": 15,
+   "primary": 0.4666666666666667,
+   "secondary": 0.4666666666666667
+  },
+  {
+   "top_k": 20,
+   "primary": 0.5,
+   "secondary": 0.5
+  },
+  {
+   "top_k": 25,
+   "primary": 0.52,
+   "secondary": 0.52
+  }
+ ],
+ "run_meta": {
+  "items": 278,
+  "total_wall_s": 2111.796248300001,
+  "peak_ollama_ram_mb": 76.64453125,
+  "latency_s": {
+   "mean": 7.788775573430581,
+   "median": 7.464513900020393,
+   "p95": 11.748701200005598,
+   "max": 15.430597400001716
+  },
+  "cached_calls": 271
+ },
+ "cases": [
+  {
+   "case": 1354,
+   "lang": "en",
+   "label": "sanctions",
+   "abstain_reason": null,
+   "score": 0.63636,
+   "gold_primary": "sanctions",
+   "gold_secondary": "sanctions",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1388,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1404,
+   "lang": "it",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.66667,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1434,
+   "lang": "it",
+   "label": "military_action",
+   "abstain_reason": null,
+   "score": 0.71429,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1461,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent_pred": "announced_planned",
+   "intent_gold": "announced_planned"
+  },
+  {
+   "case": 1463,
+   "lang": "it",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.375,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1468,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.28571,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1477,
+   "lang": "en",
+   "label": "policy_change",
+   "abstain_reason": null,
+   "score": 0.66667,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent_pred": "announced_planned",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1492,
+   "lang": "it",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.28571,
+   "gold_primary": "multilateral_meeting",
+   "gold_secondary": "multilateral_meeting",
+   "intent_pred": "occurred",
+   "intent_gold": "announced_planned"
+  },
+  {
+   "case": 1496,
+   "lang": "en",
+   "label": "policy_change",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent_pred": "occurred",
+   "intent_gold": "hypothetical"
+  },
+  {
+   "case": 1517,
+   "lang": "it",
+   "label": "significant_statement",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1518,
+   "lang": "en",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1519,
+   "lang": "es",
+   "label": "policy_change",
+   "abstain_reason": null,
+   "score": 0.66667,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent_pred": "occurred",
+   "intent_gold": "hypothetical"
+  },
+  {
+   "case": 1524,
+   "lang": "it",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.36,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1596,
+   "lang": "en",
+   "label": "other",
+   "abstain_reason": null,
+   "score": 0.85714,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1621,
+   "lang": "it",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.33333,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1626,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1660,
+   "lang": "it",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "intent_pred": "occurred",
+   "intent_gold": "hypothetical"
+  },
+  {
+   "case": 1666,
+   "lang": "en",
+   "label": "significant_statement",
+   "abstain_reason": null,
+   "score": 0.83333,
+   "gold_primary": "warning",
+   "gold_secondary": "warning",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1691,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent_pred": "announced_planned",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1729,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent_pred": "occurred",
+   "intent_gold": null
+  },
+  {
+   "case": 1737,
+   "lang": "en",
+   "label": "policy_change",
+   "abstain_reason": null,
+   "score": 0.66667,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent_pred": "occurred",
+   "intent_gold": null
+  },
+  {
+   "case": 1741,
+   "lang": "es",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.6,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1747,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1752,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "intent_pred": "announced_planned",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1757,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.2,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1789,
+   "lang": "it",
+   "label": "security_incident",
+   "abstain_reason": null,
+   "score": 0.75,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1807,
+   "lang": "es",
+   "label": "out_of_scope",
+   "abstain_reason": null,
+   "score": 0.7,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent_pred": "occurred",
+   "intent_gold": null
+  },
+  {
+   "case": 1813,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.33333,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1816,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.33333,
+   "gold_primary": "summit",
+   "gold_secondary": "summit",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1828,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.33333,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1832,
+   "lang": "it",
+   "label": "multilateral_meeting",
+   "abstain_reason": null,
+   "score": 0.66667,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1834,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.33333,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1916,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent_pred": "occurred",
+   "intent_gold": null
+  },
+  {
+   "case": 1921,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent_pred": "occurred",
+   "intent_gold": null
+  },
+  {
+   "case": 1928,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.36364,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent_pred": "occurred",
+   "intent_gold": "announced_planned"
+  },
+  {
+   "case": 1962,
+   "lang": "en",
+   "label": "out_of_scope",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent_pred": "occurred",
+   "intent_gold": null
+  },
+  {
+   "case": 1987,
+   "lang": "es",
+   "label": "negotiation",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent_pred": "announced_planned",
+   "intent_gold": "reported_allegation"
+  },
+  {
+   "case": 1995,
+   "lang": "en",
+   "label": "bilateral_meeting",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "bilateral_meeting",
+   "gold_secondary": "bilateral_meeting",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 1999,
+   "lang": "en",
+   "label": "policy_change",
+   "abstain_reason": null,
+   "score": 0.8,
+   "gold_primary": "economic_action",
+   "gold_secondary": "economic_action",
+   "intent_pred": "occurred",
+   "intent_gold": "announced_planned"
+  },
+  {
+   "case": 2049,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 2054,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.36842,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 2055,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.5,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 2069,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.46154,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 2070,
+   "lang": "en",
+   "label": "economic_action",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "intent_pred": "occurred",
+   "intent_gold": "announced_planned"
+  },
+  {
+   "case": 2091,
+   "lang": "en",
+   "label": "out_of_scope",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent_pred": "occurred",
+   "intent_gold": null
+  },
+  {
+   "case": 2098,
+   "lang": "en",
+   "label": "out_of_scope",
+   "abstain_reason": null,
+   "score": 1.0,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 2129,
+   "lang": "es",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.28571,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 2135,
+   "lang": "it",
+   "label": "policy_change",
+   "abstain_reason": null,
+   "score": 0.5,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  },
+  {
+   "case": 2140,
+   "lang": "en",
+   "label": "unknown",
+   "abstain_reason": "CONFLICTING_ITEMS",
+   "score": 0.33333,
+   "gold_primary": "arms_transfer",
+   "gold_secondary": "arms_transfer",
+   "intent_pred": "occurred",
+   "intent_gold": "announced_planned"
+  },
+  {
+   "case": 2153,
+   "lang": "es",
+   "label": "threat",
+   "abstain_reason": null,
+   "score": 0.6,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "intent_pred": "threatened",
+   "intent_gold": null
+  },
+  {
+   "case": 2161,
+   "lang": "es",
+   "label": "military_action",
+   "abstain_reason": null,
+   "score": 0.75,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "intent_pred": "occurred",
+   "intent_gold": "occurred"
+  }
+ ]
+}

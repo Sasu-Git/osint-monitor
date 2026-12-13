@@ -1,0 +1,473 @@
+{
+ "bands": {
+  "high_min": 3.0,
+  "medium_min": 3.0
+ },
+ "development_ids_sha256": "aa3fafcfff4692d2243ce530bbc0f4fca7f1f6cc9797b08c2d9931812c952b35",
+ "development_per_band": {
+  "high": {
+   "n": 0,
+   "precision_primary": null,
+   "precision_secondary": null
+  },
+  "low": {
+   "n": 25,
+   "precision_primary": 0.52,
+   "precision_secondary": 0.52
+  },
+  "medium": {
+   "n": 0,
+   "precision_primary": null,
+   "precision_secondary": null
+  }
+ },
+ "development_records": [
+  {
+   "abstain": false,
+   "case": 1354,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "sanctions",
+   "score": 0.6363636363636364
+  },
+  {
+   "abstain": true,
+   "case": 1388,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": false,
+   "case": 1404,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "security_incident",
+   "score": 0.6666666666666666
+  },
+  {
+   "abstain": false,
+   "case": 1434,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "military_action",
+   "score": 0.7142857142857143
+  },
+  {
+   "abstain": true,
+   "case": 1461,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 1463,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.375
+  },
+  {
+   "abstain": true,
+   "case": 1468,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.2857142857142857
+  },
+  {
+   "abstain": false,
+   "case": 1477,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "policy_change",
+   "score": 0.6666666666666666
+  },
+  {
+   "abstain": true,
+   "case": 1492,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.2857142857142857
+  },
+  {
+   "abstain": false,
+   "case": 1496,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "policy_change",
+   "score": 1.0
+  },
+  {
+   "abstain": false,
+   "case": 1517,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "significant_statement",
+   "score": 1.0
+  },
+  {
+   "abstain": false,
+   "case": 1518,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "security_incident",
+   "score": 1.0
+  },
+  {
+   "abstain": false,
+   "case": 1519,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "policy_change",
+   "score": 0.6666666666666666
+  },
+  {
+   "abstain": true,
+   "case": 1524,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.36
+  },
+  {
+   "abstain": false,
+   "case": 1596,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "other",
+   "score": 0.8571428571428571
+  },
+  {
+   "abstain": true,
+   "case": 1621,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.3333333333333333
+  },
+  {
+   "abstain": true,
+   "case": 1626,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 1660,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": false,
+   "case": 1666,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "significant_statement",
+   "score": 0.8333333333333334
+  },
+  {
+   "abstain": true,
+   "case": 1691,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 1729,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": false,
+   "case": 1737,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "policy_change",
+   "score": 0.6666666666666666
+  },
+  {
+   "abstain": false,
+   "case": 1741,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "security_incident",
+   "score": 0.6
+  },
+  {
+   "abstain": true,
+   "case": 1747,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 1752,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 1757,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.2
+  },
+  {
+   "abstain": false,
+   "case": 1789,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "security_incident",
+   "score": 0.75
+  },
+  {
+   "abstain": false,
+   "case": 1807,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "out_of_scope",
+   "score": 0.7
+  },
+  {
+   "abstain": true,
+   "case": 1813,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.3333333333333333
+  },
+  {
+   "abstain": true,
+   "case": 1816,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.3333333333333333
+  },
+  {
+   "abstain": true,
+   "case": 1828,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.3333333333333333
+  },
+  {
+   "abstain": false,
+   "case": 1832,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "multilateral_meeting",
+   "score": 0.6666666666666666
+  },
+  {
+   "abstain": true,
+   "case": 1834,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.3333333333333333
+  },
+  {
+   "abstain": true,
+   "case": 1916,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 1921,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 1928,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.36363636363636365
+  },
+  {
+   "abstain": false,
+   "case": 1962,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "out_of_scope",
+   "score": 1.0
+  },
+  {
+   "abstain": false,
+   "case": 1987,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "negotiation",
+   "score": 1.0
+  },
+  {
+   "abstain": false,
+   "case": 1995,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "bilateral_meeting",
+   "score": 1.0
+  },
+  {
+   "abstain": false,
+   "case": 1999,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "policy_change",
+   "score": 0.8
+  },
+  {
+   "abstain": true,
+   "case": 2049,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 2054,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.3684210526315789
+  },
+  {
+   "abstain": true,
+   "case": 2055,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 2069,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.46153846153846156
+  },
+  {
+   "abstain": false,
+   "case": 2070,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "economic_action",
+   "score": 1.0
+  },
+  {
+   "abstain": false,
+   "case": 2091,
+   "correct_primary": true,
+   "correct_secondary": true,
+   "label": "out_of_scope",
+   "score": 1.0
+  },
+  {
+   "abstain": false,
+   "case": 2098,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "out_of_scope",
+   "score": 1.0
+  },
+  {
+   "abstain": true,
+   "case": 2129,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.2857142857142857
+  },
+  {
+   "abstain": false,
+   "case": 2135,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "policy_change",
+   "score": 0.5
+  },
+  {
+   "abstain": true,
+   "case": 2140,
+   "correct_primary": null,
+   "correct_secondary": null,
+   "label": "unknown",
+   "score": 0.3333333333333333
+  },
+  {
+   "abstain": false,
+   "case": 2153,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "threat",
+   "score": 0.6
+  },
+  {
+   "abstain": false,
+   "case": 2161,
+   "correct_primary": false,
+   "correct_secondary": false,
+   "label": "military_action",
+   "score": 0.75
+  }
+ ],
+ "features_hash": "c25efee60bfcd4bd56edb9ee770c8e80281e8369b41d37c42ce7cabaf658a89c",
+ "metadata": {
+  "bootstrap_seed": 20261127,
+  "dirty": true,
+  "features_hash": "c25efee60bfcd4bd56edb9ee770c8e80281e8369b41d37c42ce7cabaf658a89c",
+  "git_sha": "04562704d7f7c70bbe9919061b27567d5117bd35",
+  "gold_freeze_record_sha256": "96aaa82fff6edc9a7e2eb620d08c03fcb5564e22caf77c7c4c26164562056816",
+  "gold_history_sha256": "3a7822255ade61087e4e9079c55daf79994ad3911d846f0efc67b6b950b3c080",
+  "gold_labels_yaml_sha256": "dfe44baac90bd64bc83d9163890e14707b773e7c5fa10a286b75b0637da4845b",
+  "model_id": "topic-llm-qwen3-4b-screen-v1",
+  "package_versions": {
+   "PyYAML": "6.0.3",
+   "en_core_web_lg": "3.8.0",
+   "es_core_news_md": "3.8.0",
+   "it_core_news_md": "3.8.0",
+   "numpy": "2.5.3",
+   "python": "3.14.3",
+   "sentence-transformers": "6.1.0",
+   "spacy": "3.8.16",
+   "torch": "2.14.0",
+   "transformers": "5.17.0"
+  },
+  "snapshot_sha256": "7463859a4f3537eb29447a755f252dbebc80cc01a1d855739c57b10489964c3c",
+  "split_json_sha256_lf": "c299c015e0ea95357b804ef895d1b91d6c5334cdc9a0697bab4fbcd8d02afec3",
+  "timestamp_utc": "2026-12-13T16:14:25+00:00"
+ },
+ "model_id": "topic-llm-qwen3-4b-screen-v1",
+ "n_development": 52,
+ "phase": "calibration",
+ "selection": "topic_t4a.rule:max_coverage_rule",
+ "track": "topic"
+}
