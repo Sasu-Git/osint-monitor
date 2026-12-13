@@ -1,0 +1,5467 @@
+{
+ "inputs": {
+  "audit_all_json_sha256": "1eb69a8e48d68b811b120abad02d4fa1e32517cf0c46a1d2cefc8ac4edbe0e24",
+  "audit_py_sha256": "359fab29aec07e6154fecba6e8567314effbbda5b36bbb75a54178f23f69919b",
+  "location": {
+   "cases_sha256": "52d33cdc7a3dc12a6aa2b6b6d07f6d969e55963ba2788b24de3f8179f5227ed6",
+   "history_sha256": "ac138133df3b89654ad7f506d94852ad87b6b1221262ac6f3c2380c49342b3c3",
+   "labels_sha256": "09789515bcaed1bffb7136b7f7ce5da58b989ea1c269ce81b3d0366571124c4c",
+   "split_sha256": "bfc2c157e866807650f28bedb93ea0d935106b1a2a352c11202c5126727fdc43"
+  },
+  "map_code_commit": "d06af11",
+  "snapshot_sha256": "7463859a4f3537eb29447a755f252dbebc80cc01a1d855739c57b10489964c3c",
+  "topic": {
+   "cases_sha256": "d779d9c82c5f20a6548883ec57a02c75de942fe742764dc1f2c5e6df6d519e24",
+   "history_sha256": "3a7822255ade61087e4e9079c55daf79994ad3911d846f0efc67b6b950b3c080",
+   "labels_sha256": "dfe44baac90bd64bc83d9163890e14707b773e7c5fa10a286b75b0637da4845b",
+   "split_sha256": "c299c015e0ea95357b804ef895d1b91d6c5334cdc9a0697bab4fbcd8d02afec3"
+  }
+ },
+ "note": "Pre-model baseline scoring against the frozen topic and location gold (read-only). No model, no band, no threshold.",
+ "tracks": {
+  "location": {
+   "_gold_agreement_primary_vs_secondary": 132,
+   "acceptance": {
+    "primary": {
+     "all_typed": {
+      "abstention": 0.0,
+      "by_language": {
+       "en": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 48,
+        "n": 48,
+        "precision": 0.4791666666666667
+       },
+       "es": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 19,
+        "n": 19,
+        "precision": 0.5263157894736842
+       },
+       "it": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 13,
+        "n": 13,
+        "precision": 0.3076923076923077
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 1.0,
+         "lo": 1.0,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.575,
+         "lo": 0.3625,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.575,
+         "lo": 0.3625,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "ARM": {
+        "UKR": 1
+       },
+       "BEL": {
+        "NONE": 1
+       },
+       "BHR": {
+        "IRN": 1
+       },
+       "CHN": {
+        "NONE": 2
+       },
+       "COD": {
+        "NONE": 1
+       },
+       "CUB": {
+        "CUB": 1
+       },
+       "DEU": {
+        "NONE": 1,
+        "UKR": 1
+       },
+       "DISPUTED": {
+        "NONE": 1
+       },
+       "ESP": {
+        "ESP": 1,
+        "PAN": 1
+       },
+       "ETH": {
+        "ETH": 1
+       },
+       "FRA": {
+        "FRA": 4
+       },
+       "GBR": {
+        "BEL": 1,
+        "GBR": 2,
+        "USA": 1
+       },
+       "HUN": {
+        "HUN": 1
+       },
+       "IDN": {
+        "USA": 1
+       },
+       "IND": {
+        "IND": 1
+       },
+       "ITA": {
+        "ITA": 2
+       },
+       "JPN": {
+        "JPN": 1
+       },
+       "LBN": {
+        "NONE": 1
+       },
+       "MULTI": {
+        "CHN": 1,
+        "JPN": 1,
+        "NONE": 1,
+        "RUS": 1,
+        "VEN": 1
+       },
+       "MYS": {
+        "MYS": 1
+       },
+       "NONE": {
+        "GBR": 1,
+        "IRN": 1,
+        "MNE": 1,
+        "NGA": 1,
+        "NONE": 2,
+        "PSE": 1,
+        "SDN": 1,
+        "USA": 3,
+        "YEM": 1
+       },
+       "NZL": {
+        "NZL": 1
+       },
+       "PHL": {
+        "AUS": 1,
+        "USA": 1
+       },
+       "POL": {
+        "POL": 2
+       },
+       "PRK": {
+        "PRK": 1
+       },
+       "PSE": {
+        "ISR": 1
+       },
+       "RUS": {
+        "EST": 1,
+        "RUS": 3,
+        "UKR": 1
+       },
+       "SAU": {
+        "SAU": 1
+       },
+       "SDN": {
+        "SDN": 1
+       },
+       "SEA_OR_REGION": {
+        "GRC": 1
+       },
+       "SOM": {
+        "SOM": 1
+       },
+       "UKR": {
+        "NONE": 1,
+        "RUS": 1,
+        "UKR": 1
+       },
+       "USA": {
+        "MAR": 1,
+        "NONE": 4,
+        "USA": 8
+       },
+       "YEM": {
+        "SAU": 1
+       },
+       "ZAF": {
+        "ZAF": 1
+       }
+      },
+      "correct": 37,
+      "correct_containment_aware": 37,
+      "coverage": 1.0,
+      "emitted": 80,
+      "multi": {
+       "precision": null,
+       "recall": 0.0
+      },
+      "n": 80,
+      "n_recall_base": 80,
+      "none": {
+       "precision": 0.13333333333333333,
+       "recall": 0.16666666666666666
+      },
+      "per_class": {
+       "ARM": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "AUS": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "BEL": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "BHR": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "CHN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "COD": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "CUB": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "DEU": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "DISPUTED": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ESP": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "EST": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ETH": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "FRA": {
+        "precision": 1.0,
+        "predicted": 4,
+        "recall": 1.0,
+        "support": 4,
+        "tp": 4
+       },
+       "GBR": {
+        "precision": 0.6666666666666666,
+        "predicted": 3,
+        "recall": 0.5,
+        "support": 4,
+        "tp": 2
+       },
+       "GRC": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "HUN": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "IDN": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "IND": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "IRN": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ISR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ITA": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "JPN": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "LBN": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "MAR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "MNE": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "MULTI": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 5,
+        "tp": 0
+       },
+       "MYS": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "NGA": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "NONE": {
+        "precision": 0.13333333333333333,
+        "predicted": 15,
+        "recall": 0.16666666666666666,
+        "support": 12,
+        "tp": 2
+       },
+       "NZL": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "PAN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "PHL": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "POL": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "PRK": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "PSE": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "RUS": {
+        "precision": 0.6,
+        "predicted": 5,
+        "recall": 0.6,
+        "support": 5,
+        "tp": 3
+       },
+       "SAU": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SDN": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SEA_OR_REGION": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "SOM": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "UKR": {
+        "precision": 0.25,
+        "predicted": 4,
+        "recall": 0.3333333333333333,
+        "support": 3,
+        "tp": 1
+       },
+       "USA": {
+        "precision": 0.5714285714285714,
+        "predicted": 14,
+        "recall": 0.6153846153846154,
+        "support": 13,
+        "tp": 8
+       },
+       "VEN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "YEM": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ZAF": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       }
+      },
+      "precision": 0.4625,
+      "precision_containment_aware": 0.4625,
+      "recall": 0.4625
+     },
+     "error_pairs_top": [
+      [
+       "USA -> NONE",
+       4
+      ],
+      [
+       "NONE -> USA",
+       3
+      ],
+      [
+       "CHN -> NONE",
+       2
+      ],
+      [
+       "NONE -> MNE",
+       1
+      ],
+      [
+       "NONE -> YEM",
+       1
+      ],
+      [
+       "PHL -> USA",
+       1
+      ],
+      [
+       "NONE -> IRN",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> GRC",
+       1
+      ],
+      [
+       "PSE -> ISR",
+       1
+      ],
+      [
+       "COD -> NONE",
+       1
+      ],
+      [
+       "USA -> MAR",
+       1
+      ],
+      [
+       "IDN -> USA",
+       1
+      ]
+     ],
+     "n_errors": 43
+    },
+    "secondary": {
+     "all_typed": {
+      "abstention": 0.0,
+      "by_language": {
+       "en": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 48,
+        "n": 48,
+        "precision": 0.4791666666666667
+       },
+       "es": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 19,
+        "n": 19,
+        "precision": 0.5263157894736842
+       },
+       "it": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 13,
+        "n": 13,
+        "precision": 0.3076923076923077
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 1.0,
+         "lo": 1.0,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.5625,
+         "lo": 0.35,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.5625,
+         "lo": 0.35,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "ARM": {
+        "UKR": 1
+       },
+       "BEL": {
+        "NONE": 1
+       },
+       "BHR": {
+        "IRN": 1
+       },
+       "CHN": {
+        "NONE": 2
+       },
+       "COD": {
+        "NONE": 1
+       },
+       "CUB": {
+        "CUB": 1
+       },
+       "DEU": {
+        "NONE": 1,
+        "UKR": 1
+       },
+       "DISPUTED": {
+        "NONE": 1
+       },
+       "ESP": {
+        "ESP": 1,
+        "PAN": 1
+       },
+       "ETH": {
+        "ETH": 1
+       },
+       "FRA": {
+        "FRA": 4
+       },
+       "GBR": {
+        "BEL": 1,
+        "GBR": 2,
+        "USA": 1
+       },
+       "HUN": {
+        "HUN": 1
+       },
+       "IDN": {
+        "USA": 1
+       },
+       "IND": {
+        "IND": 1
+       },
+       "ITA": {
+        "ITA": 2
+       },
+       "JPN": {
+        "JPN": 1
+       },
+       "LBN": {
+        "NONE": 1
+       },
+       "MULTI": {
+        "CHN": 1,
+        "JPN": 1,
+        "NONE": 1,
+        "RUS": 1,
+        "VEN": 1
+       },
+       "MYS": {
+        "MYS": 1
+       },
+       "NONE": {
+        "GBR": 1,
+        "IRN": 1,
+        "MNE": 1,
+        "NGA": 1,
+        "NONE": 2,
+        "PSE": 1,
+        "SDN": 1,
+        "USA": 2,
+        "YEM": 1
+       },
+       "NZL": {
+        "NZL": 1
+       },
+       "PHL": {
+        "AUS": 1,
+        "USA": 1
+       },
+       "POL": {
+        "POL": 2
+       },
+       "PRK": {
+        "PRK": 1
+       },
+       "PSE": {
+        "ISR": 1
+       },
+       "RUS": {
+        "EST": 1,
+        "RUS": 3,
+        "UKR": 1
+       },
+       "SAU": {
+        "SAU": 1
+       },
+       "SDN": {
+        "SDN": 1
+       },
+       "SEA_OR_REGION": {
+        "GRC": 1,
+        "USA": 1
+       },
+       "SOM": {
+        "SOM": 1
+       },
+       "UKR": {
+        "NONE": 1,
+        "RUS": 1,
+        "UKR": 1
+       },
+       "USA": {
+        "MAR": 1,
+        "NONE": 4,
+        "USA": 8
+       },
+       "YEM": {
+        "SAU": 1
+       },
+       "ZAF": {
+        "ZAF": 1
+       }
+      },
+      "correct": 37,
+      "correct_containment_aware": 37,
+      "coverage": 1.0,
+      "emitted": 80,
+      "multi": {
+       "precision": null,
+       "recall": 0.0
+      },
+      "n": 80,
+      "n_recall_base": 80,
+      "none": {
+       "precision": 0.13333333333333333,
+       "recall": 0.18181818181818182
+      },
+      "per_class": {
+       "ARM": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "AUS": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "BEL": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "BHR": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "CHN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "COD": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "CUB": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "DEU": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "DISPUTED": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ESP": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "EST": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ETH": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "FRA": {
+        "precision": 1.0,
+        "predicted": 4,
+        "recall": 1.0,
+        "support": 4,
+        "tp": 4
+       },
+       "GBR": {
+        "precision": 0.6666666666666666,
+        "predicted": 3,
+        "recall": 0.5,
+        "support": 4,
+        "tp": 2
+       },
+       "GRC": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "HUN": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "IDN": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "IND": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "IRN": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ISR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ITA": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "JPN": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "LBN": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "MAR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "MNE": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "MULTI": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 5,
+        "tp": 0
+       },
+       "MYS": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "NGA": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "NONE": {
+        "precision": 0.13333333333333333,
+        "predicted": 15,
+        "recall": 0.18181818181818182,
+        "support": 11,
+        "tp": 2
+       },
+       "NZL": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "PAN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "PHL": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "POL": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "PRK": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "PSE": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "RUS": {
+        "precision": 0.6,
+        "predicted": 5,
+        "recall": 0.6,
+        "support": 5,
+        "tp": 3
+       },
+       "SAU": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SDN": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SEA_OR_REGION": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "SOM": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "UKR": {
+        "precision": 0.25,
+        "predicted": 4,
+        "recall": 0.3333333333333333,
+        "support": 3,
+        "tp": 1
+       },
+       "USA": {
+        "precision": 0.5714285714285714,
+        "predicted": 14,
+        "recall": 0.6153846153846154,
+        "support": 13,
+        "tp": 8
+       },
+       "VEN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "YEM": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ZAF": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       }
+      },
+      "precision": 0.4625,
+      "precision_containment_aware": 0.4625,
+      "recall": 0.4625
+     },
+     "error_pairs_top": [
+      [
+       "USA -> NONE",
+       4
+      ],
+      [
+       "NONE -> USA",
+       2
+      ],
+      [
+       "CHN -> NONE",
+       2
+      ],
+      [
+       "NONE -> MNE",
+       1
+      ],
+      [
+       "NONE -> YEM",
+       1
+      ],
+      [
+       "PHL -> USA",
+       1
+      ],
+      [
+       "NONE -> IRN",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> GRC",
+       1
+      ],
+      [
+       "PSE -> ISR",
+       1
+      ],
+      [
+       "COD -> NONE",
+       1
+      ],
+      [
+       "USA -> MAR",
+       1
+      ],
+      [
+       "IDN -> USA",
+       1
+      ]
+     ],
+     "n_errors": 43
+    }
+   },
+   "all": {
+    "primary": {
+     "all_typed": {
+      "abstention": 0.0,
+      "by_language": {
+       "en": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 80,
+        "n": 80,
+        "precision": 0.4875
+       },
+       "es": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 31,
+        "n": 31,
+        "precision": 0.5806451612903226
+       },
+       "it": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 22,
+        "n": 22,
+        "precision": 0.3181818181818182
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 1.0,
+         "lo": 1.0,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.5639097744360902,
+         "lo": 0.39849624060150374,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.5639097744360902,
+         "lo": 0.39849624060150374,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "ALB": {
+        "ALB": 1
+       },
+       "ARM": {
+        "UKR": 1
+       },
+       "BEL": {
+        "BEL": 1,
+        "NONE": 1
+       },
+       "BGD": {
+        "BGD": 1
+       },
+       "BHR": {
+        "IRN": 1
+       },
+       "CHL": {
+        "CHL": 1
+       },
+       "CHN": {
+        "NONE": 3,
+        "USA": 1
+       },
+       "COD": {
+        "NONE": 1
+       },
+       "CUB": {
+        "CUB": 1
+       },
+       "CZE": {
+        "NONE": 1
+       },
+       "DEU": {
+        "NONE": 1,
+        "UKR": 1
+       },
+       "DISPUTED": {
+        "NONE": 1,
+        "PSE": 1
+       },
+       "ESP": {
+        "ESP": 2,
+        "PAN": 1
+       },
+       "ETH": {
+        "ETH": 1
+       },
+       "FRA": {
+        "FRA": 4
+       },
+       "GBR": {
+        "BEL": 1,
+        "GBR": 4,
+        "USA": 1
+       },
+       "GTM": {
+        "NONE": 1
+       },
+       "HUN": {
+        "HUN": 1
+       },
+       "IDN": {
+        "USA": 1
+       },
+       "IND": {
+        "IND": 1,
+        "NONE": 1
+       },
+       "IRN": {
+        "IRN": 2
+       },
+       "ITA": {
+        "ITA": 4,
+        "NONE": 1
+       },
+       "JPN": {
+        "JPN": 1
+       },
+       "LBN": {
+        "NONE": 1
+       },
+       "LBY": {
+        "LBY": 1
+       },
+       "LTU": {
+        "NONE": 1
+       },
+       "MEX": {
+        "MEX": 1,
+        "NONE": 1
+       },
+       "MOZ": {
+        "MOZ": 1
+       },
+       "MULTI": {
+        "CHN": 1,
+        "JPN": 1,
+        "NONE": 1,
+        "RUS": 1,
+        "VEN": 1
+       },
+       "MYS": {
+        "MYS": 1
+       },
+       "NONE": {
+        "CHN": 1,
+        "GBR": 1,
+        "IRN": 2,
+        "IRQ": 1,
+        "MNE": 1,
+        "NGA": 1,
+        "NONE": 4,
+        "NZL": 1,
+        "PSE": 1,
+        "QAT": 1,
+        "SDN": 1,
+        "UKR": 1,
+        "USA": 4,
+        "VEN": 1,
+        "YEM": 1
+       },
+       "NZL": {
+        "NZL": 1
+       },
+       "PHL": {
+        "AUS": 1,
+        "USA": 1
+       },
+       "POL": {
+        "NONE": 1,
+        "POL": 2
+       },
+       "PRK": {
+        "PRK": 1,
+        "USA": 1
+       },
+       "PSE": {
+        "ISR": 1
+       },
+       "RUS": {
+        "EST": 1,
+        "RUS": 4,
+        "UKR": 1
+       },
+       "SAU": {
+        "SAU": 1
+       },
+       "SDN": {
+        "SDN": 2
+       },
+       "SEA_OR_REGION": {
+        "GRC": 1,
+        "NONE": 1,
+        "SEN": 1,
+        "USA": 1
+       },
+       "SOM": {
+        "SOM": 1
+       },
+       "TUR": {
+        "NONE": 1
+       },
+       "UKR": {
+        "NONE": 1,
+        "RUS": 1,
+        "UKR": 1
+       },
+       "USA": {
+        "CHN": 1,
+        "MAR": 1,
+        "NONE": 6,
+        "USA": 17
+       },
+       "YEM": {
+        "SAU": 1
+       },
+       "ZAF": {
+        "ZAF": 1
+       }
+      },
+      "correct": 64,
+      "correct_containment_aware": 64,
+      "coverage": 1.0,
+      "emitted": 133,
+      "multi": {
+       "precision": null,
+       "recall": 0.0
+      },
+      "n": 133,
+      "n_recall_base": 133,
+      "none": {
+       "precision": 0.13793103448275862,
+       "recall": 0.18181818181818182
+      },
+      "per_class": {
+       "ALB": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "ARM": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "AUS": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "BEL": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "BGD": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "BHR": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "CHL": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "CHN": {
+        "precision": 0.0,
+        "predicted": 3,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "COD": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "CUB": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "CZE": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "DEU": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "DISPUTED": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "ESP": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 0.6666666666666666,
+        "support": 3,
+        "tp": 2
+       },
+       "EST": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ETH": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "FRA": {
+        "precision": 1.0,
+        "predicted": 4,
+        "recall": 1.0,
+        "support": 4,
+        "tp": 4
+       },
+       "GBR": {
+        "precision": 0.8,
+        "predicted": 5,
+        "recall": 0.6666666666666666,
+        "support": 6,
+        "tp": 4
+       },
+       "GRC": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "GTM": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "HUN": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "IDN": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "IND": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "IRN": {
+        "precision": 0.4,
+        "predicted": 5,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "IRQ": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ISR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ITA": {
+        "precision": 1.0,
+        "predicted": 4,
+        "recall": 0.8,
+        "support": 5,
+        "tp": 4
+       },
+       "JPN": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "LBN": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "LBY": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "LTU": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "MAR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "MEX": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "MNE": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "MOZ": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "MULTI": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 5,
+        "tp": 0
+       },
+       "MYS": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "NGA": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "NONE": {
+        "precision": 0.13793103448275862,
+        "predicted": 29,
+        "recall": 0.18181818181818182,
+        "support": 22,
+        "tp": 4
+       },
+       "NZL": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "PAN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "PHL": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "POL": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 0.6666666666666666,
+        "support": 3,
+        "tp": 2
+       },
+       "PRK": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "PSE": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "QAT": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "RUS": {
+        "precision": 0.6666666666666666,
+        "predicted": 6,
+        "recall": 0.6666666666666666,
+        "support": 6,
+        "tp": 4
+       },
+       "SAU": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SDN": {
+        "precision": 0.6666666666666666,
+        "predicted": 3,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "SEA_OR_REGION": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "SEN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "SOM": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "TUR": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "UKR": {
+        "precision": 0.2,
+        "predicted": 5,
+        "recall": 0.3333333333333333,
+        "support": 3,
+        "tp": 1
+       },
+       "USA": {
+        "precision": 0.6296296296296297,
+        "predicted": 27,
+        "recall": 0.68,
+        "support": 25,
+        "tp": 17
+       },
+       "VEN": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "YEM": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ZAF": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       }
+      },
+      "precision": 0.48120300751879697,
+      "precision_containment_aware": 0.48120300751879697,
+      "recall": 0.48120300751879697
+     },
+     "error_pairs_top": [
+      [
+       "USA -> NONE",
+       6
+      ],
+      [
+       "NONE -> USA",
+       4
+      ],
+      [
+       "CHN -> NONE",
+       3
+      ],
+      [
+       "NONE -> IRN",
+       2
+      ],
+      [
+       "NONE -> MNE",
+       1
+      ],
+      [
+       "PRK -> USA",
+       1
+      ],
+      [
+       "NONE -> YEM",
+       1
+      ],
+      [
+       "PHL -> USA",
+       1
+      ],
+      [
+       "NONE -> IRQ",
+       1
+      ],
+      [
+       "GTM -> NONE",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> NONE",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> GRC",
+       1
+      ]
+     ],
+     "n_errors": 69
+    },
+    "secondary": {
+     "all_typed": {
+      "abstention": 0.0,
+      "by_language": {
+       "en": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 80,
+        "n": 80,
+        "precision": 0.4875
+       },
+       "es": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 31,
+        "n": 31,
+        "precision": 0.5806451612903226
+       },
+       "it": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 22,
+        "n": 22,
+        "precision": 0.3181818181818182
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 1.0,
+         "lo": 1.0,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.5714285714285714,
+         "lo": 0.39097744360902253,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.5714285714285714,
+         "lo": 0.39097744360902253,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "ALB": {
+        "ALB": 1
+       },
+       "ARM": {
+        "UKR": 1
+       },
+       "BEL": {
+        "BEL": 1,
+        "NONE": 1
+       },
+       "BGD": {
+        "BGD": 1
+       },
+       "BHR": {
+        "IRN": 1
+       },
+       "CHL": {
+        "CHL": 1
+       },
+       "CHN": {
+        "NONE": 3,
+        "USA": 1
+       },
+       "COD": {
+        "NONE": 1
+       },
+       "CUB": {
+        "CUB": 1
+       },
+       "CZE": {
+        "NONE": 1
+       },
+       "DEU": {
+        "NONE": 1,
+        "UKR": 1
+       },
+       "DISPUTED": {
+        "NONE": 1,
+        "PSE": 1
+       },
+       "ESP": {
+        "ESP": 2,
+        "PAN": 1
+       },
+       "ETH": {
+        "ETH": 1
+       },
+       "FRA": {
+        "FRA": 4
+       },
+       "GBR": {
+        "BEL": 1,
+        "GBR": 4,
+        "USA": 1
+       },
+       "GTM": {
+        "NONE": 1
+       },
+       "HUN": {
+        "HUN": 1
+       },
+       "IDN": {
+        "USA": 1
+       },
+       "IND": {
+        "IND": 1,
+        "NONE": 1
+       },
+       "IRN": {
+        "IRN": 2
+       },
+       "ITA": {
+        "ITA": 4,
+        "NONE": 1
+       },
+       "JPN": {
+        "JPN": 1
+       },
+       "LBN": {
+        "NONE": 1
+       },
+       "LBY": {
+        "LBY": 1
+       },
+       "LTU": {
+        "NONE": 1
+       },
+       "MEX": {
+        "MEX": 1,
+        "NONE": 1
+       },
+       "MOZ": {
+        "MOZ": 1
+       },
+       "MULTI": {
+        "CHN": 1,
+        "JPN": 1,
+        "NONE": 1,
+        "RUS": 1,
+        "VEN": 1
+       },
+       "MYS": {
+        "MYS": 1
+       },
+       "NONE": {
+        "CHN": 1,
+        "GBR": 1,
+        "IRN": 2,
+        "IRQ": 1,
+        "MNE": 1,
+        "NGA": 1,
+        "NONE": 4,
+        "NZL": 1,
+        "PSE": 1,
+        "QAT": 1,
+        "SDN": 1,
+        "UKR": 1,
+        "USA": 3,
+        "VEN": 1,
+        "YEM": 1
+       },
+       "NZL": {
+        "NZL": 1
+       },
+       "PHL": {
+        "AUS": 1,
+        "USA": 1
+       },
+       "POL": {
+        "NONE": 1,
+        "POL": 2
+       },
+       "PRK": {
+        "PRK": 1,
+        "USA": 1
+       },
+       "PSE": {
+        "ISR": 1
+       },
+       "RUS": {
+        "EST": 1,
+        "RUS": 4,
+        "UKR": 1
+       },
+       "SAU": {
+        "SAU": 1
+       },
+       "SDN": {
+        "SDN": 2
+       },
+       "SEA_OR_REGION": {
+        "GRC": 1,
+        "NONE": 1,
+        "SEN": 1,
+        "USA": 2
+       },
+       "SOM": {
+        "SOM": 1
+       },
+       "TUR": {
+        "NONE": 1
+       },
+       "UKR": {
+        "NONE": 1,
+        "RUS": 1,
+        "UKR": 1
+       },
+       "USA": {
+        "CHN": 1,
+        "MAR": 1,
+        "NONE": 6,
+        "USA": 17
+       },
+       "YEM": {
+        "SAU": 1
+       },
+       "ZAF": {
+        "ZAF": 1
+       }
+      },
+      "correct": 64,
+      "correct_containment_aware": 64,
+      "coverage": 1.0,
+      "emitted": 133,
+      "multi": {
+       "precision": null,
+       "recall": 0.0
+      },
+      "n": 133,
+      "n_recall_base": 133,
+      "none": {
+       "precision": 0.13793103448275862,
+       "recall": 0.19047619047619047
+      },
+      "per_class": {
+       "ALB": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "ARM": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "AUS": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "BEL": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "BGD": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "BHR": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "CHL": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "CHN": {
+        "precision": 0.0,
+        "predicted": 3,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "COD": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "CUB": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "CZE": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "DEU": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "DISPUTED": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "ESP": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 0.6666666666666666,
+        "support": 3,
+        "tp": 2
+       },
+       "EST": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ETH": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "FRA": {
+        "precision": 1.0,
+        "predicted": 4,
+        "recall": 1.0,
+        "support": 4,
+        "tp": 4
+       },
+       "GBR": {
+        "precision": 0.8,
+        "predicted": 5,
+        "recall": 0.6666666666666666,
+        "support": 6,
+        "tp": 4
+       },
+       "GRC": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "GTM": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "HUN": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "IDN": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "IND": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "IRN": {
+        "precision": 0.4,
+        "predicted": 5,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "IRQ": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ISR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ITA": {
+        "precision": 1.0,
+        "predicted": 4,
+        "recall": 0.8,
+        "support": 5,
+        "tp": 4
+       },
+       "JPN": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "LBN": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "LBY": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "LTU": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "MAR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "MEX": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "MNE": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "MOZ": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "MULTI": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 5,
+        "tp": 0
+       },
+       "MYS": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "NGA": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "NONE": {
+        "precision": 0.13793103448275862,
+        "predicted": 29,
+        "recall": 0.19047619047619047,
+        "support": 21,
+        "tp": 4
+       },
+       "NZL": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "PAN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "PHL": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "POL": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 0.6666666666666666,
+        "support": 3,
+        "tp": 2
+       },
+       "PRK": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "PSE": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "QAT": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "RUS": {
+        "precision": 0.6666666666666666,
+        "predicted": 6,
+        "recall": 0.6666666666666666,
+        "support": 6,
+        "tp": 4
+       },
+       "SAU": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SDN": {
+        "precision": 0.6666666666666666,
+        "predicted": 3,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "SEA_OR_REGION": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 5,
+        "tp": 0
+       },
+       "SEN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "SOM": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "TUR": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "UKR": {
+        "precision": 0.2,
+        "predicted": 5,
+        "recall": 0.3333333333333333,
+        "support": 3,
+        "tp": 1
+       },
+       "USA": {
+        "precision": 0.6296296296296297,
+        "predicted": 27,
+        "recall": 0.68,
+        "support": 25,
+        "tp": 17
+       },
+       "VEN": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "YEM": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ZAF": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       }
+      },
+      "precision": 0.48120300751879697,
+      "precision_containment_aware": 0.48120300751879697,
+      "recall": 0.48120300751879697
+     },
+     "error_pairs_top": [
+      [
+       "USA -> NONE",
+       6
+      ],
+      [
+       "NONE -> USA",
+       3
+      ],
+      [
+       "CHN -> NONE",
+       3
+      ],
+      [
+       "NONE -> IRN",
+       2
+      ],
+      [
+       "SEA_OR_REGION -> USA",
+       2
+      ],
+      [
+       "NONE -> MNE",
+       1
+      ],
+      [
+       "PRK -> USA",
+       1
+      ],
+      [
+       "NONE -> YEM",
+       1
+      ],
+      [
+       "PHL -> USA",
+       1
+      ],
+      [
+       "NONE -> IRQ",
+       1
+      ],
+      [
+       "GTM -> NONE",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> NONE",
+       1
+      ]
+     ],
+     "n_errors": 69
+    }
+   },
+   "development": {
+    "primary": {
+     "all_typed": {
+      "abstention": 0.0,
+      "by_language": {
+       "en": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 32,
+        "n": 32,
+        "precision": 0.5
+       },
+       "es": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 12,
+        "n": 12,
+        "precision": 0.6666666666666666
+       },
+       "it": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 9,
+        "n": 9,
+        "precision": 0.3333333333333333
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 1.0,
+         "lo": 1.0,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.6415094339622641,
+         "lo": 0.37735849056603776,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.6415094339622641,
+         "lo": 0.37735849056603776,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "ALB": {
+        "ALB": 1
+       },
+       "BEL": {
+        "BEL": 1
+       },
+       "BGD": {
+        "BGD": 1
+       },
+       "CHL": {
+        "CHL": 1
+       },
+       "CHN": {
+        "NONE": 1,
+        "USA": 1
+       },
+       "CZE": {
+        "NONE": 1
+       },
+       "DISPUTED": {
+        "PSE": 1
+       },
+       "ESP": {
+        "ESP": 1
+       },
+       "GBR": {
+        "GBR": 2
+       },
+       "GTM": {
+        "NONE": 1
+       },
+       "IND": {
+        "NONE": 1
+       },
+       "IRN": {
+        "IRN": 2
+       },
+       "ITA": {
+        "ITA": 2,
+        "NONE": 1
+       },
+       "LBY": {
+        "LBY": 1
+       },
+       "LTU": {
+        "NONE": 1
+       },
+       "MEX": {
+        "MEX": 1,
+        "NONE": 1
+       },
+       "MOZ": {
+        "MOZ": 1
+       },
+       "NONE": {
+        "CHN": 1,
+        "IRN": 1,
+        "IRQ": 1,
+        "NONE": 2,
+        "NZL": 1,
+        "QAT": 1,
+        "UKR": 1,
+        "USA": 1,
+        "VEN": 1
+       },
+       "POL": {
+        "NONE": 1
+       },
+       "PRK": {
+        "USA": 1
+       },
+       "RUS": {
+        "RUS": 1
+       },
+       "SDN": {
+        "SDN": 1
+       },
+       "SEA_OR_REGION": {
+        "NONE": 1,
+        "SEN": 1,
+        "USA": 1
+       },
+       "TUR": {
+        "NONE": 1
+       },
+       "USA": {
+        "CHN": 1,
+        "NONE": 2,
+        "USA": 9
+       }
+      },
+      "correct": 27,
+      "correct_containment_aware": 27,
+      "coverage": 1.0,
+      "emitted": 53,
+      "multi": {
+       "precision": null,
+       "recall": null
+      },
+      "n": 53,
+      "n_recall_base": 53,
+      "none": {
+       "precision": 0.14285714285714285,
+       "recall": 0.2
+      },
+      "per_class": {
+       "ALB": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "BEL": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "BGD": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "CHL": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "CHN": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "CZE": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "DISPUTED": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ESP": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "GBR": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "GTM": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "IND": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "IRN": {
+        "precision": 0.6666666666666666,
+        "predicted": 3,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "IRQ": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ITA": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 0.6666666666666666,
+        "support": 3,
+        "tp": 2
+       },
+       "LBY": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "LTU": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "MEX": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "MOZ": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "NONE": {
+        "precision": 0.14285714285714285,
+        "predicted": 14,
+        "recall": 0.2,
+        "support": 10,
+        "tp": 2
+       },
+       "NZL": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "POL": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "PRK": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "PSE": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "QAT": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "RUS": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SDN": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SEA_OR_REGION": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "SEN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "TUR": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "UKR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "USA": {
+        "precision": 0.6923076923076923,
+        "predicted": 13,
+        "recall": 0.75,
+        "support": 12,
+        "tp": 9
+       },
+       "VEN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       }
+      },
+      "precision": 0.5094339622641509,
+      "precision_containment_aware": 0.5094339622641509,
+      "recall": 0.5094339622641509
+     },
+     "error_pairs_top": [
+      [
+       "USA -> NONE",
+       2
+      ],
+      [
+       "PRK -> USA",
+       1
+      ],
+      [
+       "NONE -> IRQ",
+       1
+      ],
+      [
+       "GTM -> NONE",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> NONE",
+       1
+      ],
+      [
+       "POL -> NONE",
+       1
+      ],
+      [
+       "NONE -> QAT",
+       1
+      ],
+      [
+       "LTU -> NONE",
+       1
+      ],
+      [
+       "ITA -> NONE",
+       1
+      ],
+      [
+       "NONE -> IRN",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> USA",
+       1
+      ],
+      [
+       "CZE -> NONE",
+       1
+      ]
+     ],
+     "n_errors": 26
+    },
+    "secondary": {
+     "all_typed": {
+      "abstention": 0.0,
+      "by_language": {
+       "en": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 32,
+        "n": 32,
+        "precision": 0.5
+       },
+       "es": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 12,
+        "n": 12,
+        "precision": 0.6666666666666666
+       },
+       "it": {
+        "abstention": 0.0,
+        "coverage": 1.0,
+        "emitted": 9,
+        "n": 9,
+        "precision": 0.3333333333333333
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 1.0,
+         "lo": 1.0,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.6415094339622641,
+         "lo": 0.37735849056603776,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.6415094339622641,
+         "lo": 0.37735849056603776,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "ALB": {
+        "ALB": 1
+       },
+       "BEL": {
+        "BEL": 1
+       },
+       "BGD": {
+        "BGD": 1
+       },
+       "CHL": {
+        "CHL": 1
+       },
+       "CHN": {
+        "NONE": 1,
+        "USA": 1
+       },
+       "CZE": {
+        "NONE": 1
+       },
+       "DISPUTED": {
+        "PSE": 1
+       },
+       "ESP": {
+        "ESP": 1
+       },
+       "GBR": {
+        "GBR": 2
+       },
+       "GTM": {
+        "NONE": 1
+       },
+       "IND": {
+        "NONE": 1
+       },
+       "IRN": {
+        "IRN": 2
+       },
+       "ITA": {
+        "ITA": 2,
+        "NONE": 1
+       },
+       "LBY": {
+        "LBY": 1
+       },
+       "LTU": {
+        "NONE": 1
+       },
+       "MEX": {
+        "MEX": 1,
+        "NONE": 1
+       },
+       "MOZ": {
+        "MOZ": 1
+       },
+       "NONE": {
+        "CHN": 1,
+        "IRN": 1,
+        "IRQ": 1,
+        "NONE": 2,
+        "NZL": 1,
+        "QAT": 1,
+        "UKR": 1,
+        "USA": 1,
+        "VEN": 1
+       },
+       "POL": {
+        "NONE": 1
+       },
+       "PRK": {
+        "USA": 1
+       },
+       "RUS": {
+        "RUS": 1
+       },
+       "SDN": {
+        "SDN": 1
+       },
+       "SEA_OR_REGION": {
+        "NONE": 1,
+        "SEN": 1,
+        "USA": 1
+       },
+       "TUR": {
+        "NONE": 1
+       },
+       "USA": {
+        "CHN": 1,
+        "NONE": 2,
+        "USA": 9
+       }
+      },
+      "correct": 27,
+      "correct_containment_aware": 27,
+      "coverage": 1.0,
+      "emitted": 53,
+      "multi": {
+       "precision": null,
+       "recall": null
+      },
+      "n": 53,
+      "n_recall_base": 53,
+      "none": {
+       "precision": 0.14285714285714285,
+       "recall": 0.2
+      },
+      "per_class": {
+       "ALB": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "BEL": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "BGD": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "CHL": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "CHN": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "CZE": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "DISPUTED": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ESP": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "GBR": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "GTM": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "IND": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "IRN": {
+        "precision": 0.6666666666666666,
+        "predicted": 3,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "IRQ": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "ITA": {
+        "precision": 1.0,
+        "predicted": 2,
+        "recall": 0.6666666666666666,
+        "support": 3,
+        "tp": 2
+       },
+       "LBY": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "LTU": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "MEX": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "MOZ": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "NONE": {
+        "precision": 0.14285714285714285,
+        "predicted": 14,
+        "recall": 0.2,
+        "support": 10,
+        "tp": 2
+       },
+       "NZL": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "POL": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "PRK": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "PSE": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "QAT": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "RUS": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SDN": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "SEA_OR_REGION": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "SEN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "TUR": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "UKR": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "USA": {
+        "precision": 0.6923076923076923,
+        "predicted": 13,
+        "recall": 0.75,
+        "support": 12,
+        "tp": 9
+       },
+       "VEN": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       }
+      },
+      "precision": 0.5094339622641509,
+      "precision_containment_aware": 0.5094339622641509,
+      "recall": 0.5094339622641509
+     },
+     "error_pairs_top": [
+      [
+       "USA -> NONE",
+       2
+      ],
+      [
+       "PRK -> USA",
+       1
+      ],
+      [
+       "NONE -> IRQ",
+       1
+      ],
+      [
+       "GTM -> NONE",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> NONE",
+       1
+      ],
+      [
+       "POL -> NONE",
+       1
+      ],
+      [
+       "NONE -> QAT",
+       1
+      ],
+      [
+       "LTU -> NONE",
+       1
+      ],
+      [
+       "ITA -> NONE",
+       1
+      ],
+      [
+       "NONE -> IRN",
+       1
+      ],
+      [
+       "SEA_OR_REGION -> USA",
+       1
+      ],
+      [
+       "CZE -> NONE",
+       1
+      ]
+     ],
+     "n_errors": 26
+    }
+   }
+  },
+  "topic": {
+   "_gold_agreement_primary_vs_secondary": 129,
+   "_stored_types_outside_taxonomy": [],
+   "acceptance": {
+    "primary": {
+     "all_typed": {
+      "abstention": 0.5769230769230769,
+      "by_language": {
+       "en": {
+        "abstention": 0.5,
+        "coverage": 0.5,
+        "emitted": 21,
+        "n": 42,
+        "precision": 0.09523809523809523
+       },
+       "es": {
+        "abstention": 0.6,
+        "coverage": 0.4,
+        "emitted": 8,
+        "n": 20,
+        "precision": 0.375
+       },
+       "it": {
+        "abstention": 0.75,
+        "coverage": 0.25,
+        "emitted": 4,
+        "n": 16,
+        "precision": 0.25
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 0.5384615384615384,
+         "lo": 0.32051282051282054,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.3170731707317073,
+         "lo": 0.06451612903225806,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.15492957746478872,
+         "lo": 0.0273972602739726,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "agreement": {
+        "ABSTAIN": 1
+       },
+       "commentary": {
+        "ABSTAIN": 3,
+        "economic_action": 1,
+        "significant_statement": 2
+       },
+       "deployment": {
+        "ABSTAIN": 1
+       },
+       "diplomatic_visit": {
+        "ABSTAIN": 2
+       },
+       "election": {
+        "ABSTAIN": 2,
+        "significant_statement": 1
+       },
+       "military_action": {
+        "military_action": 2,
+        "warning": 1
+       },
+       "negotiation": {
+        "ABSTAIN": 1
+       },
+       "other": {
+        "ABSTAIN": 4,
+        "election": 1,
+        "significant_statement": 1
+       },
+       "out_of_scope": {
+        "ABSTAIN": 15,
+        "bilateral_meeting": 1,
+        "policy_change": 2,
+        "security_incident": 1,
+        "significant_statement": 1
+       },
+       "policy_change": {
+        "ABSTAIN": 2,
+        "election": 2
+       },
+       "sanctions": {
+        "ABSTAIN": 1,
+        "security_incident": 1
+       },
+       "security_incident": {
+        "ABSTAIN": 5,
+        "military_action": 1,
+        "resignation": 1,
+        "security_incident": 3,
+        "significant_statement": 2
+       },
+       "significant_statement": {
+        "ABSTAIN": 4,
+        "deployment": 1,
+        "security_incident": 1
+       },
+       "summit": {
+        "election": 1
+       },
+       "unknown": {
+        "ABSTAIN": 3,
+        "election": 1,
+        "military_action": 1,
+        "significant_statement": 1
+       },
+       "warning": {
+        "ABSTAIN": 1,
+        "negotiation": 1,
+        "significant_statement": 1,
+        "warning": 1
+       }
+      },
+      "correct": 6,
+      "correct_containment_aware": 6,
+      "coverage": 0.4230769230769231,
+      "emitted": 33,
+      "gold_unknown": {
+       "abstained": 3,
+       "emitted_a_type": 3,
+       "n": 6
+      },
+      "n": 78,
+      "n_recall_base": 72,
+      "per_class": {
+       "agreement": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "bilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "commentary": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "deployment": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "diplomatic_visit": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "economic_action": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "election": {
+        "precision": 0.0,
+        "predicted": 5,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "military_action": {
+        "precision": 0.5,
+        "predicted": 4,
+        "recall": 0.6666666666666666,
+        "support": 3,
+        "tp": 2
+       },
+       "negotiation": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "other": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "out_of_scope": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 20,
+        "tp": 0
+       },
+       "policy_change": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "resignation": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "sanctions": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "security_incident": {
+        "precision": 0.5,
+        "predicted": 6,
+        "recall": 0.25,
+        "support": 12,
+        "tp": 3
+       },
+       "significant_statement": {
+        "precision": 0.0,
+        "predicted": 9,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "summit": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "unknown": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "warning": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.25,
+        "support": 4,
+        "tp": 1
+       }
+      },
+      "precision": 0.18181818181818182,
+      "precision_containment_aware": 0.18181818181818182,
+      "recall": 0.08333333333333333
+     },
+     "error_pairs_top": [
+      [
+       "out_of_scope -> ABSTAIN",
+       15
+      ],
+      [
+       "security_incident -> ABSTAIN",
+       5
+      ],
+      [
+       "other -> ABSTAIN",
+       4
+      ],
+      [
+       "significant_statement -> ABSTAIN",
+       4
+      ],
+      [
+       "unknown -> ABSTAIN",
+       3
+      ],
+      [
+       "commentary -> ABSTAIN",
+       3
+      ],
+      [
+       "commentary -> significant_statement",
+       2
+      ],
+      [
+       "policy_change -> ABSTAIN",
+       2
+      ],
+      [
+       "diplomatic_visit -> ABSTAIN",
+       2
+      ],
+      [
+       "policy_change -> election",
+       2
+      ],
+      [
+       "out_of_scope -> policy_change",
+       2
+      ],
+      [
+       "election -> ABSTAIN",
+       2
+      ]
+     ],
+     "n_errors": 72
+    },
+    "secondary": {
+     "all_typed": {
+      "abstention": 0.5769230769230769,
+      "by_language": {
+       "en": {
+        "abstention": 0.5,
+        "coverage": 0.5,
+        "emitted": 21,
+        "n": 42,
+        "precision": 0.09523809523809523
+       },
+       "es": {
+        "abstention": 0.6,
+        "coverage": 0.4,
+        "emitted": 8,
+        "n": 20,
+        "precision": 0.375
+       },
+       "it": {
+        "abstention": 0.75,
+        "coverage": 0.25,
+        "emitted": 4,
+        "n": 16,
+        "precision": 0.25
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 0.5384615384615384,
+         "lo": 0.3076923076923077,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.3333333333333333,
+         "lo": 0.06060606060606061,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.15151515151515152,
+         "lo": 0.0273972602739726,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "agreement": {
+        "ABSTAIN": 1
+       },
+       "commentary": {
+        "ABSTAIN": 3,
+        "economic_action": 1,
+        "significant_statement": 1
+       },
+       "deployment": {
+        "ABSTAIN": 1
+       },
+       "diplomatic_visit": {
+        "ABSTAIN": 2
+       },
+       "election": {
+        "ABSTAIN": 2,
+        "significant_statement": 1
+       },
+       "military_action": {
+        "military_action": 2,
+        "warning": 1
+       },
+       "negotiation": {
+        "ABSTAIN": 1
+       },
+       "other": {
+        "ABSTAIN": 4,
+        "election": 1,
+        "significant_statement": 1
+       },
+       "out_of_scope": {
+        "ABSTAIN": 15,
+        "bilateral_meeting": 1,
+        "policy_change": 2,
+        "security_incident": 1,
+        "significant_statement": 2
+       },
+       "policy_change": {
+        "ABSTAIN": 2,
+        "election": 2
+       },
+       "sanctions": {
+        "ABSTAIN": 1,
+        "security_incident": 1
+       },
+       "security_incident": {
+        "ABSTAIN": 5,
+        "military_action": 1,
+        "resignation": 1,
+        "security_incident": 3,
+        "significant_statement": 2
+       },
+       "significant_statement": {
+        "ABSTAIN": 4,
+        "deployment": 1,
+        "security_incident": 1
+       },
+       "summit": {
+        "election": 1
+       },
+       "unknown": {
+        "ABSTAIN": 3,
+        "election": 1,
+        "military_action": 1,
+        "significant_statement": 1
+       },
+       "warning": {
+        "ABSTAIN": 1,
+        "negotiation": 1,
+        "significant_statement": 1,
+        "warning": 1
+       }
+      },
+      "correct": 6,
+      "correct_containment_aware": 6,
+      "coverage": 0.4230769230769231,
+      "emitted": 33,
+      "gold_unknown": {
+       "abstained": 3,
+       "emitted_a_type": 3,
+       "n": 6
+      },
+      "n": 78,
+      "n_recall_base": 72,
+      "per_class": {
+       "agreement": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "bilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "commentary": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 5,
+        "tp": 0
+       },
+       "deployment": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "diplomatic_visit": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "economic_action": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "election": {
+        "precision": 0.0,
+        "predicted": 5,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "military_action": {
+        "precision": 0.5,
+        "predicted": 4,
+        "recall": 0.6666666666666666,
+        "support": 3,
+        "tp": 2
+       },
+       "negotiation": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "other": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "out_of_scope": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 21,
+        "tp": 0
+       },
+       "policy_change": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "resignation": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "sanctions": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "security_incident": {
+        "precision": 0.5,
+        "predicted": 6,
+        "recall": 0.25,
+        "support": 12,
+        "tp": 3
+       },
+       "significant_statement": {
+        "precision": 0.0,
+        "predicted": 9,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "summit": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "unknown": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "warning": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.25,
+        "support": 4,
+        "tp": 1
+       }
+      },
+      "precision": 0.18181818181818182,
+      "precision_containment_aware": 0.18181818181818182,
+      "recall": 0.08333333333333333
+     },
+     "error_pairs_top": [
+      [
+       "out_of_scope -> ABSTAIN",
+       15
+      ],
+      [
+       "security_incident -> ABSTAIN",
+       5
+      ],
+      [
+       "other -> ABSTAIN",
+       4
+      ],
+      [
+       "significant_statement -> ABSTAIN",
+       4
+      ],
+      [
+       "unknown -> ABSTAIN",
+       3
+      ],
+      [
+       "commentary -> ABSTAIN",
+       3
+      ],
+      [
+       "out_of_scope -> significant_statement",
+       2
+      ],
+      [
+       "policy_change -> ABSTAIN",
+       2
+      ],
+      [
+       "diplomatic_visit -> ABSTAIN",
+       2
+      ],
+      [
+       "policy_change -> election",
+       2
+      ],
+      [
+       "out_of_scope -> policy_change",
+       2
+      ],
+      [
+       "election -> ABSTAIN",
+       2
+      ]
+     ],
+     "n_errors": 72
+    }
+   },
+   "all": {
+    "primary": {
+     "all_typed": {
+      "abstention": 0.5769230769230769,
+      "by_language": {
+       "en": {
+        "abstention": 0.5,
+        "coverage": 0.5,
+        "emitted": 35,
+        "n": 70,
+        "precision": 0.11428571428571428
+       },
+       "es": {
+        "abstention": 0.6060606060606061,
+        "coverage": 0.3939393939393939,
+        "emitted": 13,
+        "n": 33,
+        "precision": 0.3076923076923077
+       },
+       "it": {
+        "abstention": 0.7407407407407407,
+        "coverage": 0.25925925925925924,
+        "emitted": 7,
+        "n": 27,
+        "precision": 0.2857142857142857
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 0.5076923076923077,
+         "lo": 0.3384615384615385,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.2857142857142857,
+         "lo": 0.0851063829787234,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.13709677419354838,
+         "lo": 0.03418803418803419,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "agreement": {
+        "ABSTAIN": 1
+       },
+       "arms_transfer": {
+        "agreement": 1
+       },
+       "bilateral_meeting": {
+        "multilateral_meeting": 1
+       },
+       "commentary": {
+        "ABSTAIN": 6,
+        "ceasefire": 1,
+        "economic_action": 1,
+        "significant_statement": 2
+       },
+       "deployment": {
+        "ABSTAIN": 1
+       },
+       "diplomatic_visit": {
+        "ABSTAIN": 2
+       },
+       "economic_action": {
+        "policy_change": 1
+       },
+       "election": {
+        "ABSTAIN": 2,
+        "significant_statement": 1
+       },
+       "military_action": {
+        "military_action": 4,
+        "warning": 1
+       },
+       "multilateral_meeting": {
+        "security_incident": 1
+       },
+       "negotiation": {
+        "ABSTAIN": 3,
+        "bilateral_meeting": 1
+       },
+       "other": {
+        "ABSTAIN": 9,
+        "election": 2,
+        "military_action": 1,
+        "significant_statement": 1
+       },
+       "out_of_scope": {
+        "ABSTAIN": 22,
+        "bilateral_meeting": 1,
+        "policy_change": 2,
+        "security_incident": 2,
+        "significant_statement": 1
+       },
+       "policy_change": {
+        "ABSTAIN": 7,
+        "election": 2,
+        "significant_statement": 1
+       },
+       "sanctions": {
+        "ABSTAIN": 1,
+        "sanctions": 1,
+        "security_incident": 1
+       },
+       "security_incident": {
+        "ABSTAIN": 10,
+        "military_action": 3,
+        "resignation": 1,
+        "security_incident": 3,
+        "significant_statement": 2,
+        "warning": 1
+       },
+       "significant_statement": {
+        "ABSTAIN": 6,
+        "deployment": 1,
+        "security_incident": 1,
+        "warning": 1
+       },
+       "summit": {
+        "election": 1,
+        "summit": 1
+       },
+       "unknown": {
+        "ABSTAIN": 4,
+        "election": 1,
+        "military_action": 1,
+        "sanctions": 1,
+        "security_incident": 1,
+        "significant_statement": 1,
+        "warning": 1
+       },
+       "warning": {
+        "ABSTAIN": 1,
+        "negotiation": 1,
+        "significant_statement": 2,
+        "warning": 1
+       }
+      },
+      "correct": 10,
+      "correct_containment_aware": 10,
+      "coverage": 0.4230769230769231,
+      "emitted": 55,
+      "gold_unknown": {
+       "abstained": 4,
+       "emitted_a_type": 6,
+       "n": 10
+      },
+      "n": 130,
+      "n_recall_base": 120,
+      "per_class": {
+       "agreement": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "arms_transfer": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "bilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ceasefire": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "commentary": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 10,
+        "tp": 0
+       },
+       "deployment": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "diplomatic_visit": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "economic_action": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "election": {
+        "precision": 0.0,
+        "predicted": 6,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "military_action": {
+        "precision": 0.4444444444444444,
+        "predicted": 9,
+        "recall": 0.8,
+        "support": 5,
+        "tp": 4
+       },
+       "multilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "negotiation": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "other": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 13,
+        "tp": 0
+       },
+       "out_of_scope": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 28,
+        "tp": 0
+       },
+       "policy_change": {
+        "precision": 0.0,
+        "predicted": 3,
+        "recall": 0.0,
+        "support": 10,
+        "tp": 0
+       },
+       "resignation": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "sanctions": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.3333333333333333,
+        "support": 3,
+        "tp": 1
+       },
+       "security_incident": {
+        "precision": 0.3333333333333333,
+        "predicted": 9,
+        "recall": 0.15,
+        "support": 20,
+        "tp": 3
+       },
+       "significant_statement": {
+        "precision": 0.0,
+        "predicted": 11,
+        "recall": 0.0,
+        "support": 9,
+        "tp": 0
+       },
+       "summit": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "unknown": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 10,
+        "tp": 0
+       },
+       "warning": {
+        "precision": 0.2,
+        "predicted": 5,
+        "recall": 0.2,
+        "support": 5,
+        "tp": 1
+       }
+      },
+      "precision": 0.18181818181818182,
+      "precision_containment_aware": 0.18181818181818182,
+      "recall": 0.08333333333333333
+     },
+     "error_pairs_top": [
+      [
+       "out_of_scope -> ABSTAIN",
+       22
+      ],
+      [
+       "security_incident -> ABSTAIN",
+       10
+      ],
+      [
+       "other -> ABSTAIN",
+       9
+      ],
+      [
+       "policy_change -> ABSTAIN",
+       7
+      ],
+      [
+       "significant_statement -> ABSTAIN",
+       6
+      ],
+      [
+       "commentary -> ABSTAIN",
+       6
+      ],
+      [
+       "unknown -> ABSTAIN",
+       4
+      ],
+      [
+       "negotiation -> ABSTAIN",
+       3
+      ],
+      [
+       "security_incident -> military_action",
+       3
+      ],
+      [
+       "commentary -> significant_statement",
+       2
+      ],
+      [
+       "diplomatic_visit -> ABSTAIN",
+       2
+      ],
+      [
+       "policy_change -> election",
+       2
+      ]
+     ],
+     "n_errors": 120
+    },
+    "secondary": {
+     "all_typed": {
+      "abstention": 0.5769230769230769,
+      "by_language": {
+       "en": {
+        "abstention": 0.5,
+        "coverage": 0.5,
+        "emitted": 35,
+        "n": 70,
+        "precision": 0.11428571428571428
+       },
+       "es": {
+        "abstention": 0.6060606060606061,
+        "coverage": 0.3939393939393939,
+        "emitted": 13,
+        "n": 33,
+        "precision": 0.3076923076923077
+       },
+       "it": {
+        "abstention": 0.7407407407407407,
+        "coverage": 0.25925925925925924,
+        "emitted": 7,
+        "n": 27,
+        "precision": 0.2857142857142857
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 0.5076923076923077,
+         "lo": 0.3384615384615385,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.2857142857142857,
+         "lo": 0.0851063829787234,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.13445378151260504,
+         "lo": 0.03571428571428571,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "agreement": {
+        "ABSTAIN": 1
+       },
+       "arms_transfer": {
+        "agreement": 1
+       },
+       "bilateral_meeting": {
+        "multilateral_meeting": 1
+       },
+       "commentary": {
+        "ABSTAIN": 6,
+        "ceasefire": 1,
+        "economic_action": 1,
+        "significant_statement": 1
+       },
+       "deployment": {
+        "ABSTAIN": 1
+       },
+       "diplomatic_visit": {
+        "ABSTAIN": 2
+       },
+       "economic_action": {
+        "policy_change": 1
+       },
+       "election": {
+        "ABSTAIN": 2,
+        "significant_statement": 1
+       },
+       "military_action": {
+        "military_action": 4,
+        "warning": 1
+       },
+       "multilateral_meeting": {
+        "security_incident": 1
+       },
+       "negotiation": {
+        "ABSTAIN": 3,
+        "bilateral_meeting": 1
+       },
+       "other": {
+        "ABSTAIN": 9,
+        "election": 2,
+        "military_action": 1,
+        "significant_statement": 1
+       },
+       "out_of_scope": {
+        "ABSTAIN": 22,
+        "bilateral_meeting": 1,
+        "policy_change": 2,
+        "security_incident": 2,
+        "significant_statement": 2
+       },
+       "policy_change": {
+        "ABSTAIN": 7,
+        "election": 2,
+        "significant_statement": 1
+       },
+       "sanctions": {
+        "ABSTAIN": 1,
+        "sanctions": 1,
+        "security_incident": 1
+       },
+       "security_incident": {
+        "ABSTAIN": 10,
+        "military_action": 3,
+        "resignation": 1,
+        "security_incident": 3,
+        "significant_statement": 2,
+        "warning": 1
+       },
+       "significant_statement": {
+        "ABSTAIN": 6,
+        "deployment": 1,
+        "security_incident": 1,
+        "warning": 1
+       },
+       "summit": {
+        "election": 1,
+        "summit": 1
+       },
+       "unknown": {
+        "ABSTAIN": 4,
+        "election": 1,
+        "military_action": 1,
+        "sanctions": 1,
+        "security_incident": 1,
+        "significant_statement": 1,
+        "warning": 1
+       },
+       "warning": {
+        "ABSTAIN": 1,
+        "negotiation": 1,
+        "significant_statement": 2,
+        "warning": 1
+       }
+      },
+      "correct": 10,
+      "correct_containment_aware": 10,
+      "coverage": 0.4230769230769231,
+      "emitted": 55,
+      "gold_unknown": {
+       "abstained": 4,
+       "emitted_a_type": 6,
+       "n": 10
+      },
+      "n": 130,
+      "n_recall_base": 120,
+      "per_class": {
+       "agreement": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "arms_transfer": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "bilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ceasefire": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "commentary": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 9,
+        "tp": 0
+       },
+       "deployment": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "diplomatic_visit": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 2,
+        "tp": 0
+       },
+       "economic_action": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "election": {
+        "precision": 0.0,
+        "predicted": 6,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "military_action": {
+        "precision": 0.4444444444444444,
+        "predicted": 9,
+        "recall": 0.8,
+        "support": 5,
+        "tp": 4
+       },
+       "multilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "negotiation": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "other": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 13,
+        "tp": 0
+       },
+       "out_of_scope": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 29,
+        "tp": 0
+       },
+       "policy_change": {
+        "precision": 0.0,
+        "predicted": 3,
+        "recall": 0.0,
+        "support": 10,
+        "tp": 0
+       },
+       "resignation": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "sanctions": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.3333333333333333,
+        "support": 3,
+        "tp": 1
+       },
+       "security_incident": {
+        "precision": 0.3333333333333333,
+        "predicted": 9,
+        "recall": 0.15,
+        "support": 20,
+        "tp": 3
+       },
+       "significant_statement": {
+        "precision": 0.0,
+        "predicted": 11,
+        "recall": 0.0,
+        "support": 9,
+        "tp": 0
+       },
+       "summit": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 0.5,
+        "support": 2,
+        "tp": 1
+       },
+       "unknown": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 10,
+        "tp": 0
+       },
+       "warning": {
+        "precision": 0.2,
+        "predicted": 5,
+        "recall": 0.2,
+        "support": 5,
+        "tp": 1
+       }
+      },
+      "precision": 0.18181818181818182,
+      "precision_containment_aware": 0.18181818181818182,
+      "recall": 0.08333333333333333
+     },
+     "error_pairs_top": [
+      [
+       "out_of_scope -> ABSTAIN",
+       22
+      ],
+      [
+       "security_incident -> ABSTAIN",
+       10
+      ],
+      [
+       "other -> ABSTAIN",
+       9
+      ],
+      [
+       "policy_change -> ABSTAIN",
+       7
+      ],
+      [
+       "significant_statement -> ABSTAIN",
+       6
+      ],
+      [
+       "commentary -> ABSTAIN",
+       6
+      ],
+      [
+       "unknown -> ABSTAIN",
+       4
+      ],
+      [
+       "negotiation -> ABSTAIN",
+       3
+      ],
+      [
+       "security_incident -> military_action",
+       3
+      ],
+      [
+       "out_of_scope -> significant_statement",
+       2
+      ],
+      [
+       "diplomatic_visit -> ABSTAIN",
+       2
+      ],
+      [
+       "policy_change -> election",
+       2
+      ]
+     ],
+     "n_errors": 120
+    }
+   },
+   "development": {
+    "primary": {
+     "all_typed": {
+      "abstention": 0.5769230769230769,
+      "by_language": {
+       "en": {
+        "abstention": 0.5,
+        "coverage": 0.5,
+        "emitted": 14,
+        "n": 28,
+        "precision": 0.14285714285714285
+       },
+       "es": {
+        "abstention": 0.6153846153846154,
+        "coverage": 0.38461538461538464,
+        "emitted": 5,
+        "n": 13,
+        "precision": 0.2
+       },
+       "it": {
+        "abstention": 0.7272727272727273,
+        "coverage": 0.2727272727272727,
+        "emitted": 3,
+        "n": 11,
+        "precision": 0.3333333333333333
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 0.5576923076923077,
+         "lo": 0.28846153846153844,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.3684210526315789,
+         "lo": 0.043478260869565216,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.1702127659574468,
+         "lo": 0.02,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "arms_transfer": {
+        "agreement": 1
+       },
+       "bilateral_meeting": {
+        "multilateral_meeting": 1
+       },
+       "commentary": {
+        "ABSTAIN": 3,
+        "ceasefire": 1
+       },
+       "economic_action": {
+        "policy_change": 1
+       },
+       "military_action": {
+        "military_action": 2
+       },
+       "multilateral_meeting": {
+        "security_incident": 1
+       },
+       "negotiation": {
+        "ABSTAIN": 2,
+        "bilateral_meeting": 1
+       },
+       "other": {
+        "ABSTAIN": 5,
+        "election": 1,
+        "military_action": 1
+       },
+       "out_of_scope": {
+        "ABSTAIN": 7,
+        "security_incident": 1
+       },
+       "policy_change": {
+        "ABSTAIN": 5,
+        "significant_statement": 1
+       },
+       "sanctions": {
+        "sanctions": 1
+       },
+       "security_incident": {
+        "ABSTAIN": 5,
+        "military_action": 2,
+        "warning": 1
+       },
+       "significant_statement": {
+        "ABSTAIN": 2,
+        "warning": 1
+       },
+       "summit": {
+        "summit": 1
+       },
+       "unknown": {
+        "ABSTAIN": 1,
+        "sanctions": 1,
+        "security_incident": 1,
+        "warning": 1
+       },
+       "warning": {
+        "significant_statement": 1
+       }
+      },
+      "correct": 4,
+      "correct_containment_aware": 4,
+      "coverage": 0.4230769230769231,
+      "emitted": 22,
+      "gold_unknown": {
+       "abstained": 1,
+       "emitted_a_type": 3,
+       "n": 4
+      },
+      "n": 52,
+      "n_recall_base": 48,
+      "per_class": {
+       "agreement": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "arms_transfer": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "bilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ceasefire": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "commentary": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "economic_action": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "election": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "military_action": {
+        "precision": 0.4,
+        "predicted": 5,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "multilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "negotiation": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "other": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 7,
+        "tp": 0
+       },
+       "out_of_scope": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 8,
+        "tp": 0
+       },
+       "policy_change": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "sanctions": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "security_incident": {
+        "precision": 0.0,
+        "predicted": 3,
+        "recall": 0.0,
+        "support": 8,
+        "tp": 0
+       },
+       "significant_statement": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "summit": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "unknown": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "warning": {
+        "precision": 0.0,
+        "predicted": 3,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       }
+      },
+      "precision": 0.18181818181818182,
+      "precision_containment_aware": 0.18181818181818182,
+      "recall": 0.08333333333333333
+     },
+     "error_pairs_top": [
+      [
+       "out_of_scope -> ABSTAIN",
+       7
+      ],
+      [
+       "security_incident -> ABSTAIN",
+       5
+      ],
+      [
+       "policy_change -> ABSTAIN",
+       5
+      ],
+      [
+       "other -> ABSTAIN",
+       5
+      ],
+      [
+       "commentary -> ABSTAIN",
+       3
+      ],
+      [
+       "significant_statement -> ABSTAIN",
+       2
+      ],
+      [
+       "negotiation -> ABSTAIN",
+       2
+      ],
+      [
+       "security_incident -> military_action",
+       2
+      ],
+      [
+       "other -> military_action",
+       1
+      ],
+      [
+       "multilateral_meeting -> security_incident",
+       1
+      ],
+      [
+       "commentary -> ceasefire",
+       1
+      ],
+      [
+       "warning -> significant_statement",
+       1
+      ]
+     ],
+     "n_errors": 48
+    },
+    "secondary": {
+     "all_typed": {
+      "abstention": 0.5769230769230769,
+      "by_language": {
+       "en": {
+        "abstention": 0.5,
+        "coverage": 0.5,
+        "emitted": 14,
+        "n": 28,
+        "precision": 0.14285714285714285
+       },
+       "es": {
+        "abstention": 0.6153846153846154,
+        "coverage": 0.38461538461538464,
+        "emitted": 5,
+        "n": 13,
+        "precision": 0.2
+       },
+       "it": {
+        "abstention": 0.7272727272727273,
+        "coverage": 0.2727272727272727,
+        "emitted": 3,
+        "n": 11,
+        "precision": 0.3333333333333333
+       }
+      },
+      "ci": {
+       "intervals": {
+        "coverage": {
+         "hi": 0.5576923076923077,
+         "lo": 0.28846153846153844,
+         "n_valid_draws": 2000
+        },
+        "precision": {
+         "hi": 0.35,
+         "lo": 0.041666666666666664,
+         "n_valid_draws": 2000
+        },
+        "recall": {
+         "hi": 0.16666666666666666,
+         "lo": 0.02,
+         "n_valid_draws": 2000
+        }
+       },
+       "level": 0.95,
+       "n_boot": 2000,
+       "seed": 20261127
+      },
+      "confusion": {
+       "arms_transfer": {
+        "agreement": 1
+       },
+       "bilateral_meeting": {
+        "multilateral_meeting": 1
+       },
+       "commentary": {
+        "ABSTAIN": 3,
+        "ceasefire": 1
+       },
+       "economic_action": {
+        "policy_change": 1
+       },
+       "military_action": {
+        "military_action": 2
+       },
+       "multilateral_meeting": {
+        "security_incident": 1
+       },
+       "negotiation": {
+        "ABSTAIN": 2,
+        "bilateral_meeting": 1
+       },
+       "other": {
+        "ABSTAIN": 5,
+        "election": 1,
+        "military_action": 1
+       },
+       "out_of_scope": {
+        "ABSTAIN": 7,
+        "security_incident": 1
+       },
+       "policy_change": {
+        "ABSTAIN": 5,
+        "significant_statement": 1
+       },
+       "sanctions": {
+        "sanctions": 1
+       },
+       "security_incident": {
+        "ABSTAIN": 5,
+        "military_action": 2,
+        "warning": 1
+       },
+       "significant_statement": {
+        "ABSTAIN": 2,
+        "warning": 1
+       },
+       "summit": {
+        "summit": 1
+       },
+       "unknown": {
+        "ABSTAIN": 1,
+        "sanctions": 1,
+        "security_incident": 1,
+        "warning": 1
+       },
+       "warning": {
+        "significant_statement": 1
+       }
+      },
+      "correct": 4,
+      "correct_containment_aware": 4,
+      "coverage": 0.4230769230769231,
+      "emitted": 22,
+      "gold_unknown": {
+       "abstained": 1,
+       "emitted_a_type": 3,
+       "n": 4
+      },
+      "n": 52,
+      "n_recall_base": 48,
+      "per_class": {
+       "agreement": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "arms_transfer": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "bilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "ceasefire": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "commentary": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "economic_action": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "election": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": null,
+        "support": 0,
+        "tp": 0
+       },
+       "military_action": {
+        "precision": 0.4,
+        "predicted": 5,
+        "recall": 1.0,
+        "support": 2,
+        "tp": 2
+       },
+       "multilateral_meeting": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       },
+       "negotiation": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "other": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 7,
+        "tp": 0
+       },
+       "out_of_scope": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 8,
+        "tp": 0
+       },
+       "policy_change": {
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0,
+        "support": 6,
+        "tp": 0
+       },
+       "sanctions": {
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "security_incident": {
+        "precision": 0.0,
+        "predicted": 3,
+        "recall": 0.0,
+        "support": 8,
+        "tp": 0
+       },
+       "significant_statement": {
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0,
+        "support": 3,
+        "tp": 0
+       },
+       "summit": {
+        "precision": 1.0,
+        "predicted": 1,
+        "recall": 1.0,
+        "support": 1,
+        "tp": 1
+       },
+       "unknown": {
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0,
+        "support": 4,
+        "tp": 0
+       },
+       "warning": {
+        "precision": 0.0,
+        "predicted": 3,
+        "recall": 0.0,
+        "support": 1,
+        "tp": 0
+       }
+      },
+      "precision": 0.18181818181818182,
+      "precision_containment_aware": 0.18181818181818182,
+      "recall": 0.08333333333333333
+     },
+     "error_pairs_top": [
+      [
+       "out_of_scope -> ABSTAIN",
+       7
+      ],
+      [
+       "security_incident -> ABSTAIN",
+       5
+      ],
+      [
+       "policy_change -> ABSTAIN",
+       5
+      ],
+      [
+       "other -> ABSTAIN",
+       5
+      ],
+      [
+       "commentary -> ABSTAIN",
+       3
+      ],
+      [
+       "significant_statement -> ABSTAIN",
+       2
+      ],
+      [
+       "negotiation -> ABSTAIN",
+       2
+      ],
+      [
+       "security_incident -> military_action",
+       2
+      ],
+      [
+       "other -> military_action",
+       1
+      ],
+      [
+       "multilateral_meeting -> security_incident",
+       1
+      ],
+      [
+       "commentary -> ceasefire",
+       1
+      ],
+      [
+       "warning -> significant_statement",
+       1
+      ]
+     ],
+     "n_errors": 48
+    }
+   }
+  }
+ }
+}

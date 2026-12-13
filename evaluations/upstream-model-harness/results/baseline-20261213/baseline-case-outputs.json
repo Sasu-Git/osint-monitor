@@ -1,0 +1,2908 @@
+{
+ "location": [
+  {
+   "case": 1345,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "it",
+   "pred": "MNE",
+   "stored": {
+    "country": "MNE",
+    "point_country": "MNE",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Crna Gora / Црна Гора"
+   }
+  },
+  {
+   "case": 1346,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": null,
+    "reason": "no stored coordinates",
+    "shown": false,
+    "stored_place": null
+   }
+  },
+  {
+   "case": 1368,
+   "gold_primary": "RUS",
+   "gold_secondary": "RUS",
+   "lang": "en",
+   "pred": "RUS",
+   "stored": {
+    "country": "RUS",
+    "point_country": "RUS",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Россия"
+   }
+  },
+  {
+   "case": 1373,
+   "gold_primary": "MYS",
+   "gold_secondary": "MYS",
+   "lang": "en",
+   "pred": "MYS",
+   "stored": {
+    "country": "MYS",
+    "point_country": "MYS",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Sarawak, Malaysia"
+   }
+  },
+  {
+   "case": 1378,
+   "gold_primary": "JPN",
+   "gold_secondary": "JPN",
+   "lang": "en",
+   "pred": "JPN",
+   "stored": {
+    "country": "JPN",
+    "point_country": "JPN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "日本"
+   }
+  },
+  {
+   "case": 1379,
+   "gold_primary": "PRK",
+   "gold_secondary": "PRK",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1380,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "California, United States"
+   }
+  },
+  {
+   "case": 1382,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": null,
+    "reason": "no stored coordinates",
+    "shown": false,
+    "stored_place": null
+   }
+  },
+  {
+   "case": 1392,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Washington, District of Columbia, United States"
+   }
+  },
+  {
+   "case": 1398,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "YEM",
+   "stored": {
+    "country": "YEM",
+    "point_country": "YEM",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "اليمن"
+   }
+  },
+  {
+   "case": 1408,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "it",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Alaska, United States"
+   }
+  },
+  {
+   "case": 1409,
+   "gold_primary": "PHL",
+   "gold_secondary": "PHL",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Florida, United States"
+   }
+  },
+  {
+   "case": 1437,
+   "gold_primary": "NZL",
+   "gold_secondary": "NZL",
+   "lang": "es",
+   "pred": "NZL",
+   "stored": {
+    "country": "NZL",
+    "point_country": "NZL",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "New Zealand / Aotearoa"
+   }
+  },
+  {
+   "case": 1439,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "IRQ",
+   "stored": {
+    "country": "IRQ",
+    "point_country": "IRQ",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "العراق"
+   }
+  },
+  {
+   "case": 1445,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "it",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1446,
+   "gold_primary": "POL",
+   "gold_secondary": "POL",
+   "lang": "es",
+   "pred": "POL",
+   "stored": {
+    "country": "POL",
+    "point_country": "POL",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Kraków, województwo małopolskie, Polska"
+   }
+  },
+  {
+   "case": 1447,
+   "gold_primary": "GTM",
+   "gold_secondary": "GTM",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "GTM",
+    "reason": "no mentioned place confirms the stored point",
+    "shown": false,
+    "stored_place": "Zacapa, Guatemala"
+   }
+  },
+  {
+   "case": 1450,
+   "gold_primary": "SOM",
+   "gold_secondary": "SOM",
+   "lang": "en",
+   "pred": "SOM",
+   "stored": {
+    "country": "SOM",
+    "point_country": "SOM",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Soomaaliya الصومال"
+   }
+  },
+  {
+   "case": 1453,
+   "gold_primary": "SEA_OR_REGION",
+   "gold_secondary": "SEA_OR_REGION",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "USA",
+    "reason": "stored point lies in United States of America, the reports mention Iran",
+    "shown": false,
+    "stored_place": "U.S. National Archives, 700, Pennsylvania Avenue Northwest, Ward 2, Washington, District of Columbia, 20004, United States"
+   }
+  },
+  {
+   "case": 1476,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "es",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "CHN",
+    "reason": "stored point lies in China, the reports mention United States of America",
+    "shown": false,
+    "stored_place": "中国"
+   }
+  },
+  {
+   "case": 1481,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "IRN",
+   "stored": {
+    "country": "IRN",
+    "point_country": "IRN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "ایران"
+   }
+  },
+  {
+   "case": 1495,
+   "gold_primary": "SEA_OR_REGION",
+   "gold_secondary": "SEA_OR_REGION",
+   "lang": "en",
+   "pred": "GRC",
+   "stored": {
+    "country": "GRC",
+    "point_country": "GRC",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Κρήτη, Αποκεντρωμένη Διοίκηση Κρήτης, Ελλάς"
+   }
+  },
+  {
+   "case": 1503,
+   "gold_primary": "POL",
+   "gold_secondary": "POL",
+   "lang": "es",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "POL",
+    "reason": "no mentioned place confirms the stored point",
+    "shown": false,
+    "stored_place": "Kraków, województwo małopolskie, Polska"
+   }
+  },
+  {
+   "case": 1508,
+   "gold_primary": "ESP",
+   "gold_secondary": "ESP",
+   "lang": "es",
+   "pred": "ESP",
+   "stored": {
+    "country": "ESP",
+    "point_country": "ESP",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "España"
+   }
+  },
+  {
+   "case": 1512,
+   "gold_primary": "FRA",
+   "gold_secondary": "FRA",
+   "lang": "en",
+   "pred": "FRA",
+   "stored": {
+    "country": "FRA",
+    "point_country": "FRA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "France"
+   }
+  },
+  {
+   "case": 1514,
+   "gold_primary": "RUS",
+   "gold_secondary": "RUS",
+   "lang": "en",
+   "pred": "RUS",
+   "stored": {
+    "country": "RUS",
+    "point_country": "RUS",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Россия"
+   }
+  },
+  {
+   "case": 1521,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "QAT",
+   "stored": {
+    "country": "QAT",
+    "point_country": "QAT",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "قطر"
+   }
+  },
+  {
+   "case": 1536,
+   "gold_primary": "PSE",
+   "gold_secondary": "PSE",
+   "lang": "en",
+   "pred": "ISR",
+   "stored": {
+    "country": "ISR",
+    "point_country": "ISR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "ישראל"
+   }
+  },
+  {
+   "case": 1545,
+   "gold_primary": "COD",
+   "gold_secondary": "COD",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "USA",
+    "reason": "stored point lies in United States of America, the reports mention Congo, Dem. Rep. Congo",
+    "shown": false,
+    "stored_place": "Embassy of the Democratic Republic of the Congo, 1100, Connecticut Avenue Northwest, Golden Triangle, Ward 2, Washington, District of Columbia, 20036, United States"
+   }
+  },
+  {
+   "case": 1550,
+   "gold_primary": "IRN",
+   "gold_secondary": "IRN",
+   "lang": "en",
+   "pred": "IRN",
+   "stored": {
+    "country": "IRN",
+    "point_country": "IRN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "ایران"
+   }
+  },
+  {
+   "case": 1560,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1572,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "MAR",
+   "stored": {
+    "country": "MAR",
+    "point_country": "MAR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
+   }
+  },
+  {
+   "case": 1578,
+   "gold_primary": "IDN",
+   "gold_secondary": "IDN",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1594,
+   "gold_primary": "ETH",
+   "gold_secondary": "ETH",
+   "lang": "en",
+   "pred": "ETH",
+   "stored": {
+    "country": "ETH",
+    "point_country": "ETH",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "ትግራይ تجراى, ኢትዮጵያ"
+   }
+  },
+  {
+   "case": 1601,
+   "gold_primary": "SDN",
+   "gold_secondary": "SDN",
+   "lang": "en",
+   "pred": "SDN",
+   "stored": {
+    "country": "SDN",
+    "point_country": "SDN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "السودان"
+   }
+  },
+  {
+   "case": 1609,
+   "gold_primary": "ESP",
+   "gold_secondary": "ESP",
+   "lang": "en",
+   "pred": "ESP",
+   "stored": {
+    "country": "ESP",
+    "point_country": "ESP",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "España"
+   }
+  },
+  {
+   "case": 1610,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1616,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "SDN",
+   "stored": {
+    "country": "SDN",
+    "point_country": "SDN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "السودان"
+   }
+  },
+  {
+   "case": 1618,
+   "gold_primary": "CHN",
+   "gold_secondary": "CHN",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "FRA",
+    "reason": "stored point lies in France, the reports mention China, Russia, Ukraine, United States of America",
+    "shown": false,
+    "stored_place": "APEC, Boulevard Brune, Quartier de Plaisance, Paris 14e Arrondissement, Paris, Île-de-France, France métropolitaine, 75014, France"
+   }
+  },
+  {
+   "case": 1619,
+   "gold_primary": "GBR",
+   "gold_secondary": "GBR",
+   "lang": "it",
+   "pred": "GBR",
+   "stored": {
+    "country": "GBR",
+    "point_country": "GBR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Alba / Scotland, United Kingdom"
+   }
+  },
+  {
+   "case": 1624,
+   "gold_primary": "LBN",
+   "gold_secondary": "LBN",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "LBN",
+    "reason": "stored point lies in Lebanon, the reports mention Israel",
+    "shown": false,
+    "stored_place": "لبنان"
+   }
+  },
+  {
+   "case": 1633,
+   "gold_primary": "RUS",
+   "gold_secondary": "RUS",
+   "lang": "en",
+   "pred": "RUS",
+   "stored": {
+    "country": "RUS",
+    "point_country": "RUS",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Россия"
+   }
+  },
+  {
+   "case": 1639,
+   "gold_primary": "ARM",
+   "gold_secondary": "ARM",
+   "lang": "en",
+   "pred": "UKR",
+   "stored": {
+    "country": "UKR",
+    "point_country": "UKR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Україна"
+   }
+  },
+  {
+   "case": 1645,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "it",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Brooklyn, Kings County, New York, United States"
+   }
+  },
+  {
+   "case": 1653,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "USA",
+    "reason": "no mentioned place confirms the stored point",
+    "shown": false,
+    "stored_place": "Mississippi, United States"
+   }
+  },
+  {
+   "case": 1657,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1675,
+   "gold_primary": "CHL",
+   "gold_secondary": "CHL",
+   "lang": "es",
+   "pred": "CHL",
+   "stored": {
+    "country": "CHL",
+    "point_country": "CHL",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Chile"
+   }
+  },
+  {
+   "case": 1676,
+   "gold_primary": "MULTI",
+   "gold_secondary": "MULTI",
+   "lang": "en",
+   "pred": "RUS",
+   "stored": {
+    "country": "RUS",
+    "point_country": "RUS",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Россия"
+   }
+  },
+  {
+   "case": 1683,
+   "gold_primary": "LTU",
+   "gold_secondary": "LTU",
+   "lang": "it",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "ITA",
+    "reason": "stored point lies in Italy, the reports mention Ukraine",
+    "shown": false,
+    "stored_place": "Italia"
+   }
+  },
+  {
+   "case": 1700,
+   "gold_primary": "POL",
+   "gold_secondary": "POL",
+   "lang": "en",
+   "pred": "POL",
+   "stored": {
+    "country": "POL",
+    "point_country": "POL",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Polska"
+   }
+  },
+  {
+   "case": 1705,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "USA",
+    "reason": "no mentioned place confirms the stored point",
+    "shown": false,
+    "stored_place": "D, Burr Street, Brightview, Morris Cove, New Haven, South Central Connecticut Planning Region, Connecticut, 06512, United States"
+   }
+  },
+  {
+   "case": 1710,
+   "gold_primary": "ITA",
+   "gold_secondary": "ITA",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "HKG",
+    "reason": "stored point lies in Hong Kong, the reports mention China, United Kingdom",
+    "shown": false,
+    "stored_place": "香港 Hong Kong, 中国"
+   }
+  },
+  {
+   "case": 1726,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "IRN",
+   "stored": {
+    "country": "IRN",
+    "point_country": "IRN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "ایران"
+   }
+  },
+  {
+   "case": 1727,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": null,
+    "reason": "no stored coordinates",
+    "shown": false,
+    "stored_place": null
+   }
+  },
+  {
+   "case": 1740,
+   "gold_primary": "GBR",
+   "gold_secondary": "GBR",
+   "lang": "it",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1742,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "New Orleans, Orleans Parish, Louisiana, United States"
+   }
+  },
+  {
+   "case": 1744,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1754,
+   "gold_primary": "HUN",
+   "gold_secondary": "HUN",
+   "lang": "en",
+   "pred": "HUN",
+   "stored": {
+    "country": "HUN",
+    "point_country": "HUN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Magyarország"
+   }
+  },
+  {
+   "case": 1759,
+   "gold_primary": "PRK",
+   "gold_secondary": "PRK",
+   "lang": "it",
+   "pred": "PRK",
+   "stored": {
+    "country": "PRK",
+    "point_country": "PRK",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "평양시, 조선민주주의인민공화국"
+   }
+  },
+  {
+   "case": 1764,
+   "gold_primary": "FRA",
+   "gold_secondary": "FRA",
+   "lang": "es",
+   "pred": "FRA",
+   "stored": {
+    "country": "FRA",
+    "point_country": "FRA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "France"
+   }
+  },
+  {
+   "case": 1774,
+   "gold_primary": "ESP",
+   "gold_secondary": "ESP",
+   "lang": "es",
+   "pred": "PAN",
+   "stored": {
+    "country": "PAN",
+    "point_country": "PAN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Panamá"
+   }
+  },
+  {
+   "case": 1778,
+   "gold_primary": "FRA",
+   "gold_secondary": "FRA",
+   "lang": "en",
+   "pred": "FRA",
+   "stored": {
+    "country": "FRA",
+    "point_country": "FRA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "France"
+   }
+  },
+  {
+   "case": 1779,
+   "gold_primary": "RUS",
+   "gold_secondary": "RUS",
+   "lang": "es",
+   "pred": "UKR",
+   "stored": {
+    "country": "UKR",
+    "point_country": "UKR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Україна"
+   }
+  },
+  {
+   "case": 1785,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "AUS",
+    "reason": "stored point lies in Australia, the reports mention Myanmar",
+    "shown": false,
+    "stored_place": "Australia"
+   }
+  },
+  {
+   "case": 1791,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "it",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "ISR",
+    "reason": "no mentioned place confirms the stored point",
+    "shown": false,
+    "stored_place": "ישראל"
+   }
+  },
+  {
+   "case": 1797,
+   "gold_primary": "RUS",
+   "gold_secondary": "RUS",
+   "lang": "es",
+   "pred": "EST",
+   "stored": {
+    "country": "EST",
+    "point_country": "EST",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Eesti"
+   }
+  },
+  {
+   "case": 1804,
+   "gold_primary": "ALB",
+   "gold_secondary": "ALB",
+   "lang": "en",
+   "pred": "ALB",
+   "stored": {
+    "country": "ALB",
+    "point_country": "ALB",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Shqipëria"
+   }
+  },
+  {
+   "case": 1821,
+   "gold_primary": "SEA_OR_REGION",
+   "gold_secondary": "SEA_OR_REGION",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Middle East, Baltimore, Maryland, United States"
+   }
+  },
+  {
+   "case": 1826,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "MOZ",
+    "reason": "stored point lies in Mozambique, the reports mention Israel",
+    "shown": false,
+    "stored_place": "Gaza, Zona Sul, Moçambique"
+   }
+  },
+  {
+   "case": 1837,
+   "gold_primary": "CZE",
+   "gold_secondary": "CZE",
+   "lang": "es",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "NIC",
+    "reason": "stored point lies in Nicaragua, the reports mention Colombia, France, Netherlands, United States of America",
+    "shown": false,
+    "stored_place": "Sector Gobierno, Distrito I, Managua, 11104, Nicaragua"
+   }
+  },
+  {
+   "case": 1840,
+   "gold_primary": "CHN",
+   "gold_secondary": "CHN",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1844,
+   "gold_primary": "CHN",
+   "gold_secondary": "CHN",
+   "lang": "it",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "RUS",
+    "reason": "stored point lies in Russia, the reports mention Ukraine",
+    "shown": false,
+    "stored_place": "亚洲"
+   }
+  },
+  {
+   "case": 1848,
+   "gold_primary": "CUB",
+   "gold_secondary": "CUB",
+   "lang": "es",
+   "pred": "CUB",
+   "stored": {
+    "country": "CUB",
+    "point_country": "CUB",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Cuba"
+   }
+  },
+  {
+   "case": 1853,
+   "gold_primary": "RUS",
+   "gold_secondary": "RUS",
+   "lang": "en",
+   "pred": "RUS",
+   "stored": {
+    "country": "RUS",
+    "point_country": "RUS",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Россия"
+   }
+  },
+  {
+   "case": 1859,
+   "gold_primary": "GBR",
+   "gold_secondary": "GBR",
+   "lang": "it",
+   "pred": "BEL",
+   "stored": {
+    "country": "BEL",
+    "point_country": "BEL",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Bruxelles - Brussel, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, België / Belgique / Belgien"
+   }
+  },
+  {
+   "case": 1861,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "it",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Silicon Valley, Palo Alto, Santa Clara County, California, 94301, United States"
+   }
+  },
+  {
+   "case": 1863,
+   "gold_primary": "ITA",
+   "gold_secondary": "ITA",
+   "lang": "en",
+   "pred": "ITA",
+   "stored": {
+    "country": "ITA",
+    "point_country": "ITA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Italia"
+   }
+  },
+  {
+   "case": 1874,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "California, United States"
+   }
+  },
+  {
+   "case": 1890,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "NZL",
+   "stored": {
+    "country": "NZL",
+    "point_country": "NZL",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "New Zealand / Aotearoa"
+   }
+  },
+  {
+   "case": 1899,
+   "gold_primary": "IND",
+   "gold_secondary": "IND",
+   "lang": "it",
+   "pred": "IND",
+   "stored": {
+    "country": "IND",
+    "point_country": "IND",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Mumbai, Mumbai Suburban District, Maharashtra, 400051, India"
+   }
+  },
+  {
+   "case": 1900,
+   "gold_primary": "ZAF",
+   "gold_secondary": "ZAF",
+   "lang": "es",
+   "pred": "ZAF",
+   "stored": {
+    "country": "ZAF",
+    "point_country": "ZAF",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Pretoria, City of Tshwane Metropolitan Municipality, Gauteng, 0142, South Africa"
+   }
+  },
+  {
+   "case": 1904,
+   "gold_primary": "MOZ",
+   "gold_secondary": "MOZ",
+   "lang": "en",
+   "pred": "MOZ",
+   "stored": {
+    "country": "MOZ",
+    "point_country": "MOZ",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Moçambique"
+   }
+  },
+  {
+   "case": 1905,
+   "gold_primary": "TUR",
+   "gold_secondary": "TUR",
+   "lang": "it",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "TUR",
+    "reason": "stored point lies in Turkey, the reports mention United States of America",
+    "shown": false,
+    "stored_place": "Süleyman Sözcü Apartmanı, 55, Paşa Sokağı, Jandarma, Paşabayır Mahallesi, Bandırma, Balıkesir, Marmara Bölgesi, 10200, Türkiye"
+   }
+  },
+  {
+   "case": 1911,
+   "gold_primary": "BGD",
+   "gold_secondary": "BGD",
+   "lang": "en",
+   "pred": "BGD",
+   "stored": {
+    "country": "BGD",
+    "point_country": "BGD",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "বাংলাদেশ"
+   }
+  },
+  {
+   "case": 1912,
+   "gold_primary": "IND",
+   "gold_secondary": "IND",
+   "lang": "it",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "ITA",
+    "reason": "no mentioned place confirms the stored point",
+    "shown": false,
+    "stored_place": "Macchine Scontro, Molo Eugenio Guidotti, Viareggio, Unione dei comuni della Versilia, Lucca, Toscana, 55043, Italia"
+   }
+  },
+  {
+   "case": 1913,
+   "gold_primary": "DEU",
+   "gold_secondary": "DEU",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "DEU",
+    "reason": "stored point lies in Germany, the reports mention Russia, United States of America",
+    "shown": false,
+    "stored_place": "Deutschland"
+   }
+  },
+  {
+   "case": 1914,
+   "gold_primary": "PHL",
+   "gold_secondary": "PHL",
+   "lang": "en",
+   "pred": "AUS",
+   "stored": {
+    "country": "AUS",
+    "point_country": "AUS",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Australia"
+   }
+  },
+  {
+   "case": 1919,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Washington, District of Columbia, United States"
+   }
+  },
+  {
+   "case": 1929,
+   "gold_primary": "YEM",
+   "gold_secondary": "YEM",
+   "lang": "en",
+   "pred": "SAU",
+   "stored": {
+    "country": "SAU",
+    "point_country": "SAU",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "السعودية"
+   }
+  },
+  {
+   "case": 1936,
+   "gold_primary": "ITA",
+   "gold_secondary": "ITA",
+   "lang": "en",
+   "pred": "ITA",
+   "stored": {
+    "country": "ITA",
+    "point_country": "ITA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Italia"
+   }
+  },
+  {
+   "case": 1937,
+   "gold_primary": "MULTI",
+   "gold_secondary": "MULTI",
+   "lang": "it",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": null,
+    "reason": "no stored coordinates",
+    "shown": false,
+    "stored_place": null
+   }
+  },
+  {
+   "case": 1939,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1940,
+   "gold_primary": "DISPUTED",
+   "gold_secondary": "DISPUTED",
+   "lang": "es",
+   "pred": "PSE",
+   "stored": {
+    "country": "PSE",
+    "point_country": "PSE",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "الضفة الغربية, الأراضي الفلسطينية"
+   }
+  },
+  {
+   "case": 1942,
+   "gold_primary": "MULTI",
+   "gold_secondary": "MULTI",
+   "lang": "en",
+   "pred": "CHN",
+   "stored": {
+    "country": "CHN",
+    "point_country": "CHN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "中国"
+   }
+  },
+  {
+   "case": 1944,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "NGA",
+   "stored": {
+    "country": "NGA",
+    "point_country": "NGA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Nigeria"
+   }
+  },
+  {
+   "case": 1954,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "en",
+   "pred": "UKR",
+   "stored": {
+    "country": "UKR",
+    "point_country": "UKR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Україна"
+   }
+  },
+  {
+   "case": 1957,
+   "gold_primary": "CHN",
+   "gold_secondary": "CHN",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "USA",
+    "reason": "stored point lies in United States of America, the reports mention China",
+    "shown": false,
+    "stored_place": "Asia Pacific, North Pleasantburg Drive, Kendall Green, Greenville, Greenville County, South Carolina, 29607, United States"
+   }
+  },
+  {
+   "case": 1961,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1964,
+   "gold_primary": "BEL",
+   "gold_secondary": "BEL",
+   "lang": "en",
+   "pred": "BEL",
+   "stored": {
+    "country": "BEL",
+    "point_country": "BEL",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Bruxelles - Brussel, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, België / Belgique / Belgien"
+   }
+  },
+  {
+   "case": 1969,
+   "gold_primary": "NONE",
+   "gold_secondary": "SEA_OR_REGION",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 1974,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "es",
+   "pred": "VEN",
+   "stored": {
+    "country": "VEN",
+    "point_country": "VEN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Venezuela"
+   }
+  },
+  {
+   "case": 1991,
+   "gold_primary": "MULTI",
+   "gold_secondary": "MULTI",
+   "lang": "en",
+   "pred": "VEN",
+   "stored": {
+    "country": "VEN",
+    "point_country": "VEN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Venezuela"
+   }
+  },
+  {
+   "case": 2006,
+   "gold_primary": "SAU",
+   "gold_secondary": "SAU",
+   "lang": "en",
+   "pred": "SAU",
+   "stored": {
+    "country": "SAU",
+    "point_country": "SAU",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "السعودية"
+   }
+  },
+  {
+   "case": 2007,
+   "gold_primary": "SEA_OR_REGION",
+   "gold_secondary": "SEA_OR_REGION",
+   "lang": "en",
+   "pred": "SEN",
+   "stored": {
+    "country": "SEN",
+    "point_country": "SEN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Sénégal"
+   }
+  },
+  {
+   "case": 2013,
+   "gold_primary": "UKR",
+   "gold_secondary": "UKR",
+   "lang": "en",
+   "pred": "RUS",
+   "stored": {
+    "country": "RUS",
+    "point_country": "RUS",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Россия"
+   }
+  },
+  {
+   "case": 2022,
+   "gold_primary": "DEU",
+   "gold_secondary": "DEU",
+   "lang": "es",
+   "pred": "UKR",
+   "stored": {
+    "country": "UKR",
+    "point_country": "UKR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Київ, Україна"
+   }
+  },
+  {
+   "case": 2028,
+   "gold_primary": "ITA",
+   "gold_secondary": "ITA",
+   "lang": "en",
+   "pred": "ITA",
+   "stored": {
+    "country": "ITA",
+    "point_country": "ITA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Napoli, Campania, Italia"
+   }
+  },
+  {
+   "case": 2036,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Cincinnati, Hamilton County, Ohio, United States"
+   }
+  },
+  {
+   "case": 2042,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "en",
+   "pred": "CHN",
+   "stored": {
+    "country": "CHN",
+    "point_country": "CHN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "中国"
+   }
+  },
+  {
+   "case": 2047,
+   "gold_primary": "BEL",
+   "gold_secondary": "BEL",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "BEL",
+    "reason": "stored point lies in Belgium, the reports mention United Kingdom",
+    "shown": false,
+    "stored_place": "Bruxelles - Brussel, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, België / Belgique / Belgien"
+   }
+  },
+  {
+   "case": 2051,
+   "gold_primary": "MULTI",
+   "gold_secondary": "MULTI",
+   "lang": "en",
+   "pred": "JPN",
+   "stored": {
+    "country": "JPN",
+    "point_country": "JPN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "日本"
+   }
+  },
+  {
+   "case": 2060,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 2065,
+   "gold_primary": "ITA",
+   "gold_secondary": "ITA",
+   "lang": "en",
+   "pred": "ITA",
+   "stored": {
+    "country": "ITA",
+    "point_country": "ITA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Italia"
+   }
+  },
+  {
+   "case": 2072,
+   "gold_primary": "FRA",
+   "gold_secondary": "FRA",
+   "lang": "it",
+   "pred": "FRA",
+   "stored": {
+    "country": "FRA",
+    "point_country": "FRA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Paris, Île-de-France, France métropolitaine, France"
+   }
+  },
+  {
+   "case": 2075,
+   "gold_primary": "UKR",
+   "gold_secondary": "UKR",
+   "lang": "en",
+   "pred": "UKR",
+   "stored": {
+    "country": "UKR",
+    "point_country": "UKR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Україна"
+   }
+  },
+  {
+   "case": 2078,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "it",
+   "pred": "CHN",
+   "stored": {
+    "country": "CHN",
+    "point_country": "CHN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "中国"
+   }
+  },
+  {
+   "case": 2089,
+   "gold_primary": "UKR",
+   "gold_secondary": "UKR",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": null,
+    "reason": "no stored coordinates",
+    "shown": false,
+    "stored_place": null
+   }
+  },
+  {
+   "case": 2092,
+   "gold_primary": "DISPUTED",
+   "gold_secondary": "DISPUTED",
+   "lang": "en",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "USA",
+    "reason": "stored point lies in United States of America, the reports mention Palestine",
+    "shown": false,
+    "stored_place": "West Bank, Washington Avenue South, Cedar-Riverside, Dinkytown, University, Minneapolis, Hennepin County, Minnesota, 55454, United States"
+   }
+  },
+  {
+   "case": 2097,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Texas, United States"
+   }
+  },
+  {
+   "case": 2110,
+   "gold_primary": "IRN",
+   "gold_secondary": "IRN",
+   "lang": "es",
+   "pred": "IRN",
+   "stored": {
+    "country": "IRN",
+    "point_country": "IRN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "ایران"
+   }
+  },
+  {
+   "case": 2118,
+   "gold_primary": "MEX",
+   "gold_secondary": "MEX",
+   "lang": "en",
+   "pred": "MEX",
+   "stored": {
+    "country": "MEX",
+    "point_country": "MEX",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "México"
+   }
+  },
+  {
+   "case": 2126,
+   "gold_primary": "MEX",
+   "gold_secondary": "MEX",
+   "lang": "it",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": "ITA",
+    "reason": "stored point lies in Italy, the reports mention France, United Kingdom",
+    "shown": false,
+    "stored_place": "Paese, Treviso, Veneto, 31038, Italia"
+   }
+  },
+  {
+   "case": 2128,
+   "gold_primary": "BHR",
+   "gold_secondary": "BHR",
+   "lang": "en",
+   "pred": "IRN",
+   "stored": {
+    "country": "IRN",
+    "point_country": "IRN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "ایران"
+   }
+  },
+  {
+   "case": 2130,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "es",
+   "pred": "GBR",
+   "stored": {
+    "country": "GBR",
+    "point_country": "GBR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Great Britain, United Kingdom"
+   }
+  },
+  {
+   "case": 2144,
+   "gold_primary": "GBR",
+   "gold_secondary": "GBR",
+   "lang": "en",
+   "pred": "GBR",
+   "stored": {
+    "country": "GBR",
+    "point_country": "GBR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Suffolk, England, United Kingdom"
+   }
+  },
+  {
+   "case": 2146,
+   "gold_primary": "SDN",
+   "gold_secondary": "SDN",
+   "lang": "en",
+   "pred": "SDN",
+   "stored": {
+    "country": "SDN",
+    "point_country": "SDN",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "السودان"
+   }
+  },
+  {
+   "case": 2156,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "es",
+   "pred": "NONE",
+   "stored": {
+    "country": "NONE",
+    "point_country": null,
+    "reason": "no stored coordinates",
+    "shown": false,
+    "stored_place": null
+   }
+  },
+  {
+   "case": 2157,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "it",
+   "pred": "PSE",
+   "stored": {
+    "country": "PSE",
+    "point_country": "PSE",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "الضفة الغربية, الأراضي الفلسطينية"
+   }
+  },
+  {
+   "case": 2158,
+   "gold_primary": "USA",
+   "gold_secondary": "USA",
+   "lang": "es",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 2160,
+   "gold_primary": "GBR",
+   "gold_secondary": "GBR",
+   "lang": "en",
+   "pred": "GBR",
+   "stored": {
+    "country": "GBR",
+    "point_country": "GBR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Liverpool, Liverpool City Region, England, United Kingdom"
+   }
+  },
+  {
+   "case": 2164,
+   "gold_primary": "LBY",
+   "gold_secondary": "LBY",
+   "lang": "en",
+   "pred": "LBY",
+   "stored": {
+    "country": "LBY",
+    "point_country": "LBY",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "ⵍⵉⴱⵢⴰ ليبيا Libya"
+   }
+  },
+  {
+   "case": 2175,
+   "gold_primary": "NONE",
+   "gold_secondary": "NONE",
+   "lang": "it",
+   "pred": "USA",
+   "stored": {
+    "country": "USA",
+    "point_country": "USA",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "United States"
+   }
+  },
+  {
+   "case": 2176,
+   "gold_primary": "GBR",
+   "gold_secondary": "GBR",
+   "lang": "it",
+   "pred": "GBR",
+   "stored": {
+    "country": "GBR",
+    "point_country": "GBR",
+    "reason": "confirmed by mentioned place",
+    "shown": true,
+    "stored_place": "Manchester, Greater Manchester, England, United Kingdom"
+   }
+  }
+ ],
+ "topic": [
+  {
+   "case": 1354,
+   "gold_primary": "sanctions",
+   "gold_secondary": "sanctions",
+   "lang": "en",
+   "pred": "sanctions",
+   "stored": "sanctions"
+  },
+  {
+   "case": 1375,
+   "gold_primary": "commentary",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1385,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "lang": "es",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 1388,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1395,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1404,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1405,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1406,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1414,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "es",
+   "pred": "election",
+   "stored": "election"
+  },
+  {
+   "case": 1417,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1418,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1426,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1431,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1433,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1434,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "lang": "it",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 1440,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1461,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1463,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1468,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "en",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 1477,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1480,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "es",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 1492,
+   "gold_primary": "multilateral_meeting",
+   "gold_secondary": "multilateral_meeting",
+   "lang": "it",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 1496,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1507,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1511,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1513,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1517,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1518,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1519,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1524,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1527,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1540,
+   "gold_primary": "diplomatic_visit",
+   "gold_secondary": "diplomatic_visit",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1541,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "es",
+   "pred": "election",
+   "stored": "election"
+  },
+  {
+   "case": 1544,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "en",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 1548,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1564,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "it",
+   "pred": "policy_change",
+   "stored": "policy_change"
+  },
+  {
+   "case": 1567,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1581,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 1589,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1596,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1604,
+   "gold_primary": "election",
+   "gold_secondary": "election",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1621,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1626,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "en",
+   "pred": "ceasefire",
+   "stored": "ceasefire"
+  },
+  {
+   "case": 1629,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "en",
+   "pred": "election",
+   "stored": "election"
+  },
+  {
+   "case": 1641,
+   "gold_primary": "election",
+   "gold_secondary": "election",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1648,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1660,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1662,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1665,
+   "gold_primary": "diplomatic_visit",
+   "gold_secondary": "diplomatic_visit",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1666,
+   "gold_primary": "warning",
+   "gold_secondary": "warning",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1672,
+   "gold_primary": "warning",
+   "gold_secondary": "warning",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1691,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1729,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1737,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1741,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1747,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1752,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "en",
+   "pred": "warning",
+   "stored": "warning"
+  },
+  {
+   "case": 1757,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "es",
+   "pred": "sanctions",
+   "stored": "sanctions"
+  },
+  {
+   "case": 1761,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1767,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1775,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1789,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "it",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 1790,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1796,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1807,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 1810,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1813,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1816,
+   "gold_primary": "summit",
+   "gold_secondary": "summit",
+   "lang": "en",
+   "pred": "summit",
+   "stored": "summit"
+  },
+  {
+   "case": 1828,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "lang": "es",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 1831,
+   "gold_primary": "warning",
+   "gold_secondary": "warning",
+   "lang": "en",
+   "pred": "negotiation",
+   "stored": "negotiation"
+  },
+  {
+   "case": 1832,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1834,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "lang": "en",
+   "pred": "bilateral_meeting",
+   "stored": "bilateral_meeting"
+  },
+  {
+   "case": 1835,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "it",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 1836,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1849,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1865,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 1870,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "en",
+   "pred": "election",
+   "stored": "election"
+  },
+  {
+   "case": 1875,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "lang": "en",
+   "pred": "warning",
+   "stored": "warning"
+  },
+  {
+   "case": 1880,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": "resignation",
+   "stored": "resignation"
+  },
+  {
+   "case": 1886,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1897,
+   "gold_primary": "sanctions",
+   "gold_secondary": "sanctions",
+   "lang": "es",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 1898,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1901,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "en",
+   "pred": "deployment",
+   "stored": "deployment"
+  },
+  {
+   "case": 1907,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1915,
+   "gold_primary": "sanctions",
+   "gold_secondary": "sanctions",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1916,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1920,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1921,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1927,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 1928,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1934,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1952,
+   "gold_primary": "agreement",
+   "gold_secondary": "agreement",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1958,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1962,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1972,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1978,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1986,
+   "gold_primary": "deployment",
+   "gold_secondary": "deployment",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 1987,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "es",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 1995,
+   "gold_primary": "bilateral_meeting",
+   "gold_secondary": "bilateral_meeting",
+   "lang": "en",
+   "pred": "multilateral_meeting",
+   "stored": "multilateral_meeting"
+  },
+  {
+   "case": 1999,
+   "gold_primary": "economic_action",
+   "gold_secondary": "economic_action",
+   "lang": "en",
+   "pred": "policy_change",
+   "stored": "policy_change"
+  },
+  {
+   "case": 2004,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": "bilateral_meeting",
+   "stored": "bilateral_meeting"
+  },
+  {
+   "case": 2024,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "en",
+   "pred": "economic_action",
+   "stored": "economic_action"
+  },
+  {
+   "case": 2030,
+   "gold_primary": "warning",
+   "gold_secondary": "warning",
+   "lang": "en",
+   "pred": "warning",
+   "stored": "warning"
+  },
+  {
+   "case": 2033,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": "policy_change",
+   "stored": "policy_change"
+  },
+  {
+   "case": 2035,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 2043,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2049,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2052,
+   "gold_primary": "summit",
+   "gold_secondary": "summit",
+   "lang": "it",
+   "pred": "election",
+   "stored": "election"
+  },
+  {
+   "case": 2053,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2054,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": "warning",
+   "stored": "warning"
+  },
+  {
+   "case": 2055,
+   "gold_primary": "unknown",
+   "gold_secondary": "unknown",
+   "lang": "en",
+   "pred": "warning",
+   "stored": "warning"
+  },
+  {
+   "case": 2059,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2068,
+   "gold_primary": "election",
+   "gold_secondary": "election",
+   "lang": "en",
+   "pred": "significant_statement",
+   "stored": "significant_statement"
+  },
+  {
+   "case": 2069,
+   "gold_primary": "other",
+   "gold_secondary": "other",
+   "lang": "es",
+   "pred": "election",
+   "stored": "election"
+  },
+  {
+   "case": 2070,
+   "gold_primary": "policy_change",
+   "gold_secondary": "policy_change",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2088,
+   "gold_primary": "warning",
+   "gold_secondary": "warning",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2091,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2098,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 2105,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "it",
+   "pred": "security_incident",
+   "stored": "security_incident"
+  },
+  {
+   "case": 2124,
+   "gold_primary": "military_action",
+   "gold_secondary": "military_action",
+   "lang": "es",
+   "pred": "military_action",
+   "stored": "military_action"
+  },
+  {
+   "case": 2129,
+   "gold_primary": "commentary",
+   "gold_secondary": "commentary",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2135,
+   "gold_primary": "negotiation",
+   "gold_secondary": "negotiation",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2139,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2140,
+   "gold_primary": "arms_transfer",
+   "gold_secondary": "arms_transfer",
+   "lang": "en",
+   "pred": "agreement",
+   "stored": "agreement"
+  },
+  {
+   "case": 2153,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2161,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2163,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "it",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2167,
+   "gold_primary": "out_of_scope",
+   "gold_secondary": "out_of_scope",
+   "lang": "en",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2172,
+   "gold_primary": "significant_statement",
+   "gold_secondary": "significant_statement",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  },
+  {
+   "case": 2173,
+   "gold_primary": "security_incident",
+   "gold_secondary": "security_incident",
+   "lang": "es",
+   "pred": null,
+   "stored": "unknown"
+  }
+ ]
+}
