@@ -471,3 +471,22 @@ Source: `IMPACT-REVIEW-20261213.md` (`52126ad`).
   - whether the 29 two-origin CONFIRMED cases fall under the three-lineage rule;
   - versions written on change only;
   - an ACLED `event_date` field.
+
+---
+
+## Owner ruling, 2026-12-13 (fifth round): defaults for the impact-review open questions
+
+The owner said: "go with recommended defaults". The full table is in RESCOPE-20261213-v2.md, section 7, "Defaults for
+the remaining open questions". Summary:
+- the new record is named `Episode`;
+- Episode roles and places are derived from its items;
+- Storyline is a view over confirmed follow-up edges;
+- T3 = maximum attributed stated toll per Episode, never summed;
+- the T2 registry is the existing `represents` map plus institutions;
+- the 29 two-origin CONFIRMED Developments fall under the three-lineage rule when a trigger fires;
+- version rows are written only on change of value, and rank is not versioned;
+- ACLED `event_date` moves to event time first;
+- the 71 legacy shared items get no backfill;
+- the judge step is hosted laptop-side, with a 127.0.0.1 review page and no model or keys on the VM.
+
+Still later: numeric linker bars (after the candidate-recall run) and more T1 central banks.
