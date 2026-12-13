@@ -1,0 +1,680 @@
+LH001:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports cover the same Atlanta G20 foreign ministers meeting and its conclusion.
+LH002:
+  label: RECURRING_SEPARATE_OCCURRENCE
+  confidence: medium
+  note: Later reports describe separate Houthi and Saudi-linked attacks in the Yemen conflict, not the Riyadh airport strike.
+LH003:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern US midterm elections and are unrelated to the earlier planned family visit in Brazil.
+LH004:
+  label: DIFFERENT
+  confidence: medium
+  note: The earlier report is about Russian military drone AI development; later reports describe separate Black Sea incidents
+    and security proposals without linking them to that development.
+LH005:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: The snap election announcement follows the housing protests and the government defeat on housing relief measures.
+LH006:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Trump later endorsed Netanyahu, a distinct change in position within the same Israeli election storyline.
+LH007:
+  label: DIFFERENT
+  confidence: high
+  note: The earlier report concerns Pakistan response to Indian remarks; later reports concern internal politics and counterterrorism.
+LH008:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Later reports describe the Knesset vote as a step in the same Eisenkot political trajectory.
+LH009:
+  label: SAME_EPISODE
+  confidence: high
+  note: The later reports give the results and reactions to the Bosnia election explained in the earlier report.
+LH010:
+  label: RECURRING_SEPARATE_OCCURRENCE
+  confidence: medium
+  note: The later reports describe a subsequent Houthi attack claim involving Riyadh airport, separate from the earlier reported
+    strike.
+LH011:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe the same Amsterdam data-centre site occupation/protest continuing across two days.
+LH012:
+  label: CANNOT_TELL
+  confidence: high
+  note: Earlier reports are a mixed cluster and do not establish which development, if any, the later EU summit reports continue.
+LH013:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe post-election consultations and coalition negotiations after Herzog planned consultations and
+    initial endorsements.
+LH014:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports are defenses of the same Justice Department lawsuit over Alaska Senate race certification.
+LH015:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: The later reports describe the legal and royal response to Najib's house-arrest transfer, following earlier reports
+    about the expected transfer.
+LH016:
+  label: SAME_EPISODE
+  confidence: high
+  note: The follow-up explainer concerns the same repatriation operation that began the previous day.
+LH017:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: The later reports describe national measures for the upcoming university exam after an AI cheating case prompted concern.
+LH018:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports concern EU officials receiving ambassadors credentials, unrelated to their statement on the Libya–Türkiye
+    maritime memorandum.
+LH019:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe share-price and market movements after Anthropic's IPO debut.
+LH020:
+  label: SAME_EPISODE
+  confidence: medium
+  note: Later reports include direct post-surgery updates and risks related to the same planned lung procedure; other attached
+    items are unrelated.
+LH021:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Poland's later confirmation of a second attempt is a new development in the same assassination-plot storyline.
+LH022:
+  label: SAME_EPISODE
+  confidence: high
+  note: The later reports describe the outcome of the same lung surgery, pathology results, and immediate recovery.
+LH023:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: The later sanctions waiver and backlash are subsequent US policy actions in the same Russia–Ukraine sequence.
+LH024:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports advance the same FIFA election story by confirming candidates and the upcoming contest.
+LH025:
+  label: SAME_EPISODE
+  confidence: high
+  note: The later report gives further details about the same priest's fatal accident during Mass in Guayaquil.
+LH026:
+  label: DIFFERENT
+  confidence: high
+  note: The jail-message investigation is a separate development and no direct link to the Hall of Fame cancellation is stated.
+LH027:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the political response to the same protests for which the security measure was announced.
+LH028:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe Najib's eventual transfer to house arrest and its conditions, following earlier uncertainty
+    about the transfer.
+LH029:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the continuing customer and pension-fund consequences of the Ueno Bank intervention.
+LH030:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later coverage elaborates on Burnham's public-service plans from the same Labour conference speech.
+LH031:
+  label: CANNOT_TELL
+  confidence: high
+  note: The earlier cluster mixes Pike's execution recovery with unrelated Venezuela prison deaths, preventing a reliable
+    pair-level match.
+LH032:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports update the same Hurricane Polo as it approaches the Mexican coast.
+LH033:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the continued Iraqi operation and legal case arising from the same Jurf al-Sakhar oil-smuggling
+    probe.
+LH034:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern a separate case involving a different Hong Kong figure; the shared topic is only criminal
+    sentencing.
+LH035:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports add details and official reactions to the same ICE shooting in New York; the earlier cluster also includes
+    a separate protest incident.
+LH036:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: The reports describe recovery from the planned surgery and preparations for the Pope's subsequent South America trip.
+LH037:
+  label: RECURRING_SEPARATE_OCCURRENCE
+  confidence: medium
+  note: The reports describe distinct alleged Chinese-linked espionage operations targeting different people and countries.
+LH038:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: The later agreement is the next step in the 2027 EU budget process announced in the earlier advisory.
+LH039:
+  label: CANNOT_TELL
+  confidence: high
+  note: The earlier cluster is mixed and does not establish a clear link between the later EU budget stories and any one earlier
+    development.
+LH040:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports repeat and discuss the same publisher decision restricting Sally Rooney's books in the UK.
+LH041:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: The later reports describe the snap election called after housing protests and defeat of housing reforms.
+LH042:
+  label: DIFFERENT
+  confidence: high
+  note: The later entertainment and COP31 reports do not identify a shared development with the earlier EU agenda headline.
+LH043:
+  label: DIFFERENT
+  confidence: high
+  note: The later Commission daily-news topics are not tied to the earlier EU agenda item in the supplied reports.
+LH044:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports confirm Rubio's India visit announced in the earlier report and describe its trade-diplomacy program.
+LH045:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports confirm the candidates and advance the same FIFA presidential election contest.
+LH046:
+  label: DIFFERENT
+  confidence: medium
+  note: The later reports concern specific diplomatic efforts over DRC and Maghreb issues, not the UN expert's general call
+    on violence against children.
+LH047:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports cover events during the same four-day papal visit to France, including the Lourdes visit and survivor
+    meeting.
+LH048:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: The later trilateral summit continues the same Russia–Ukraine and energy diplomacy involving the same key leaders.
+LH049:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports continue the controversy and political responses to the same proposed Russian diesel deal.
+LH050:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports identify victims and investigate the same South Florida Learjet crash.
+LH051:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Later reports continue the same Peruvian school-discipline policy story; the later cluster also contains an unrelated
+    Venezuelan repatriation report.
+LH052:
+  label: DIFFERENT
+  confidence: high
+  note: The later protests, assassination-warning investigation, and strike proposal are separate political developments,
+    with no stated link to the UN rural-reform mandate request.
+LH053:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern a separate EU Arctic security strategy, not the LIFE climate-project grants.
+LH054:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Putin's reaction and Russia's plans for a competing system are a later development in the Starlink controversy affecting
+    Ukraine.
+LH055:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe the same Silver Rail school shooting, the bystander's intervention, and memorial vigil.
+LH056:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports cover political responses and the failed impeachment vote in the same Hegseth impeachment controversy.
+LH057:
+  label: DIFFERENT
+  confidence: high
+  note: The later sanctions review and intelligence-sharing statements are not connected in the reports to the proposed Russian
+    diesel imports.
+LH058:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe Obama's additional campaign rallies and closing arguments in the same midterm campaign.
+LH059:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the government's policy response to the same student protest movement and further planned demonstrations.
+LH060:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Later reports continue the same US–Iran escalation and threat sequence with new statements from both sides.
+LH061:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe worsening hunger and displacement from the same Sudan war and funding-shortage crisis.
+LH062:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe additional campaigning and maneuvering in the same Israeli election.
+LH063:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Later reports describe diplomatic/security responses to Houthi attacks against Saudi Arabia after the earlier Riyadh
+    airport strike claims.
+LH064:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: The later reports confirm South Korea's recall of the envoy that earlier reports said was under consideration over
+    the same POW dispute.
+LH065:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports concern separate Israeli operations and displacement in Hebron, with no stated link to Brad Lander's
+    detention.
+LH066:
+  label: SAME_EPISODE
+  confidence: high
+  note: The later report follows the same Polish detention of six suspected Russian intelligence operatives described in one
+    of the earlier reports.
+LH067:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports describe distinct events involving West Bank homes and property; no specific connection to the earlier
+    raid or occupation is stated.
+LH068:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports continue the same South Sudan election process, including registration and another postponement.
+LH069:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern Russian strikes and Ukraine's military needs, not India's proposed food-corridor mediation.
+LH070:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the response and exploitation concerns surrounding the same PHP vulnerabilities.
+LH071:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe another diplomatic step toward Russia–Ukraine peace talks after Zelensky's discussions with
+    US envoys.
+LH072:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe Dana White's response to the same White House press-secretary offer and his appearance at the
+    White House.
+LH073:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later report describes the continuing Indonesian wildfire crisis and the government's response to calls for a disaster
+    declaration.
+LH074:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe Ukraine resuming refinery strikes and Trump's response after the claimed energy ceasefire.
+LH075:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the Saudi coalition's response and further Houthi attacks after the Riyadh airport strike.
+LH076:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe EU policy responses to the continuing Black Sea attacks and their wider consequences.
+LH077:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later report records the outcome of the same South Korean university entrance exam held under new anti-cheating measures.
+LH078:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern Starlink restrictions in Ukraine, with no stated link to the claimed energy ceasefire.
+LH079:
+  label: DIFFERENT
+  confidence: high
+  note: The reports describe separate Chinese naval events in different locations with no specific connection.
+LH080:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports concern the presidential campaign and election debate, not Flávio Bolsonaro's planned visit to his father.
+LH081:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports update the same suspected plague death, quarantine, and contact-tracing case.
+LH082:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: The later midterm results follow Musk's appeal to voters in the same election campaign, though his warning focused
+    on a possible future 2028 outcome.
+LH083:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe the response, recovery, and withdrawals following the same Binance hack.
+LH084:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe renewed fighting in Tigray following the earlier government advance and recapture of the airport.
+LH085:
+  label: CANNOT_TELL
+  confidence: high
+  note: The later cluster mixes Hegseth impeachment coverage, post-midterm politics, and an unrelated Paraguay case, so it
+    cannot be reliably matched to Musk's warning.
+LH086:
+  label: DIFFERENT
+  confidence: high
+  note: The planned family visit and later presidential debate are separate developments; the only connection is Flávio Bolsonaro
+    and the election context.
+LH087:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later coverage analyzes the same October 28 Toledo train collision and its aftermath; other later items are unrelated.
+LH088:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports provide further results and reactions to the same Los Angeles mayoral election.
+LH089:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports continue Zelensky's diplomatic engagement and planned US-led talks on the same Ukraine peace process.
+LH090:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports concern broader Ukraine-war strategy and foreign engagement, not the specific Russian drone crash in
+    a Kyiv playground.
+LH091:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports explain the same 2026 Nobel Medicine award and the optogenetics work recognized.
+LH092:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: The later arrest and removal of Peña are developments in the same political and legal fallout from the Ueno Bank crisis.
+LH093:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe the outcome of the same marathon coalition talks announced in the earlier reports.
+LH094:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: The later Myanmar–Malaysia talks are a subsequent development concerning migrant returns after the earlier repatriation.
+LH095:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: The later Houthi attacks follow the Yemeni government's announced offensive in the same conflict sequence.
+LH096:
+  label: CANNOT_TELL
+  confidence: high
+  note: The later cluster is mixed and does not establish a clear link to Musk's 2028 warning.
+LH097:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports give the results and immediate political consequences of the same Alberta referendum discussed earlier.
+LH098:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: The later report describes the wider European protest wave that the earlier Danish student strike joined.
+LH099:
+  label: SAME_EPISODE
+  confidence: medium
+  note: The later Arlington ceremony is another observance within the same Veterans Day episode covered by the earlier deals
+    and parade reports.
+LH100:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports cover campaigning, voting, and results from the same Bosnia election previewed earlier.
+LH101:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports publish the joint statement and outcomes of the same EU–Canada summit previewed earlier.
+LH102:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern an attack on Ebola responders in the DRC, not the earlier Kenyan Ebola case; no direct connection
+    is stated.
+LH103:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: The later Trump–Xi–Putin summit is a subsequent diplomatic step involving the same leaders and Ukraine/energy issues.
+LH104:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the spread, scale, and policy response to the same French student protest movement.
+LH105:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe Pat Cummins's response to Bancroft's new claims in the same Sandpapergate controversy.
+LH106:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe further Iranian threats and diplomatic responses in the same Iran–US escalation storyline.
+LH107:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports cover voting and results of the same Alberta referendum discussed earlier.
+LH108:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Later reports describe the Knesset vote and legislative steps in the same Eisenkot political trajectory.
+LH109:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports publish the result and immediate consequences of the same Quebec provincial election.
+LH110:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe additional analysis and policy consequences of the same proposed Russian diesel deal.
+LH111:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe the outcome and continuation of the same UN talks on regulating killer robots.
+LH112:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports track the same Typhoon Champi as it affected Taiwan and China after disrupting flights.
+LH113:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports confirm the envoy recall that South Korea had been considering over the same POW dispute.
+LH114:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Meta's appeal is a subsequent legal response to the same Italian privacy fine.
+LH115:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern the separate legal status of Catalan leader Carles Puigdemont, not Spain's housing protests
+    or calls for an early election.
+LH116:
+  label: DIFFERENT
+  confidence: medium
+  note: The later reports concern peace-talk representation and additional military aid, not the earlier EU funding decisions
+    or veterans hiring law.
+LH117:
+  label: DIFFERENT
+  confidence: medium
+  note: Later reports discuss separate drone exercises and procurement initiatives, with no stated link to the Navy's new
+    command.
+LH118:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports concern separate US–China tech-security issues and do not continue the earlier export figures.
+LH119:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe additional Houthi attacks and Saudi/US responses following the Riyadh airport strike.
+LH120:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports confirm the referendum law that had been signaled in earlier reports about Tshisekedi's path to a possible
+    third term.
+LH121:
+  label: SAME_EPISODE
+  confidence: medium
+  note: 'Later reports continue both earlier threads: Fujimori''s school-rule measures and the Pope''s health/trip planning.'
+LH122:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern the arrest of former presidential candidate Luisa González, unrelated to the priest's fatal
+    church accident.
+LH123:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports concern separate West Bank raids and settler activity, with no stated link to Lander's detention.
+LH124:
+  label: DIFFERENT
+  confidence: medium
+  note: The later reports describe Black Sea attacks on civilian vessels; they do not link those events to the earlier Russian
+    drone-AI development report.
+LH125:
+  label: DIFFERENT
+  confidence: high
+  note: The later report concerns protests and a curfew in Paris, unrelated to Colombia's UN peace-mission mandate request.
+LH126:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports provide further coverage of the same raid and state takeover of the Turkish opposition broadcaster.
+LH127:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports continue international military and financial support for Ukraine following the EU measures and related
+    support earlier reported.
+LH128:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the credential controversy and departure of the same newly appointed press secretary.
+LH129:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports cover the same Trump campaign swing and visits to Arizona and Montana announced by the White House.
+LH130:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern an Italian military helicopter crash in Bosnia, unrelated to Trump's position on Netanyahu.
+LH131:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the compromise deployment and standoff arising from the same Jurf al-Sakhar oil-smuggling probe.
+LH132:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern schooling and poverty in Nigeria, not funding risks to refugee children described earlier.
+LH133:
+  label: RECURRING_SEPARATE_OCCURRENCE
+  confidence: medium
+  note: The later demolition is a distinct Israeli security action against a Palestinian home in the same West Bank conflict
+    setting.
+LH134:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Later reports describe political reactions to the same Iran conflict and its impact on US politics after the earlier
+    Iranian warnings.
+LH135:
+  label: DIFFERENT
+  confidence: medium
+  note: The later reports concern separate Pentagon command and technology initiatives, with no stated link to the Navy's
+    established drone centre.
+LH136:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern riot-control measures in Italy, separate from French student protests and the announced
+    stun-grenade policy.
+LH137:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports add prosecution details about the same OpenAI listening-device case and suspect.
+LH138:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports cover separate Knesset voting and candidate background, not the earlier analysis of election kingmakers
+    and campaign disinformation.
+LH139:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports concern Gaza attacks and Palestinian views of the Israeli election, not Brad Lander's West Bank detention.
+LH140:
+  label: DIFFERENT
+  confidence: high
+  note: The later reports concern a separate national-security case involving a different Hong Kong figure.
+LH141:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Later reports continue the same US–Russia/Ukraine policy dispute involving sanctions, negotiations, and military support.
+LH142:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the continuing Indonesian wildfire crisis, its cross-border effects, and public response.
+LH143:
+  label: DIFFERENT
+  confidence: high
+  note: Later reports describe specific counter-drone products and technology, not a particular response tied to the earlier
+    general expert assessment.
+LH144:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Allied missile aid and Zelensky's requests follow the same dispute over the terms and prospects for peace in Ukraine.
+LH145:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe Ukraine's confirmation that the same Starlink throttling persisted and was then lifted.
+LH146:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later coverage includes the second death in the same Kenyan Ebola outbreak, alongside unrelated building-collapse
+    reports.
+LH147:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports cover the same Francophonie summit and the Rwanda–DRC leadership dispute surrounding it.
+LH148:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later polling coverage follows the earlier Obama and Trump campaign rallies in the same midterm campaign.
+LH149:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Putin's praise and Russia's efforts to catch up with Starlink are a later development in the same Starlink/Ukraine
+    controversy.
+LH150:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe the outcome and immediate reactions to the same Ireland–Israel Nations League match.
+LH151:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the outcome of the same Israeli election that was approaching when Trump was still withholding
+    an endorsement.
+LH152:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: Later reports continue the same Pakistan–Afghanistan conflict storyline and include calls for dialogue as tensions
+    rise.
+LH153:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later Saudi warnings, strikes, and Houthi threats continue the same Saudi–Houthi conflict escalation.
+LH154:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe post-election coordination and coalition negotiations following Herzog's planned consultations
+    and initial endorsements.
+LH155:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  note: Later reports describe the legal and political consequences of the same Ueno Bank crisis, including Peña's transfer
+    to prison.
+LH156:
+  label: SAME_EPISODE
+  confidence: high
+  note: Later reports describe the final negotiations and outcome of the same COP31 summit.
+LH157:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  note: The later EU sanctions represent a further step in the same effort to restrict support for Russia's war industry,
+    following the UK action.
