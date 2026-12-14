@@ -139,6 +139,8 @@ Each tier does **delta-only processing**: dedup immediately, NLP/embedding/clust
 
 Tier intervals are configurable in `config/sources.yaml` under the `tiers:` section.
 
+**Deployment scope (2026-12-14):** `tiers.disabled_collectors` turns collectors off without deleting code. The whole hot tier and the warm non-news collectors (travel advisories, OONI, flight routes, cables, BGP) plus Nitter are off: on the 30 days to 2026-11-23 they fed 0 of 948 items into a Development. With no enabled hot collectors the hot tier gets no scheduler job, and `status` / the post-deploy check report it as disabled. Delete a line from the list to turn a collector back on.
+
 After a host suspend, stale runs are skipped rather than replayed, job slots are staggered, tiers write to SQLite one at a time, and collection gaps are logged (`data/logs/collection_gaps.jsonl`, `python main.py status`). The daemon does not keep the host awake: see `docs/operations.md` for continuous-collection deployment.
 
 ### On/Off Control

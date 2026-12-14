@@ -26,7 +26,8 @@ def test_inventory_covers_every_collector_build_collectors_can_build(monkeypatch
         monkeypatch.setenv(k, v)
     built = {type(c).__name__ for c in build_collectors()}
     listed = {e.collector for e in inv.configured_endpoints()}
-    assert built == listed - {"ADSBCollector"}            # the OpenSky fallback is built only if adsb_tracks fails
+    off = set(load_sources_config().tiers.disabled_collectors)   # listed, but off in this deployment
+    assert built == listed - {"ADSBCollector"} - off      # the OpenSky fallback is built only if adsb_tracks fails
     assert not built & {u.collector for u in inv.UNWIRED}
 
 

@@ -294,8 +294,13 @@ def create_scheduler() -> BackgroundScheduler:
         return now + timedelta(seconds=interval + JOB_OFFSETS.get(job_id, 0))
 
     # --- Tiered collection ---
+    from osint_monitor.core.tiers import active_tiers
+    active = active_tiers()
     for tier, interval in (("hot", tier_cfg.hot_interval_seconds), ("warm", tier_cfg.warm_interval_seconds),
                            ("cold", tier_cfg.cold_interval_seconds)):
+        if tier not in active:
+            logger.info(f"[{tier}] no enabled collectors (tiers.disabled_collectors): no job scheduled")
+            continue
         _intervals[tier] = interval
         scheduler.add_job(
             _run_tier_job,

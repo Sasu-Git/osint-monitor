@@ -15,6 +15,27 @@ tiers:
   collector_budgets:
     DNSHealthMonitor: 90       # observed 83 s for all domains
     BGPMonitor: 180            # observed 164 s; runs in the warm tier (600 s)
+  # Off in this deployment (owner ruling 2026-12-14, re-scope v2): on the 30 days to 2026-11-23 these
+  # fed 0 of 948 items into a Development; Nitter produced 0 items (public instances dead). Code kept;
+  # delete a line here to turn a collector back on. With every hot collector off, the hot tier has no job.
+  disabled_collectors:
+    # hot tier
+    - ADSBTrackCollector
+    - ADSBCollector
+    - DNSHealthMonitor
+    - CurrencyCollector
+    - CommodityMonitor
+    - DefenseStockMonitor
+    - SeismicExplosionDetector
+    - RIPEAtlasMonitor
+    # warm tier, non-news
+    - TravelAdvisoryCollector
+    - OONICollector
+    - FlightRouteMonitor
+    - SubmarineCableMonitor
+    - BGPMonitor
+    # warm tier, social (option d)
+    - NitterCollector
 
 # RSS Feeds - these work without API keys.
 # Per feed: `identity` is the organisation (several feeds may share one; default: the feed name),

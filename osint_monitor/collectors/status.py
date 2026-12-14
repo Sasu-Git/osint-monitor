@@ -272,6 +272,15 @@ def health_of(entry: dict | None, now: datetime | None = None, *, disabled: bool
     return "partial" if entry.get("state") == "partial" else "healthy"
 
 
+def disabled_collector_types() -> set[str]:
+    """Collector classes turned off by tiers.disabled_collectors."""
+    try:
+        from osint_monitor.core.config import load_sources_config
+        return set(load_sources_config().tiers.disabled_collectors)
+    except Exception:
+        return set()
+
+
 def configured_collectors() -> list[dict]:
     """Config-defined collectors (RSS feeds, Nitter accounts), enabled or not, with their stable keys. Code-defined
     collectors appear once they have run. No network, no database."""
@@ -280,12 +289,13 @@ def configured_collectors() -> list[dict]:
         cfg = load_sources_config()
     except Exception:
         return []
+    off = set(cfg.tiers.disabled_collectors)
     out = [{"key": f"RSSCollector:{feed.url}", "name": feed.name, "collector_type": "RSSCollector", "tier": "warm",
-            "source_type": "rss", "disabled": not feed.enabled} for feed in cfg.rss_feeds]
+            "source_type": "rss", "disabled": not feed.enabled or "RSSCollector" in off} for feed in cfg.rss_feeds]
     for acct in cfg.twitter_accounts:
         u = acct.username.lstrip("@")
         out.append({"key": f"NitterCollector:{u}", "name": f"@{u}", "collector_type": "NitterCollector",
-                    "tier": "warm", "source_type": "twitter_nitter", "disabled": False})
+                    "tier": "warm", "source_type": "twitter_nitter", "disabled": "NitterCollector" in off})
     return out
 
 
@@ -296,6 +306,7 @@ def health_report(data: dict | None = None, now: datetime | None = None,
     configured = configured_collectors() if configured is None else configured
     now = now or datetime.utcnow()
     intervals = default_intervals()
+    off = disabled_collector_types()
     legacy = {k: v for k, v in data.items() if v.get("legacy")}
     rows, used = {}, set()
     for c in configured:
@@ -308,7 +319,8 @@ def health_report(data: dict | None = None, now: datetime | None = None,
                           "name": c["name"], "health": health_of(e, now, disabled=c["disabled"], intervals=intervals)}
     for k, e in data.items():
         if k not in rows and k not in used:
-            rows[k] = {**e, "health": health_of(e, now, intervals=intervals)}
+            rows[k] = {**e, "health": health_of(e, now, intervals=intervals,
+                                                disabled=e.get("collector_type") in off)}
     counts = {s: sum(1 for r in rows.values() if r["health"] == s) for s in HEALTH_STATES}
     return {"rows": rows, "counts": counts, "at": now.isoformat(timespec="seconds")}
 

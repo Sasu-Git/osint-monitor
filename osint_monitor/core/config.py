@@ -87,6 +87,9 @@ class TierConfig(BaseModel):
     collector_budgets: dict[str, float] = Field(default_factory=dict)
     # Wall-clock limit for a tier's collection phase, by tier name; default = the tier's interval.
     collection_deadline_seconds: dict[str, float] = Field(default_factory=dict)
+    # Collector class names never built (kept in code, off in this deployment). A tier left with no
+    # collectors gets no scheduler job and is skipped by the post-deploy cadence check.
+    disabled_collectors: list[str] = Field(default_factory=list)
 
 
 class SourcesFileConfig(BaseModel):
