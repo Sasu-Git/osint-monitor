@@ -490,3 +490,16 @@ the remaining open questions". Summary:
 - the judge step is hosted laptop-side, with a 127.0.0.1 review page and no model or keys on the VM.
 
 Still later: numeric linker bars (after the candidate-recall run) and more T1 central banks.
+
+---
+
+## Owner ruling, 2026-12-14: link candidate rule (b)
+
+- The strict candidate rule is replaced. Candidates now need >= 1 shared non-hub PERSON/ORG principal within 30 days.
+- qwen3:4b (P1, laptop batch) filters them first, and the owner reviews only the links P1 proposes, capped at 20 a day.
+  P1 DIFFERENT outputs stay pending.
+- Evidence (development only): strict-rule recall 0.063. On loose candidates, P1 got FOLLOW_UP 7/8 correct with 1/45
+  false links; P0 cue rules got 2/9 correct with 7/45 false links. `eval/proto-linker` `5f780a7`.
+- The lanes prototype (`eval/proto-lanes` `ab689b8`): the AWAITING step got 21/25; MAIN vs NOTABLE is not separable by
+  L0 or L1, so it stays an owner judgment.
+- Next: a P1 proposals-per-day load check on a snapshot copy, then freeze P1 before its one-time acceptance test.
