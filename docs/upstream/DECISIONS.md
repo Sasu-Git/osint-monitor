@@ -516,3 +516,16 @@ Still later: numeric linker bars (after the candidate-recall run) and more T1 ce
   A bar with a zero denominator is INCONCLUSIVE.
 - Load check (`caa2172`): the median is 25.5 candidates a day and P1 proposes about 1 link a day, so the cap of 20 is
   never reached. Compute is 0.18-0.57 h a day on the laptop.
+
+---
+
+## Result, 2026-12-14: P1 one-time acceptance test, OVERALL FAIL
+
+`eval/proto-linker`: bars `1b3c5f6`, freeze `e3c01ed`, results `ce33f46`. 59 acceptance pairs, 42 candidates, one run,
+no resumes.
+
+- **Bar 1, false links on DIFFERENT:** combined 1/53 (0.019) PASS. Owner-first 1/18 (0.056) FAIL. The two bases
+  contradict each other, and the difference is a single case, LK032.
+- **Bar 2, FOLLOW_UP precision:** 1/2 (0.50) FAIL on every basis. The denominator is only 2.
+- **Reported:** SAME_EPISODE 3/3; missed links 2/6; candidate recall 6/6.
+- The acceptance half is now used and cannot be reused for P1.
