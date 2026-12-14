@@ -529,3 +529,11 @@ no resumes.
 - **Bar 2, FOLLOW_UP precision:** 1/2 (0.50) FAIL on every basis. The denominator is only 2.
 - **Reported:** SAME_EPISODE 3/3; missed links 2/6; candidate recall 6/6.
 - The acceptance half is now used and cannot be reused for P1.
+
+## Owner ruling, 2026-12-14: P1 after the failed acceptance test
+
+- **(a)** P1 stays as a review-only proposer. Every proposal is confirmed by the owner (O8 B), and there is no automatic
+  confirmation.
+- **(c)** Build a new frozen set with more positive cases, so that a future test of the FOLLOW_UP precision bar has
+  enough proposals to judge. The P1 freeze (`e3c01ed`) and the bars (`1b3c5f6`) stay unchanged. Pairs already used in
+  replay-v1 are excluded.
