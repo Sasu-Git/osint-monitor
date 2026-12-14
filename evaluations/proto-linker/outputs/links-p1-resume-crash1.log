@@ -1,0 +1,61 @@
+P0 done 61 loose candidates
+LK039 DIFFERENT ok 55.3
+LK045 FOLLOW_UP_SAME_STORYLINE ok 71.8
+LK047 DIFFERENT ok 83.2
+LK050 DIFFERENT ok 40.6
+LK052 DIFFERENT ok 24.3
+LK053 DIFFERENT ok 44.1
+LK054 DIFFERENT ok 31.3
+LK056 FOLLOW_UP_SAME_STORYLINE ok 69.1
+LK058 PENDING quote_not_verbatim 83.1
+LK059 DIFFERENT ok 46.9
+LK061 DIFFERENT ok 52.3
+LK063 DIFFERENT ok 121.3
+LK064 DIFFERENT ok 57.1
+LK066 DIFFERENT ok 27.6
+LK067 DIFFERENT ok 27.3
+LK068 FOLLOW_UP_SAME_STORYLINE ok 93.9
+LK069 DIFFERENT ok 33.2
+LK070 DIFFERENT ok 23.1
+LK073 DIFFERENT ok 42.1
+LK074 DIFFERENT ok 26.1
+LK075 FOLLOW_UP_SAME_STORYLINE ok 19.5
+Traceback (most recent call last):
+  File "C:\Users\EugenioVardiero\osint-monitor-protolink\evaluations\proto-linker\run_links.py", line 79, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\EugenioVardiero\osint-monitor-protolink\evaluations\proto-linker\run_links.py", line 68, in main
+    r = P.p1_propose(case["a"]["items"], case["b"]["items"], p0[cid]["passages"], p0[cid]["gap_days"])
+  File "C:\Users\EugenioVardiero\osint-monitor-protolink\evaluations\proto-linker\proposers.py", line 90, in p1_propose
+    r = call_ollama(msgs)
+  File "C:\Users\EugenioVardiero\osint-monitor-protolink\evaluations\proto-linker\proposers.py", line 80, in call_ollama
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Python314\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 1350, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 1325, in do_open
+    r = h.getresponse()
+  File "C:\Python314\Lib\http\client.py", line 1450, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host

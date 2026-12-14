@@ -29,6 +29,7 @@ def pair_context(conn, snap, hubs, key):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--p1", action="store_true")
+    ap.add_argument("--resume", action="store_true", help="append only cases missing from links-p1.jsonl")
     a = ap.parse_args()
     OUT.mkdir(exist_ok=True)
     dev = load_links_dev()
@@ -52,9 +53,13 @@ def main():
         samp.start()
         t_start = time.perf_counter()
         rows = []
-        with open(OUT / "links-p1.jsonl", "w", encoding="utf-8", newline="\n") as f:
+        done = set()
+        if a.resume:
+            done = {json.loads(x)["case"] for x in (OUT / "links-p1.jsonl").read_text(encoding="utf-8").splitlines()
+                    if json.loads(x).get("label") != "NOT_RUN"}
+        with open(OUT / "links-p1.jsonl", "a" if a.resume else "w", encoding="utf-8", newline="\n") as f:
             for cid in sorted(dev):
-                if not p0[cid]["loose"]:
+                if not p0[cid]["loose"] or cid in done:
                     continue
                 if time.perf_counter() - t_start > P1_BUDGET_S:
                     f.write(json.dumps({"case": cid, "label": "NOT_RUN", "status": "time_budget"}) + "\n")
@@ -66,7 +71,7 @@ def main():
                 rows.append(r)
                 print(cid, r["label"], r["status"], round(r["timing"]["wall_s"], 1), flush=True)
         meta = {"wall_total_s": round(time.perf_counter() - t_start, 1), "n_calls": len(rows), **samp.finish()}
-        (OUT / "links-p1-meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
+        (OUT / "links-p1-meta-resume.json" if a.resume else "links-p1-meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
         print(meta)
 
 

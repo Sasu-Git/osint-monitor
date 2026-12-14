@@ -1,0 +1,957 @@
+{
+ "HX005": {
+  "R": 1066,
+  "cands": {
+   "c1": {
+    "item_id": 15151,
+    "n_shared_principals": 1,
+    "t": "2026-10-18T17:02:21",
+    "emb_cos": 0.6300274133682251,
+    "gap_days": 10.302,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 12658,
+    "n_shared_principals": 1,
+    "t": "2026-10-15T13:17:11",
+    "emb_cos": 0.6185405850410461,
+    "gap_days": 13.458,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 24893,
+    "n_shared_principals": 1,
+    "t": "2026-10-28T21:05:10",
+    "emb_cos": 0.13755935430526733,
+    "gap_days": 0.133,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 24086,
+    "n_shared_principals": 1,
+    "t": "2026-10-28T08:01:54",
+    "emb_cos": 0.217580646276474,
+    "gap_days": 0.677,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 13043,
+    "n_shared_principals": 0,
+    "t": "2026-10-15T20:57:47",
+    "emb_cos": 0.118089959025383,
+    "gap_days": 13.138,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX006": {
+  "R": 1296,
+  "cands": {
+   "c1": {
+    "item_id": 5548,
+    "n_shared_principals": 0,
+    "t": "2026-10-07T09:59:13",
+    "emb_cos": 0.10267100483179092,
+    "gap_days": 26.778,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 18956,
+    "n_shared_principals": 1,
+    "t": "2026-10-21T19:02:48",
+    "emb_cos": 0.3241998553276062,
+    "gap_days": 12.401,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 3194,
+    "n_shared_principals": 0,
+    "t": "2026-10-05T19:02:44",
+    "emb_cos": 0.7032667994499207,
+    "gap_days": 28.401,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 21088,
+    "n_shared_principals": 1,
+    "t": "2026-10-23T18:47:05",
+    "emb_cos": 0.2741166353225708,
+    "gap_days": 10.412,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 22980,
+    "n_shared_principals": 0,
+    "t": "2026-10-26T14:48:54",
+    "emb_cos": 0.6461993455886841,
+    "gap_days": 7.577,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX009": {
+  "R": 701,
+  "cands": {
+   "c1": {
+    "item_id": 8863,
+    "n_shared_principals": 0,
+    "t": "2026-10-13T09:02:40",
+    "emb_cos": -0.10864470154047012,
+    "gap_days": 5.957,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 14247,
+    "n_shared_principals": 2,
+    "t": "2026-10-16T16:53:28",
+    "emb_cos": 0.7232444882392883,
+    "gap_days": 2.63,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 14957,
+    "n_shared_principals": 1,
+    "t": "2026-10-18T12:00:02",
+    "emb_cos": 0.6602767705917358,
+    "gap_days": 0.834,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 14219,
+    "n_shared_principals": 0,
+    "t": "2026-10-16T16:19:23",
+    "emb_cos": 0.6441476345062256,
+    "gap_days": 2.654,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 14248,
+    "n_shared_principals": 2,
+    "t": "2026-10-16T16:48:27",
+    "emb_cos": 0.4598482549190521,
+    "gap_days": 2.634,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX010": {
+  "R": 711,
+  "cands": {
+   "c1": {
+    "item_id": 5211,
+    "n_shared_principals": 0,
+    "t": "2026-10-07T00:10:56",
+    "emb_cos": 0.03910582512617111,
+    "gap_days": 12.39,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 780,
+    "n_shared_principals": 2,
+    "t": "2026-09-28T07:40:22",
+    "emb_cos": 0.4117678999900818,
+    "gap_days": 21.078,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 604,
+    "n_shared_principals": 2,
+    "t": "2026-09-26T19:40:14",
+    "emb_cos": 0.5176917314529419,
+    "gap_days": 22.578,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 14697,
+    "n_shared_principals": 0,
+    "t": "2026-10-17T07:16:45",
+    "emb_cos": 0.858576774597168,
+    "gap_days": 2.094,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 4142,
+    "n_shared_principals": 0,
+    "t": "2026-10-06T10:47:21",
+    "emb_cos": 0.728939950466156,
+    "gap_days": 12.948,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX012": {
+  "R": 1357,
+  "cands": {
+   "c1": {
+    "item_id": 23673,
+    "n_shared_principals": 1,
+    "t": "2026-10-27T14:46:22",
+    "emb_cos": 0.7319066524505615,
+    "gap_days": 8.188,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 25631,
+    "n_shared_principals": 2,
+    "t": "2026-10-29T18:09:28",
+    "emb_cos": 0.45813778042793274,
+    "gap_days": 6.047,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 25745,
+    "n_shared_principals": 2,
+    "t": "2026-10-29T18:52:30",
+    "emb_cos": 0.5747420787811279,
+    "gap_days": 6.017,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 18352,
+    "n_shared_principals": 0,
+    "t": "2026-10-21T10:02:03",
+    "emb_cos": 0.08547361940145493,
+    "gap_days": 14.385,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 29830,
+    "n_shared_principals": 1,
+    "t": "2026-11-04T14:02:08",
+    "emb_cos": 0.77984619140625,
+    "gap_days": 0.219,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX014": {
+  "R": 1701,
+  "cands": {
+   "c1": {
+    "item_id": 11166,
+    "n_shared_principals": 1,
+    "t": "2026-10-14T16:15:58",
+    "emb_cos": 0.5618978142738342,
+    "gap_days": 28.49,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 3123,
+    "n_shared_principals": 0,
+    "t": "2026-10-05T17:26:26",
+    "emb_cos": 0.6982582807540894,
+    "gap_days": 37.441,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 20246,
+    "n_shared_principals": 1,
+    "t": "2026-10-23T05:07:28",
+    "emb_cos": 0.4575451612472534,
+    "gap_days": 19.954,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 19137,
+    "n_shared_principals": 0,
+    "t": "2026-10-21T21:49:07",
+    "emb_cos": 0.33812180161476135,
+    "gap_days": 21.259,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 33391,
+    "n_shared_principals": 0,
+    "t": "2026-11-07T00:32:13",
+    "emb_cos": 0.6978376507759094,
+    "gap_days": 5.146,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX016": {
+  "R": 1474,
+  "cands": {
+   "c1": {
+    "item_id": 30012,
+    "n_shared_principals": 0,
+    "t": "2026-11-04T16:17:15",
+    "emb_cos": 0.6775243878364563,
+    "gap_days": 2.843,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 27472,
+    "n_shared_principals": 0,
+    "t": "2026-11-02T09:01:43",
+    "emb_cos": 0.6930644512176514,
+    "gap_days": 5.146,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 30217,
+    "n_shared_principals": 1,
+    "t": "2026-11-04T19:17:23",
+    "emb_cos": 0.1782856285572052,
+    "gap_days": 2.718,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 29600,
+    "n_shared_principals": 1,
+    "t": "2026-11-04T11:32:04",
+    "emb_cos": 0.3335200846195221,
+    "gap_days": 3.042,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 11157,
+    "n_shared_principals": 0,
+    "t": "2026-10-14T16:02:10",
+    "emb_cos": 0.058581650257110596,
+    "gap_days": 23.854,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX017": {
+  "R": 1395,
+  "cands": {
+   "c1": {
+    "item_id": 4419,
+    "n_shared_principals": 0,
+    "t": "2026-10-06T13:47:12",
+    "emb_cos": 0.6980880498886108,
+    "gap_days": 30.741,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 22223,
+    "n_shared_principals": 0,
+    "t": "2026-10-25T17:02:18",
+    "emb_cos": 0.7036746740341187,
+    "gap_days": 11.605,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 31291,
+    "n_shared_principals": 1,
+    "t": "2026-11-05T15:35:51",
+    "emb_cos": 0.385284423828125,
+    "gap_days": 0.665,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 11285,
+    "n_shared_principals": 0,
+    "t": "2026-10-14T17:03:19",
+    "emb_cos": 0.07418251037597656,
+    "gap_days": 22.604,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 30817,
+    "n_shared_principals": 1,
+    "t": "2026-11-05T09:02:07",
+    "emb_cos": 0.5019856691360474,
+    "gap_days": 0.939,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX018": {
+  "R": 2162,
+  "cands": {
+   "c1": {
+    "item_id": 44124,
+    "n_shared_principals": 0,
+    "t": "2026-11-14T01:46:54",
+    "emb_cos": 0.08538270741701126,
+    "gap_days": 7.438,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 40863,
+    "n_shared_principals": 0,
+    "t": "2026-11-12T05:02:04",
+    "emb_cos": 0.7649645209312439,
+    "gap_days": 9.302,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 21480,
+    "n_shared_principals": 1,
+    "t": "2026-10-24T11:02:14",
+    "emb_cos": 0.663722574710846,
+    "gap_days": 28.052,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 40978,
+    "n_shared_principals": 0,
+    "t": "2026-11-12T06:32:11",
+    "emb_cos": 0.7605154514312744,
+    "gap_days": 9.239,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 48905,
+    "n_shared_principals": 1,
+    "t": "2026-11-17T01:31:47",
+    "emb_cos": 0.6702378988265991,
+    "gap_days": 4.448,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX021": {
+  "R": 144,
+  "cands": {
+   "c1": {
+    "item_id": 1230,
+    "n_shared_principals": 1,
+    "t": "2026-09-29T21:24:07",
+    "emb_cos": 0.6001369953155518,
+    "gap_days": 4.091,
+    "p0": {
+     "label": "FOLLOW_UP_SAME_STORYLINE",
+     "passages": [
+      {
+       "kind": "response",
+       "side": "B",
+       "item_id": 6015,
+       "sentence": "Junior Aguirre: \"Hay una crítica directa contra las decisiones de Netanyahu tras el 7-O\"",
+       "cue": "tras el",
+       "anchors": [
+        "netanyahu"
+       ]
+      }
+     ]
+    }
+   },
+   "c2": {
+    "item_id": 2000,
+    "n_shared_principals": 1,
+    "t": "2026-10-03T04:58:43",
+    "emb_cos": 0.4960442781448364,
+    "gap_days": 0.775,
+    "p0": {
+     "label": "FOLLOW_UP_SAME_STORYLINE",
+     "passages": [
+      {
+       "kind": "response",
+       "side": "B",
+       "item_id": 6015,
+       "sentence": "Junior Aguirre: \"Hay una crítica directa contra las decisiones de Netanyahu tras el 7-O\"",
+       "cue": "tras el",
+       "anchors": [
+        "netanyahu"
+       ]
+      }
+     ]
+    }
+   },
+   "c3": {
+    "item_id": 1905,
+    "n_shared_principals": 0,
+    "t": "2026-10-02T14:00:30",
+    "emb_cos": 0.08322951197624207,
+    "gap_days": 1.399,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 1683,
+    "n_shared_principals": 1,
+    "t": "2026-10-01T17:23:12",
+    "emb_cos": 0.335904061794281,
+    "gap_days": 2.258,
+    "p0": {
+     "label": "FOLLOW_UP_SAME_STORYLINE",
+     "passages": [
+      {
+       "kind": "response",
+       "side": "B",
+       "item_id": 6015,
+       "sentence": "Junior Aguirre: \"Hay una crítica directa contra las decisiones de Netanyahu tras el 7-O\"",
+       "cue": "tras el",
+       "anchors": [
+        "netanyahu"
+       ]
+      }
+     ]
+    }
+   },
+   "c5": {
+    "item_id": 1261,
+    "n_shared_principals": 0,
+    "t": "2026-09-29T23:49:18",
+    "emb_cos": 0.6025258302688599,
+    "gap_days": 3.99,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX023": {
+  "R": 1557,
+  "cands": {
+   "c1": {
+    "item_id": 23672,
+    "n_shared_principals": 0,
+    "t": "2026-10-27T14:46:26",
+    "emb_cos": 0.17451469600200653,
+    "gap_days": 14.021,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 27304,
+    "n_shared_principals": 1,
+    "t": "2026-11-02T05:55:31",
+    "emb_cos": -0.006554093211889267,
+    "gap_days": 8.39,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 2765,
+    "n_shared_principals": 0,
+    "t": "2026-10-02T12:00:00",
+    "emb_cos": 0.5861577391624451,
+    "gap_days": 39.137,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 35015,
+    "n_shared_principals": 0,
+    "t": "2026-11-08T12:32:05",
+    "emb_cos": 0.5942109823226929,
+    "gap_days": 2.115,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 27558,
+    "n_shared_principals": 1,
+    "t": "2026-11-02T10:58:06",
+    "emb_cos": 0.09834856539964676,
+    "gap_days": 8.18,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX024": {
+  "R": 2100,
+  "cands": {
+   "c1": {
+    "item_id": 53479,
+    "n_shared_principals": 1,
+    "t": "2026-11-19T17:58:38",
+    "emb_cos": 0.5930300951004028,
+    "gap_days": 0.342,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 4131,
+    "n_shared_principals": 2,
+    "t": "2026-10-06T10:44:06",
+    "emb_cos": 0.6990401744842529,
+    "gap_days": 44.644,
+    "p0": {
+     "label": "FOLLOW_UP_SAME_STORYLINE",
+     "passages": [
+      {
+       "kind": "response",
+       "side": "B",
+       "item_id": 55828,
+       "sentence": "Flavio Bolsonaro left Brazil after the vote andnow resides in Florida.",
+       "cue": "after the",
+       "anchors": [
+        "bolsonaro"
+       ]
+      }
+     ]
+    }
+   },
+   "c3": {
+    "item_id": 9406,
+    "n_shared_principals": 1,
+    "t": "2026-10-13T14:45:33",
+    "emb_cos": 0.7979835271835327,
+    "gap_days": 37.476,
+    "p0": {
+     "label": "FOLLOW_UP_SAME_STORYLINE",
+     "passages": [
+      {
+       "kind": "response",
+       "side": "B",
+       "item_id": 55828,
+       "sentence": "Flavio Bolsonaro left Brazil after the vote andnow resides in Florida.",
+       "cue": "after the",
+       "anchors": [
+        "bolsonaro"
+       ]
+      }
+     ]
+    }
+   },
+   "c4": {
+    "item_id": 49395,
+    "n_shared_principals": 0,
+    "t": "2026-11-17T08:47:02",
+    "emb_cos": 0.052820876240730286,
+    "gap_days": 2.725,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 26793,
+    "n_shared_principals": 0,
+    "t": "2026-10-31T08:29:16",
+    "emb_cos": 0.7947656512260437,
+    "gap_days": 19.737,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX026": {
+  "R": 1776,
+  "cands": {
+   "c1": {
+    "item_id": 37447,
+    "n_shared_principals": 2,
+    "t": "2026-11-10T05:31:42",
+    "emb_cos": 0.422415167093277,
+    "gap_days": 3.887,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 25573,
+    "n_shared_principals": 2,
+    "t": "2026-10-29T17:37:31",
+    "emb_cos": 0.5207123756408691,
+    "gap_days": 15.383,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 3028,
+    "n_shared_principals": 2,
+    "t": "2026-10-05T15:33:16",
+    "emb_cos": 0.7249423861503601,
+    "gap_days": 39.469,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 35852,
+    "n_shared_principals": 0,
+    "t": "2026-11-09T09:02:23",
+    "emb_cos": 0.15126456320285797,
+    "gap_days": 4.741,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 38476,
+    "n_shared_principals": 1,
+    "t": "2026-11-10T19:47:18",
+    "emb_cos": 0.6949549317359924,
+    "gap_days": 3.293,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX029": {
+  "R": 619,
+  "cands": {
+   "c1": {
+    "item_id": 12497,
+    "n_shared_principals": 0,
+    "t": "2026-10-15T11:17:31",
+    "emb_cos": 0.13286234438419342,
+    "gap_days": 0.293,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 8550,
+    "n_shared_principals": 1,
+    "t": "2026-10-12T20:49:45",
+    "emb_cos": 0.7120152115821838,
+    "gap_days": 2.896,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 5906,
+    "n_shared_principals": 0,
+    "t": "2026-10-07T16:14:56",
+    "emb_cos": 0.6742856502532959,
+    "gap_days": 8.086,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 10166,
+    "n_shared_principals": 1,
+    "t": "2026-10-13T23:30:19",
+    "emb_cos": 0.6850393414497375,
+    "gap_days": 1.784,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 4904,
+    "n_shared_principals": 0,
+    "t": "2026-10-06T19:55:39",
+    "emb_cos": 0.7845906019210815,
+    "gap_days": 8.933,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ },
+ "HX030": {
+  "R": 327,
+  "cands": {
+   "c1": {
+    "item_id": 3618,
+    "n_shared_principals": 0,
+    "t": "2026-10-06T02:54:31",
+    "emb_cos": 0.6106278896331787,
+    "gap_days": 0.432,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c2": {
+    "item_id": 2483,
+    "n_shared_principals": 1,
+    "t": "2026-10-02T17:29:38",
+    "emb_cos": 0.37495285272598267,
+    "gap_days": 3.825,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c3": {
+    "item_id": 1961,
+    "n_shared_principals": 0,
+    "t": "2026-10-02T16:38:57",
+    "emb_cos": 0.1562664657831192,
+    "gap_days": 3.86,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c4": {
+    "item_id": 4160,
+    "n_shared_principals": 1,
+    "t": "2026-10-06T10:40:10",
+    "emb_cos": 0.5338808298110962,
+    "gap_days": 0.109,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   },
+   "c5": {
+    "item_id": 968,
+    "n_shared_principals": 0,
+    "t": "2026-09-28T20:45:52",
+    "emb_cos": 0.6083025932312012,
+    "gap_days": 7.689,
+    "p0": {
+     "label": "PENDING",
+     "passages": []
+    }
+   }
+  }
+ }
+}

@@ -10,7 +10,8 @@ import evidence as EV
 import prompt as PR
 from common import norm_ws
 
-OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
+import os
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434/api/chat")
 
 
 # ---------------------------------------------------------------- P0
