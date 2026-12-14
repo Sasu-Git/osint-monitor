@@ -1,0 +1,490 @@
+{
+ "model": "qwen3:4b",
+ "prompt_version": "l1-v1",
+ "options": {
+  "temperature": 0,
+  "seed": 0,
+  "num_ctx": 8192,
+  "num_predict": 300
+ },
+ "system_sha256": "a047d4e2b892ee0f5376d1f9fc791f0f9b20dd9ec2eba3034058592619766cf2",
+ "cases": {
+  "LN001": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Iran issues serious warning to US military forces in Middle East",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Iran issues serious warning to US military forces in Middle East\"\n}",
+   "wall_s": 55.65,
+   "ollama_total_s": 55.58,
+   "load_s": 17.43,
+   "prompt_tokens": 656,
+   "gen_tokens": 37,
+   "rss_mb": {
+    "ollama app.exe:24104": 5.7,
+    "ollama.exe:33096": 37.0,
+    "llama-server.exe:5404": 3671.3
+   }
+  },
+  "LN003": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Iran claims Strait of Hormuz control, warns US warships against entering Persian Gulf amid fresh strike threat",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Iran claims Strait of Hormuz control, warns US warships against entering Persian Gulf amid fresh strike threat\"\n}",
+   "wall_s": 26.75,
+   "ollama_total_s": 26.72,
+   "load_s": 0.03,
+   "prompt_tokens": 697,
+   "gen_tokens": 46,
+   "rss_mb": {
+    "ollama app.exe:24104": 10.4,
+    "ollama.exe:33096": 37.6,
+    "llama-server.exe:5404": 3771.3
+   }
+  },
+  "LN005": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "North Korea fires 'around a dozen' ballistic missiles amid rising tensions with South Korea",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"North Korea fires 'around a dozen' ballistic missiles amid rising tensions with South Korea\"\n}",
+   "wall_s": 34.85,
+   "ollama_total_s": 34.84,
+   "load_s": 0.01,
+   "prompt_tokens": 912,
+   "gen_tokens": 42,
+   "rss_mb": {
+    "ollama app.exe:24104": 10.8,
+    "ollama.exe:33096": 37.7,
+    "llama-server.exe:5404": 3879.0
+   }
+  },
+  "LN007": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Trump's AI rebrand causes 'unprecedented' demand for Slovenian website names",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Trump's AI rebrand causes 'unprecedented' demand for Slovenian website names\"\n}",
+   "wall_s": 18.67,
+   "ollama_total_s": 18.67,
+   "load_s": 0.02,
+   "prompt_tokens": 491,
+   "gen_tokens": 42,
+   "rss_mb": {
+    "ollama app.exe:24104": 10.6,
+    "ollama.exe:33096": 37.9,
+    "llama-server.exe:5404": 4013.1,
+    "ollama.exe:26960": 14.3
+   }
+  },
+  "LN009": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "The United Nations chief called on countries on Monday to impose binding rules on the use of 'merciless' lethal autonomous weapons systems, often dubbed 'killer robots', on the battlefield.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"The United Nations chief called on countries on Monday to impose binding rules on the use of 'merciless' lethal autonomous weapons systems, often dubbed 'killer robots', on the battlefield.\"\n}",
+   "wall_s": 31.33,
+   "ollama_total_s": 31.32,
+   "load_s": 0.01,
+   "prompt_tokens": 770,
+   "gen_tokens": 61,
+   "rss_mb": {
+    "ollama app.exe:24104": 10.7,
+    "ollama.exe:33096": 38.1,
+    "llama-server.exe:5404": 4014.8
+   }
+  },
+  "LN013": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Polonia, quindicenne uccide una persona e ne ferisce altre due in una scuola elementare",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Polonia, quindicenne uccide una persona e ne ferisce altre due in una scuola elementare\"\n}",
+   "wall_s": 46.4,
+   "ollama_total_s": 46.4,
+   "load_s": 0.02,
+   "prompt_tokens": 1207,
+   "gen_tokens": 50,
+   "rss_mb": {
+    "ollama app.exe:24104": 10.9,
+    "ollama.exe:33096": 38.1,
+    "llama-server.exe:5404": 4173.7
+   }
+  },
+  "LN019": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "The EU has committed to supporting Ukraine's goal of closing accession talks by the end of 2028, but says reforms must accelerate to meet that objective.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"The EU has committed to supporting Ukraine's goal of closing accession talks by the end of 2028, but says reforms must accelerate to meet that objective.\"\n}",
+   "wall_s": 18.55,
+   "ollama_total_s": 18.55,
+   "load_s": 0.01,
+   "prompt_tokens": 431,
+   "gen_tokens": 58,
+   "rss_mb": {
+    "ollama app.exe:24104": 11.0,
+    "ollama.exe:33096": 38.3,
+    "llama-server.exe:5404": 4350.6
+   }
+  },
+  "LN021": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Ethiopian gov’t-aligned group claims close to full control of Tigray region",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Ethiopian gov’t-aligned group claims close to full control of Tigray region\"\n}",
+   "wall_s": 30.44,
+   "ollama_total_s": 30.42,
+   "load_s": 0.02,
+   "prompt_tokens": 813,
+   "gen_tokens": 43,
+   "rss_mb": {
+    "ollama app.exe:24104": 11.0,
+    "ollama.exe:33096": 38.3,
+    "llama-server.exe:5404": 4351.5
+   }
+  },
+  "LN023": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "IAEA says it cannot verify whether an underground Iranian enrichment plant contains nuclear material.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"IAEA says it cannot verify whether an underground Iranian enrichment plant contains nuclear material.\"\n}",
+   "wall_s": 21.93,
+   "ollama_total_s": 21.92,
+   "load_s": 0.01,
+   "prompt_tokens": 636,
+   "gen_tokens": 41,
+   "rss_mb": {
+    "ollama app.exe:24104": 11.2,
+    "ollama.exe:33096": 38.5,
+    "llama-server.exe:5404": 4440.1
+   }
+  },
+  "LN024": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Vance ha scritto al segretario del Consiglio supremo per la sicurezza nazionale dell'Iran, Mohsen Rezaei, nel tentativo di far ripartire i negaoziati.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Vance ha scritto al segretario del Consiglio supremo per la sicurezza nazionale dell'Iran, Mohsen Rezaei, nel tentativo di far ripartire i negaoziati.\"\n}",
+   "wall_s": 28.54,
+   "ollama_total_s": 28.52,
+   "load_s": 0.02,
+   "prompt_tokens": 613,
+   "gen_tokens": 72,
+   "rss_mb": {
+    "ollama app.exe:24104": 12.8,
+    "ollama.exe:33096": 38.3,
+    "llama-server.exe:5404": 4447.0,
+    "ollama.exe:30936": 16.2
+   }
+  },
+  "LN027": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "China has upgraded its VT-4 series main battle tank with cutting-edge technologies aimed at the international market, newly surfaced photos show ahead of the country’s premier defence exhibition in Zhuhai.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"China has upgraded its VT-4 series main battle tank with cutting-edge technologies aimed at the international market, newly surfaced photos show ahead of the country’s premier defence exhibition in Zhuhai.\"\n}",
+   "wall_s": 47.48,
+   "ollama_total_s": 47.42,
+   "load_s": 0.14,
+   "prompt_tokens": 547,
+   "gen_tokens": 63,
+   "rss_mb": {}
+  },
+  "LN029": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Polish PM Donald Tusk calls for restraint, urging unity after deadly Krakow attack linked to far-right ideology.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Polish PM Donald Tusk calls for restraint, urging unity after deadly Krakow attack linked to far-right ideology.\"\n}",
+   "wall_s": 59.78,
+   "ollama_total_s": 59.77,
+   "load_s": 0.07,
+   "prompt_tokens": 888,
+   "gen_tokens": 48,
+   "rss_mb": {}
+  },
+  "LN032": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "The US cut Cuba off from the worlds oil. Now it runs on American fuel.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"The US cut Cuba off from the worlds oil. Now it runs on American fuel.\"\n}",
+   "wall_s": 53.2,
+   "ollama_total_s": 53.12,
+   "load_s": 0.02,
+   "prompt_tokens": 599,
+   "gen_tokens": 42,
+   "rss_mb": {}
+  },
+  "LN033": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Civilians in Sudan’s El Obeid live in constant fear of drone attacks by the Rapid Support Forces (RSF) and of a wave of arbitrary arrests by the Sudanese Armed Forces (SAF), UN-appointed independent investigators said on Wednesday.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Civilians in Sudan’s El Obeid live in constant fear of drone attacks by the Rapid Support Forces (RSF) and of a wave of arbitrary arrests by the Sudanese Armed Forces (SAF), UN-appointed independent investigators said on Wednesday.\"\n}",
+   "wall_s": 50.02,
+   "ollama_total_s": 49.96,
+   "load_s": 0.03,
+   "prompt_tokens": 600,
+   "gen_tokens": 76,
+   "rss_mb": {}
+  },
+  "LN036": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "A newly released photograph in a US intelligence report has offered a rare glimpse of what is widely believed to be China’s secret Shenlong spaceplane in orbit, showing its payload bay doors open.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"A newly released photograph in a US intelligence report has offered a rare glimpse of what is widely believed to be China’s secret Shenlong spaceplane in orbit, showing its payload bay doors open.\"\n}",
+   "wall_s": 49.99,
+   "ollama_total_s": 49.99,
+   "load_s": 0.3,
+   "prompt_tokens": 469,
+   "gen_tokens": 63,
+   "rss_mb": {
+    "ollama app.exe:24104": 13.1,
+    "ollama.exe:33096": 37.1,
+    "llama-server.exe:5404": 3231.5,
+    "ollama.exe:34448": 14.4
+   }
+  },
+  "LN037": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Los hutíes de Yemen aseguran haber atacado con misiles el aeropuerto de Riad e instalaciones petroleras saudíes",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Los hutíes de Yemen aseguran haber atacado con misiles el aeropuerto de Riad e instalaciones petroleras saudíes\"\n}",
+   "wall_s": 65.45,
+   "ollama_total_s": 65.38,
+   "load_s": 0.03,
+   "prompt_tokens": 854,
+   "gen_tokens": 58,
+   "rss_mb": {}
+  },
+  "LN039": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Smoke from wildfires killed 3,500 people in Indonesia in September: Report",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Smoke from wildfires killed 3,500 people in Indonesia in September: Report\"\n}",
+   "wall_s": 54.12,
+   "ollama_total_s": 53.81,
+   "load_s": 0.2,
+   "prompt_tokens": 710,
+   "gen_tokens": 43,
+   "rss_mb": {
+    "ollama app.exe:24104": 12.5,
+    "ollama.exe:33096": 36.0,
+    "llama-server.exe:5404": 3456.1,
+    "ollama.exe:16692": 14.4
+   }
+  },
+  "LN040": {
+   "ok": true,
+   "lane": "NOTABLE",
+   "changes_assessment": "no",
+   "reason": "Real Madrid's Vinícius Jr sends surprise message to boy who lost his legs in Sudan's war",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"NOTABLE\",\n  \"changes_assessment\": \"no\",\n  \"reason\": \"Real Madrid's Vinícius Jr sends surprise message to boy who lost his legs in Sudan's war\"\n}",
+   "wall_s": 28.38,
+   "ollama_total_s": 28.35,
+   "load_s": 0.06,
+   "prompt_tokens": 573,
+   "gen_tokens": 47,
+   "rss_mb": {}
+  },
+  "LN041": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Drone strikes hit homes, UN premises in Sudans capital",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Drone strikes hit homes, UN premises in Sudans capital\"\n}",
+   "wall_s": 35.61,
+   "ollama_total_s": 35.55,
+   "load_s": 0.26,
+   "prompt_tokens": 803,
+   "gen_tokens": 38,
+   "rss_mb": {
+    "ollama app.exe:24104": 18.3,
+    "ollama.exe:33096": 35.7,
+    "llama-server.exe:5404": 3574.6,
+    "ollama.exe:19184": 14.4
+   }
+  },
+  "LN042": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "US FCC head says controversial Trump ads do not raise concerns",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"US FCC head says controversial Trump ads do not raise concerns\"\n  }",
+   "wall_s": 102.93,
+   "ollama_total_s": 102.92,
+   "load_s": 0.03,
+   "prompt_tokens": 431,
+   "gen_tokens": 38,
+   "rss_mb": {}
+  },
+  "LN043": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Houthi missile fired towards Riyadh damages skyscraper",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Houthi missile fired towards Riyadh damages skyscraper\"\n}",
+   "wall_s": 23.21,
+   "ollama_total_s": 23.11,
+   "load_s": 0.01,
+   "prompt_tokens": 584,
+   "gen_tokens": 36,
+   "rss_mb": {
+    "ollama app.exe:24104": 14.7,
+    "ollama.exe:33096": 20.8,
+    "llama-server.exe:5404": 2905.4
+   }
+  },
+  "LN044": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "La dirigente opositora venezolana María Corina Machado ha planteado la fecha del 24 de julio de 2027 como fecha para la celebracion de elecciones presidenciales en Venezuela, coincidiendo con el aniversario del nacimiento del líder independentista Simón Bolívar.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"La dirigente opositora venezolana María Corina Machado ha planteado la fecha del 24 de julio de 2027 como fecha para la celebracion de elecciones presidenciales en Venezuela, coincidiendo con el aniversario del nacimiento del líder independentista Simón Bolívar.\"\n}",
+   "wall_s": 57.05,
+   "ollama_total_s": 57.05,
+   "load_s": 0.02,
+   "prompt_tokens": 1227,
+   "gen_tokens": 95,
+   "rss_mb": {
+    "ollama app.exe:24104": 15.8,
+    "ollama.exe:33096": 16.9,
+    "llama-server.exe:5404": 2914.4,
+    "ollama.exe:34196": 16.6
+   }
+  },
+  "LN045": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Vance accusa Microsoft di frode sui visti, stop ai programmi sulle green card",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Vance accusa Microsoft di frode sui visti, stop ai programmi sulle green card\"\n}",
+   "wall_s": 55.65,
+   "ollama_total_s": 55.64,
+   "load_s": 0.06,
+   "prompt_tokens": 613,
+   "gen_tokens": 46,
+   "rss_mb": {
+    "ollama app.exe:24104": 16.0,
+    "ollama.exe:33096": 18.2,
+    "llama-server.exe:5404": 3238.7
+   }
+  },
+  "LN047": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Putin signs decree adding 15,500 troops to Russian army",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Putin signs decree adding 15,500 troops to Russian army\"\n}",
+   "wall_s": 26.47,
+   "ollama_total_s": 26.46,
+   "load_s": 0.01,
+   "prompt_tokens": 490,
+   "gen_tokens": 41,
+   "rss_mb": {
+    "ollama app.exe:24104": 16.2,
+    "ollama.exe:33096": 18.6,
+    "llama-server.exe:5404": 3383.0
+   }
+  },
+  "LN050": {
+   "ok": true,
+   "lane": "MAIN_UPDATE",
+   "changes_assessment": "yes",
+   "reason": "Vladimir Uglev, uno dei creatori del Novichok, è morto all'età di 81 anni.",
+   "quote_ok": null,
+   "has_quote": false,
+   "raw": "{\n  \"lane\": \"MAIN_UPDATE\",\n  \"changes_assessment\": \"yes\",\n  \"reason\": \"Vladimir Uglev, uno dei creatori del Novichok, è morto all'età di 81 anni.\"\n}",
+   "wall_s": 31.35,
+   "ollama_total_s": 31.34,
+   "load_s": 0.01,
+   "prompt_tokens": 602,
+   "gen_tokens": 53,
+   "rss_mb": {
+    "ollama app.exe:24104": 16.5,
+    "ollama.exe:33096": 18.6,
+    "llama-server.exe:5404": 3532.6
+   }
+  }
+ },
+ "stopped_early": false,
+ "models_ps": [
+  {
+   "name": "qwen3:4b",
+   "model": "qwen3:4b",
+   "size": 3888675552,
+   "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+     "qwen3"
+    ],
+    "parameter_size": "4.0B",
+    "quantization_level": "Q4_K_M"
+   },
+   "expires_at": "2026-12-14T10:59:57.375012+01:00",
+   "size_vram": 0,
+   "context_length": 8192,
+   "runner": "llamacpp"
+  }
+ ],
+ "elapsed_s": 1312.7
+}

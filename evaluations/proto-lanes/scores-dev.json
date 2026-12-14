@@ -1,0 +1,110 @@
+{
+ "n": 25,
+ "awaiting": {
+  "tp": 7,
+  "fp": 2,
+  "fn": 2,
+  "tn": 14,
+  "accuracy": 0.84
+ },
+ "awaiting_ablations": {
+  "threshold fixed 2 (no trigger raise)": 21,
+  "no O1 collapse, trigger raise": 21,
+  "stored source_count, trigger raise": 21,
+  "stored source_count, fixed 2": 21
+ },
+ "l0_sweep": {
+  "cases": 14,
+  "correct_by_N": {
+   "1": 10,
+   "2": 9,
+   "3": 7,
+   "4": 4,
+   "5": 3,
+   "6": 3,
+   "7": 3,
+   "8": 3
+  },
+  "N": 1
+ },
+ "L0 (rules)": {
+  "MAIN_UPDATE": {
+   "AWAITING_CORROBORATION": 1,
+   "NOTABLE": 1,
+   "MAIN_UPDATE": 9
+  },
+  "NOTABLE": {
+   "MAIN_UPDATE": 3,
+   "AWAITING_CORROBORATION": 1,
+   "NOTABLE": 1
+  },
+  "AWAITING_CORROBORATION": {
+   "AWAITING_CORROBORATION": 7,
+   "NOTABLE": 1,
+   "MAIN_UPDATE": 1
+  }
+ },
+ "L1 (qwen3:4b)": {
+  "MAIN_UPDATE": {
+   "AWAITING_CORROBORATION": 1,
+   "MAIN_UPDATE": 10
+  },
+  "NOTABLE": {
+   "MAIN_UPDATE": 3,
+   "AWAITING_CORROBORATION": 1,
+   "NOTABLE": 1
+  },
+  "AWAITING_CORROBORATION": {
+   "AWAITING_CORROBORATION": 7,
+   "MAIN_UPDATE": 2
+  }
+ },
+ "triggers": {
+  "T1": {
+   "owner": 0,
+   "detected": 0,
+   "hit": 0,
+   "miss": 0,
+   "extra": 0
+  },
+  "T2": {
+   "owner": 0,
+   "detected": 0,
+   "hit": 0,
+   "miss": 0,
+   "extra": 0
+  },
+  "T3": {
+   "owner": 2,
+   "detected": 2,
+   "hit": 2,
+   "miss": 0,
+   "extra": 0
+  },
+  "T4": {
+   "owner": 3,
+   "detected": 3,
+   "hit": 1,
+   "miss": 2,
+   "extra": 2
+  },
+  "T5": {
+   "owner": 1,
+   "detected": 1,
+   "hit": 0,
+   "miss": 1,
+   "extra": 1
+  },
+  "T7": {
+   "owner": 2,
+   "detected": 1,
+   "hit": 1,
+   "miss": 1,
+   "extra": 0
+  }
+ },
+ "changes_assessment": {
+  "L0 (derived: MAIN->yes, NOTABLE->no)": 10,
+  "L1 (own output)": 16
+ }
+}

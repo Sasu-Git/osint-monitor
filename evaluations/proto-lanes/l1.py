@@ -12,7 +12,8 @@ import subprocess
 import time
 import urllib.request
 
-OLLAMA = "http://127.0.0.1:11434"
+import os
+OLLAMA = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
 MODEL = "qwen3:4b"
 PROMPT_VERSION = "l1-v1"
 OPTIONS = {"temperature": 0, "seed": 0, "num_ctx": 8192, "num_predict": 300}
