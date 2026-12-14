@@ -503,3 +503,16 @@ Still later: numeric linker bars (after the candidate-recall run) and more T1 ce
 - The lanes prototype (`eval/proto-lanes` `ab689b8`): the AWAITING step got 21/25; MAIN vs NOTABLE is not separable by
   L0 or L1, so it stays an owner judgment.
 - Next: a P1 proposals-per-day load check on a snapshot copy, then freeze P1 before its one-time acceptance test.
+
+---
+
+## Owner ruling, 2026-12-14: P1 acceptance pass marks (set before the one-time test)
+
+- The bars were set before any acceptance read. False-link rate on gold DIFFERENT pairs must be <= 0.05, and FOLLOW_UP
+  proposal precision must be >= 0.70 (both point estimates).
+- The gate covers all acceptance links cases combined, with CANNOT_TELL excluded. Owner-first and agent-draft cases are
+  reported separately.
+- SAME_EPISODE and RECURRING precision, missed links, pending rate and candidate recall are reported but not gated.
+  A bar with a zero denominator is INCONCLUSIVE.
+- Load check (`caa2172`): the median is 25.5 candidates a day and P1 proposes about 1 link a day, so the cap of 20 is
+  never reached. Compute is 0.18-0.57 h a day on the laptop.
