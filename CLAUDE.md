@@ -8,6 +8,15 @@ The system collects signals from 40+ open sources across multiple intelligence d
 
 All of that is infrastructure. The actual product is **deduction**: a chain of reasoning from observed facts to predicted outcomes.
 
+## Current Scope (re-scope 2026-12-13)
+
+Product direction: `docs/upstream/RESCOPE-20261213-v2.md` (owner decisions O1-O9, section 7). In short:
+- surface developments in three lanes: main update, notable, awaiting corroboration;
+- occurrence -> storyline -> situation links that are evidence-backed, proposed by a model and confirmed by the owner, append-only; pending without direct evidence;
+- 2 independent evidence lineages by default, 3 when a logged trigger T1-T7 fires.
+
+Frozen: open-ended L2-L4 tuning (Development guard, Situation v2, topic classifier). Event type is an uncertain hint only: never state it as fact and never let it choose what surfaces. Design only: no code, schema or deployment change without separate owner approval.
+
 ## Analytical Philosophy
 
 ### Show evidence, not scores
