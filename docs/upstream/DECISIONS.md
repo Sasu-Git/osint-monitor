@@ -537,3 +537,19 @@ no resumes.
 - **(c)** Build a new frozen set with more positive cases, so that a future test of the FOLLOW_UP precision bar has
   enough proposals to judge. The P1 freeze (`e3c01ed`) and the bars (`1b3c5f6`) stay unchanged. Pairs already used in
   replay-v1 are excluded.
+
+## Result, 2026-12-18: P1 one-time score on replay-v2, bar 2 FAIL
+
+`eval/rescope-replay-v2`: labels frozen in `f704f70` (amendment A1, main-story rule).
+
+- **Gate, bar 2 (FOLLOW_UP precision):** 18/27 = 0.667, Wilson 95% CI 0.48–0.81. **FAIL** on both bases.
+- **What the 9 wrong FOLLOW_UPs really were:** SAME_EPISODE 4, DIFFERENT 4, RECURRING 1.
+- **Reported, not gated:**
+  - Any-link precision: 50/54. This measure was not pre-registered.
+  - SAME_EPISODE precision: 15/26. All 11 errors are really FOLLOW_UP.
+  - Bar 1: 4/70 in the sample, about 0.026 when weighted to the pool.
+  - Missed links in S2: 4/57.
+  - S3 controls: 15/15 DIFFERENT.
+- **Reading:** P1 separates "linked" from "not linked" well. Its errors are mostly in choosing between FOLLOW_UP and
+  SAME_EPISODE.
+- **Policy:** P1 stays review-only (O8 B), and nothing is confirmed automatically.
