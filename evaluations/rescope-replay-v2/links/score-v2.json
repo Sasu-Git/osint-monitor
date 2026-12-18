@@ -1,0 +1,205 @@
+[
+ {
+  "basis": "final (A1)",
+  "bar2": {
+   "k": 18,
+   "n": 27,
+   "precision": 0.667,
+   "ci": [
+    0.478,
+    0.814
+   ],
+   "pass": false,
+   "gold_of_proposed_FU": {
+    "SAME_EPISODE": 4,
+    "FOLLOW_UP_SAME_STORYLINE": 18,
+    "DIFFERENT": 4,
+    "RECURRING_SEPARATE_OCCURRENCE": 1
+   }
+  },
+  "precision_SAME_EPISODE": {
+   "k": 15,
+   "n": 26
+  },
+  "precision_RECURRING_SEPARATE_OCCURRENCE": {
+   "k": 0,
+   "n": 1
+  },
+  "any_link_precision": {
+   "k": 50,
+   "n": 54
+  },
+  "bar1_sample": {
+   "k": 4,
+   "n": 70,
+   "rate": 0.057,
+   "ci": [
+    0.022,
+    0.138
+   ],
+   "note": "sample over-represents P1 links (S1 = all proposals); see pool-weighted"
+  },
+  "bar1_pool_weighted": {
+   "false_links": 4,
+   "est_DIFFERENT_pairs": 151.6,
+   "rate": 0.026
+  },
+  "S2_missed_links": {
+   "k": 4,
+   "n": 57,
+   "by_label": {
+    "RECURRING_SEPARATE_OCCURRENCE": 2,
+    "FOLLOW_UP_SAME_STORYLINE": 2
+   },
+   "cases": [
+    "LV013",
+    "LV034",
+    "LV063",
+    "LV081"
+   ]
+  },
+  "S3_controls": {
+   "DIFFERENT": 15
+  },
+  "false_FU": [
+   [
+    "LV006",
+    "SAME_EPISODE"
+   ],
+   [
+    "LV019",
+    "DIFFERENT"
+   ],
+   [
+    "LV050",
+    "SAME_EPISODE"
+   ],
+   [
+    "LV069",
+    "SAME_EPISODE"
+   ],
+   [
+    "LV092",
+    "DIFFERENT"
+   ],
+   [
+    "LV100",
+    "SAME_EPISODE"
+   ],
+   [
+    "LV115",
+    "DIFFERENT"
+   ],
+   [
+    "LV123",
+    "DIFFERENT"
+   ],
+   [
+    "LV124",
+    "RECURRING_SEPARATE_OCCURRENCE"
+   ]
+  ]
+ },
+ {
+  "basis": "first answer",
+  "bar2": {
+   "k": 18,
+   "n": 27,
+   "precision": 0.667,
+   "ci": [
+    0.478,
+    0.814
+   ],
+   "pass": false,
+   "gold_of_proposed_FU": {
+    "SAME_EPISODE": 4,
+    "FOLLOW_UP_SAME_STORYLINE": 18,
+    "DIFFERENT": 4,
+    "RECURRING_SEPARATE_OCCURRENCE": 1
+   }
+  },
+  "precision_SAME_EPISODE": {
+   "k": 15,
+   "n": 26
+  },
+  "precision_RECURRING_SEPARATE_OCCURRENCE": {
+   "k": 0,
+   "n": 1
+  },
+  "any_link_precision": {
+   "k": 50,
+   "n": 54
+  },
+  "bar1_sample": {
+   "k": 4,
+   "n": 68,
+   "rate": 0.059,
+   "ci": [
+    0.023,
+    0.142
+   ],
+   "note": "sample over-represents P1 links (S1 = all proposals); see pool-weighted"
+  },
+  "bar1_pool_weighted": {
+   "false_links": 4,
+   "est_DIFFERENT_pairs": 145.8,
+   "rate": 0.027
+  },
+  "S2_missed_links": {
+   "k": 5,
+   "n": 57,
+   "by_label": {
+    "RECURRING_SEPARATE_OCCURRENCE": 3,
+    "FOLLOW_UP_SAME_STORYLINE": 2
+   },
+   "cases": [
+    "LV013",
+    "LV021",
+    "LV034",
+    "LV063",
+    "LV081"
+   ]
+  },
+  "S3_controls": {
+   "DIFFERENT": 15
+  },
+  "false_FU": [
+   [
+    "LV006",
+    "SAME_EPISODE"
+   ],
+   [
+    "LV019",
+    "DIFFERENT"
+   ],
+   [
+    "LV050",
+    "SAME_EPISODE"
+   ],
+   [
+    "LV069",
+    "SAME_EPISODE"
+   ],
+   [
+    "LV092",
+    "DIFFERENT"
+   ],
+   [
+    "LV100",
+    "SAME_EPISODE"
+   ],
+   [
+    "LV115",
+    "DIFFERENT"
+   ],
+   [
+    "LV123",
+    "DIFFERENT"
+   ],
+   [
+    "LV124",
+    "RECURRING_SEPARATE_OCCURRENCE"
+   ]
+  ]
+ }
+]
