@@ -1,0 +1,947 @@
+LV001:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Perù, Fujimori coordina con Rodríguez espulsione venezuelani irregolari
+
+    Perù, il Senato concede a Fujimori poteri legislativi su clima e sicurezza'
+  note: null
+LV002:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'South Africa''s ANC party on track to face ''nightmare'' losses in municipal elections
+
+    Sudáfrica castiga al partido de Mandela en unas municipales que abren una nueva batalla por el poder local'
+  note: null
+LV003:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'EU gives top human rights award to ICC amid Trump sanctions
+
+    El Tribunal Penal Internacional, premio Sájarov 2026 del Parlamento Europeo'
+  note: null
+LV004:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'Crypto giant Binance hit by $6.3bn hack suspected to be largest in history
+
+    Binance sufre el mayor robo de criptomonedas de la historia, que expertos atribuyen a Corea del Norte'
+  note: null
+LV005:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Canada fast-tracking oil pipeline designed to diversify economy away from US
+
+    Canada: Alberta votes on holding independence referendum'
+  note: null
+LV006:
+  label: SAME_EPISODE
+  confidence: medium
+  passage: 'Xi-Trump dinner puts US tech titans in spotlight – what does it mean for China ties?
+
+    ‘Hold the status quo’? US Congress reviews Xi-Trump summit outcomes'
+  note: null
+LV007:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'British comedian Russell Brand found guilty of rape, sexual assault
+
+    Russell Brand sentenced to 10 years, 6 months for rape and sexual assault'
+  note: null
+LV008:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'Egypt to provide ‘necessary’ support to Saudi Arabia amid Houthi attacks
+
+    Houthis accuse Saudi Arabia of strikes that killed 3 including a child, and other Mideast news'
+  note: Egypt's defense pledge and reports of Saudi strikes and domestic executions describe separate actions.
+LV009:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Juicio contra el actor Russell Brand por violación: Fiscalía lo acusa de ser un “depredador sexual implacable”
+
+    Condenado a diez años y medio de prisión por violación y agresión sexual el cómico y actor Russell Brand'
+  note: null
+LV010:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'William e Kate in metropolitana a Mumbai: il tour indiano per la coppia reale
+
+    William and Kate meet Indian Prime Minister Modi in New Delhi'
+  note: null
+LV011:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'El actor y comediante británico Russell Brand es declarado culpable de violación y agresión sexual
+
+    Russell Brand sentenced to 10 years, 6 months for rape and sexual assault'
+  note: null
+LV012:
+  label: DIFFERENT
+  confidence: high
+  passage: 'France: Student protesters want to ''keep the pressure up on the government''
+
+    NATO says allies seek lasting end to Ukraine war ahead of Abu Dhabi talks'
+  note: null
+LV013:
+  label: RECURRING_SEPARATE_OCCURRENCE
+  confidence: medium
+  passage: 'Jaishankar extends national day greetings to Cambodia, hails strong civilisational ties
+
+    Jaishankar extends national day greetings to Lebanon, expresses desire to deepen bilateral ties'
+  note: The same minister repeats a national-day greeting for a different country.
+LV014:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Hegseth to cut number of US general and admiral positions by 20%
+
+    Boeing wins Navy next-gen fighter F/A-XX competition'
+  note: null
+LV015:
+  label: DIFFERENT
+  confidence: high
+  passage: 'UK, Germany to launch partnership to counter cyberattacks as Burnham visits Berlin
+
+    Burnham se muestra abierto a recuperar la libertad de movimiento de personas entre el Reino Unido y la UE'
+  note: null
+LV016:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Melania Trump ‘secured ceasefire’ in Ukrainian city Oleshky: White House
+
+    White House reportedly discussing Howard Lutnick''s future as Commerce secretary'
+  note: null
+LV017:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Xi-Trump dinner puts US tech titans in spotlight – what does it mean for China ties?
+
+    White House names nominees for SPACECOM, Navy No. 2'
+  note: null
+LV018:
+  label: DIFFERENT
+  confidence: high
+  passage: 'European Council of 15-16 October 2026 - Invitation letter by President António Costa to the members of the European
+    Council
+
+    Christa Pike rompe il silenzio, ''ho dolore nel corpo e nell''anima'''
+  note: null
+LV019:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Carney unveils budget to strengthen Canadas economy as Trumps trade war continues
+
+    China and Canada agree fresh tariff reliefs as thaw continues with Xi-Carney meeting'
+  note: null
+LV020:
+  label: DIFFERENT
+  confidence: high
+  passage: 'China and Canada agree fresh tariff reliefs as thaw continues with Xi-Carney meeting
+
+    Canada’s PM appears next to Trump impersonator at press dinner'
+  note: null
+LV021:
+  label: CANNOT_TELL
+  confidence: low
+  passage: 'Daily News 22 / 10 / 2026
+
+    Daily News 11 / 11 / 2026'
+  note: 'Dated Daily News editions and meeting advisories recur on separate dates. [Amendment A1 2026-12-18: main-story rule;
+    was RECURRING_SEPARATE_OCCURRENCE]'
+LV022:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Israeli opposition accuses Netanyahu of attempted ‘coup’
+
+    Rivals call for investigation into reports that PM''s office tried to frame Arab parties.
+
+    Netanyahu is playing with the fire that killed Rabin'
+  note: Both sides discuss Netanyahu’s treatment of Arab parties. B is commentary and does not identify the specific alleged
+    plot.
+LV023:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Presidenziali in Brasile, Flavio Bolsonaro a sorpresa supera Lula di 2 punti. Si va al ballottaggio
+
+    Defeated Brazilian candidate Flavio Bolsonaro''s passports cancelled, whereabouts unknown
+
+    Brazil on Tuesday cancelled ​Senator Flavio Bolsonaro''s passports after he failed to hand them into police as part of
+    a money laundering probe'
+  note: The passport action concerns a money laundering investigation. A covers election results and the family’s political
+    prospects.
+LV024:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Kimi Antonelli wins US Grand Prix, closes in on F1 championship
+
+    Kimi Antonelli becomes Formula One’s youngest world champion in Mexico City'
+  note: null
+LV025:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'British comedian Russell Brand found guilty of rape, sexual assault
+
+    Condenado a diez años y medio de prisión por violación y agresión sexual el cómico y actor Russell Brand'
+  note: null
+LV026:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'James Talarico busca devolverle a Texas un senador demócrata por primera vez en 30 años
+
+    James Talarico becomes first Democrat to win Texas Senate seat since 1988'
+  note: null
+LV027:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'Flydubai co-pilot attempted ''terrorist attack,'' UAE says
+
+    Flydubai co-pilot attacked captain with crash axe in ‘terrorist act’: UAE'
+  note: null
+LV028:
+  label: SAME_EPISODE
+  confidence: medium
+  passage: 'Democrat Abdul El-Sayed wins Michigan Senate race, will become first Muslim senator
+
+    ‘J.D., habibi’: Arabs celebrate as Michigan’s El-Sayed mocks foes with term of affection'
+  note: null
+LV029:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'REPLAY: Burnham, Von der Leyen hail ''turning point'' in EU-UK relations
+
+    Burnham to tell MPs ''landmark'' EU deal could make next decade ''much better'''
+  note: null
+LV030:
+  label: DIFFERENT
+  confidence: high
+  passage: 'US TV networks back at White House, as Trump praises ‘fair’ coverage of Xi visit
+
+    New White House press secretary Katie Zacharia holds first briefing'
+  note: null
+LV031:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Vance eyes 2028 reset, as Republicans mull pivot after US midterms drubbing
+
+    Vance says he will decide ''sometime next year'' about 2028 US presidential run'
+  note: null
+LV032:
+  label: CANNOT_TELL
+  confidence: low
+  passage: '"No ha habido un solo momento desde esa noche que no sienta dolor": Christa Pike en su primera declaración desde
+    la fallida ejecución
+
+    Christa Pike rompe il silenzio, ''ho dolore nel corpo e nell''anima''
+
+    Fatta a pezzi con un''ascia dal cognato dopo denuncia alla polizia: il delitto che scuote il Kosovo'
+  note: B1 covers the same Pike statement as A. B2 and B3 cover unrelated events.
+LV033:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Christa Pike ha ripreso conoscenza e parla
+
+    Christa Pike says she’s in constant pain after failed US execution, slams ‘incompetence’'
+  note: null
+LV034:
+  label: RECURRING_SEPARATE_OCCURRENCE
+  confidence: high
+  passage: 'Security Council, 10271st Meeting (PM) Middle East/Iran
+
+    Security Council, 10273rd Meeting (AM) Syria'
+  note: The meeting numbers identify successive sessions with distinct agendas.
+LV035:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'Boeing wins Navy next-gen fighter F/A-XX competition
+
+    Boeing nabs potential $14.7 billion PAC-3 seeker contract
+
+    Unpacking Boeing’s F/A-XX win, plus a report from wartime Ukraine'
+  note: 'B3 covers the F/A-XX award in A. B1 and B2 concern a separate PAC-3 contract. [Amendment A1 2026-12-18: main-story
+    rule; was CANNOT_TELL]'
+LV036:
+  label: DIFFERENT
+  confidence: high
+  passage: 'US Military Totals 81 Aircraft and Drones Lost or Damaged in Iran War, Report Shows
+
+    India and China aren''t friends - but Nepal wants to unite them against climate threats'
+  note: null
+LV037:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'Sally Rooney books can’t be sold in UK amid Palestine Action ban, publisher says
+
+    Londra mette al bando i libri di Sally Rooney, sostenitrice di Palestine Action'
+  note: null
+LV038:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Juicio contra el actor Russell Brand por violación: Fiscalía lo acusa de ser un “depredador sexual implacable”
+
+    Russell Brand sentenced to 10 years, 6 months for rape and sexual assault'
+  note: null
+LV039:
+  label: DIFFERENT
+  confidence: high
+  passage: 'China’s Communist Party opens fifth plenum with focus on discipline and loyalty to Xi
+
+    China seeks Apec road map for long-envisioned Asia-Pacific free trade area'
+  note: null
+LV040:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'US midterms: Elon Musk fails $440 million bet as Republicans lose
+
+    Elon Musk says record spending on US midterms was ''pretty foolish'''
+  note: null
+LV041:
+  label: DIFFERENT
+  confidence: high
+  passage: '‘Right now, it’s fine’: Trump brushes off questions about summit talk on Taiwan
+
+    China’s Communist Party opens fifth plenum with focus on discipline and loyalty to Xi'
+  note: null
+LV042:
+  label: DIFFERENT
+  confidence: low
+  passage: 'Neros, Perennial Autonomy lead in Pentagon’s drone competition
+
+    How Hegseth envisions a new Autonomous Warfare Command
+
+    Hegseth announces plans for new 4-star drone command, further general officer cuts'
+  note: 'A3 and B3 are the same article. A1 and A2 concern separate drone trials, while B centers on command restructuring.
+    [Amendment A1 2026-12-18: main-story rule; was CANNOT_TELL]'
+LV043:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'Former French prime minister Dominique de Villepin to announce presidential bid
+
+    Francia, Dominique de Villepin annuncia la sua candidatura per l’Eliseo'
+  note: null
+LV044:
+  label: DIFFERENT
+  confidence: high
+  passage: 'White House reportedly discussing Howard Lutnick''s future as Commerce secretary
+
+    El director nacional de Ciberseguridad de la Casa Blanca deja el cargo tras una semana de fallos tecnológicos en Estados
+    Unidos'
+  note: null
+LV045:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Italy to bring Schengen suspension in line with Spain
+
+    Italy, Spain agree to end border controls, restore Schengen rules'
+  note: null
+LV046:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Burnham renuncia a la vuelta de Reino Unido a la UE esta legislatura pero admite que le gustaría verla "durante
+    su vida"
+
+    Andy Burnham a Bruxelles per rilanciare i rapporti UE-Regno Unito dopo la Brexit'
+  note: The Brussels visit advances Burnham’s stated effort to reset post-Brexit ties.
+LV047:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Juicio contra el actor Russell Brand por violación: Fiscalía lo acusa de ser un “depredador sexual implacable”
+
+    El actor y comediante británico Russell Brand es declarado culpable de violación y agresión sexual'
+  note: null
+LV048:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Bukele evalúa la liberación condicional de la mitad de los 92.000 presos de su estado de excepción
+
+    Haiti gang leader seeks UN talks as El Salvador sends 2,000 troops to hunt for missing soldiers'
+  note: null
+LV049:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'Hospitals deliberately targeted by Sudan''s RSF fighters, BBC finds
+
+    Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia'
+  note: The hospital investigation and the drone attacks involving Ethiopia concern separate incidents in the war.
+LV050:
+  label: SAME_EPISODE
+  confidence: medium
+  passage: '‘Right now, it’s fine’: Trump brushes off questions about summit talk on Taiwan
+
+    ‘Hold the status quo’? US Congress reviews Xi-Trump summit outcomes'
+  note: null
+LV051:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Trade deliverables, Taiwan push and ‘strategic stability’: key Xi-Trump takeaways overall
+
+    Trump rejects calls to work with China on AI safety despite Xi summit progress'
+  note: B explicitly places the later refusal of AI cooperation in the context of the summit.
+LV052:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Afghanistan opium production jumps fivefold as farmers find ways round Taliban ban
+
+    Afghans facing deportation from US include relatives of those who worked alongside American forces; plane will take them
+    to Pakistan'
+  note: null
+LV053:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Emissions trading system: Council and Parliament agree to boost free carbon allowances for energy-intensive industries
+
+    Commission welcomes political agreement on faster and simpler permitting for grids, clean energy projects'
+  note: null
+LV054:
+  label: SAME_EPISODE
+  confidence: medium
+  passage: 'La victoria de Abdul El-Sayed en Míchigan permite al ala progresista de los demócratas soñar con la Casa Blanca
+
+    ‘J.D., habibi’: Arabs celebrate as Michigan’s El-Sayed mocks foes with term of affection'
+  note: null
+LV055:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'Security Council, 10273rd Meeting (AM) Syria
+
+    La ONU busca sucesor para Guterres: no hay consenso sobre el próximo secretario general'
+  note: null
+LV056:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Un herido por disparos en operación del ICE en Nueva York, que justifica la acción por su historial criminal
+
+    El alcalde de Nueva York dijo que Trump le dará visa a la madre Javits Frimpong, el adolescente ghanés asesinado en el
+    Bronx'
+  note: null
+LV057:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Stand-up comic set for release after being convicted of insulting Erdoğan
+
+    Erdogan, Putin discuss Black Sea navigation safety over phone'
+  note: null
+LV058:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'An outside-in perspective on the future of the European Commission''s civil service
+
+    Daily News 11 / 11 / 2026'
+  note: null
+LV059:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Juicio contra el actor Russell Brand por violación: Fiscalía lo acusa de ser un “depredador sexual implacable”
+
+    British comedian Russell Brand found guilty of rape, sexual assault'
+  note: null
+LV060:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Opposition leader Machado returns to Venezuela after 10 months in exile
+
+    Poland deploys riot police, as court chief’s ousting sparks crisis'
+  note: null
+LV061:
+  label: DIFFERENT
+  confidence: high
+  passage: 'El Sáhara Occidental afronta en la ONU un futuro de autodeterminación sin referéndum
+
+    Alerta por Irán: Netanyahu buscó bloquear un acuerdo con fuerzas árabes y la oposición rechazó el intento'
+  note: null
+LV062:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'El actor y comediante británico Russell Brand es declarado culpable de violación y agresión sexual
+
+    Condenado a diez años y medio de prisión por violación y agresión sexual el cómico y actor Russell Brand'
+  note: null
+LV063:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Andy Burnham a Bruxelles per rilanciare i rapporti UE-Regno Unito dopo la Brexit
+
+    Burnham to tell MPs ''landmark'' EU deal could make next decade ''much better'''
+  note: null
+LV064:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Omani Flydubai co-pilot planned to crash plane into Israeli airport, UAE says
+
+    France: Who was behind the violence at Saturday''s protests?'
+  note: null
+LV065:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Military aircraft, fresh trial: Indias reported conditions for Sheikh Hasinas return to Bangladesh
+
+    Chinese bad habits are dragging down their car manufacturing industry'
+  note: null
+LV066:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Lithuanians take shelter, Nato jets scramble as suspected drone explodes
+
+    NATO says allies seek lasting end to Ukraine war ahead of Abu Dhabi talks'
+  note: null
+LV067:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Burnham se muestra abierto a recuperar la libertad de movimiento de personas entre el Reino Unido y la UE
+
+    REPLAY: Burnham, Von der Leyen hail ''turning point'' in EU-UK relations
+
+    UK Prime Minister Andy Burnham and the EU''s top officials hope to seal deals to ease trade and youth mobility at a Brussels
+    summit Friday, billed as a first step in his push to rebuild ties after Brexit'
+  note: The summit advances Burnham’s post-Brexit policy through a concrete mobility agreement.
+LV068:
+  label: CANNOT_TELL
+  confidence: low
+  passage: 'Christa Pike says she’s in constant pain after failed US execution, slams ‘incompetence’
+
+    Christa Pike rompe il silenzio, ''ho dolore nel corpo e nell''anima''
+
+    "I giovani sono arrabbiati", a Berlino sfila il corteo della Gen Z'
+  note: B1 covers the same Pike statement as A. B2 and B3 cover unrelated events.
+LV069:
+  label: SAME_EPISODE
+  confidence: medium
+  passage: 'Flood-ravaged Nepal pushes for climate deal with India, China
+
+    Nepal floods: Why Balendra Shah wants India and China to work together in the Himalayan region'
+  note: Both sides describe Nepal’s proposal for cooperation with India and China following the floods.
+LV070:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Katie Zacharia ‘offered” position as White House press secretary
+
+    New White House press secretary Katie Zacharia holds first briefing'
+  note: null
+LV071:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Boeing wins Navy next-gen fighter F/A-XX competition
+
+    US regulators certify Boeing 737 Max 10 after years of delay'
+  note: null
+LV072:
+  label: DIFFERENT
+  confidence: high
+  passage: 'US prosecutor who led Trump-backed election probe exits Justice Department
+
+    EU Commission confirms it was targeted in cyberattack using AI tools'
+  note: null
+LV073:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Britain targets Russias $50bn Arctic oil project in new sanctions package as Burnham vows to turn the screws on
+    Putins war funds
+
+    Andy Burnham a Bruxelles per rilanciare i rapporti UE-Regno Unito dopo la Brexit'
+  note: null
+LV074:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Pentagon awards Raytheon up to $20.7 billion to nearly double AMRAAM production
+
+    Neros, Perennial Autonomy lead in Pentagon’s drone competition'
+  note: null
+LV075:
+  label: CANNOT_TELL
+  confidence: low
+  passage: 'Christa Pike ha ripreso conoscenza e parla
+
+    Christa Pike rompe il silenzio, ''ho dolore nel corpo e nell''anima''
+
+    Fatta a pezzi con un''ascia dal cognato dopo denuncia alla polizia: il delitto che scuote il Kosovo'
+  note: A reports Pike regaining consciousness. B1 covers her later statement. The remaining B articles concern other events.
+LV076:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Pope celebrates giant Paris mass in landmark visit
+
+    Pope diagnosed with lung cancer but had successful surgery, Vatican says'
+  note: null
+LV077:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'EU and UK eye ''reset'' deal at Burnham''s Brussels summit
+
+    Andy Burnham a Bruxelles per rilanciare i rapporti UE-Regno Unito dopo la Brexit'
+  note: null
+LV078:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Commission adopts proposal to accelerate standards development and improve EU competitiveness
+
+    Joint statement by Presidents von der Leyen and Costa'
+  note: null
+LV079:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'British comedian Russell Brand found guilty of rape, sexual assault
+
+    El actor y comediante británico Russell Brand es declarado culpable de violación y agresión sexual'
+  note: null
+LV080:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'Lionel Messi to join Argentina for farewell match against Benin
+
+    El emotivo último partido en el que Messi se despidió de la selección argentina'
+  note: null
+LV081:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Spy or not, Alice Huang was a useful pawn
+
+    Nyt, ''Alice Huang contattava gli 007 cinesi durante la relazione con Jensen'''
+  note: null
+LV082:
+  label: DIFFERENT
+  confidence: high
+  passage: 'US TV networks back at White House, as Trump praises ‘fair’ coverage of Xi visit
+
+    Trump announcing new Iowa steel plant the White House says will be biggest in US'
+  note: null
+LV083:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Benjamin Netanyahu pushing for Donald Trump to join Iran strike campaign
+
+    Netanyahu is playing with the fire that killed Rabin'
+  note: null
+LV084:
+  label: DIFFERENT
+  confidence: high
+  passage: 'White House names nominees for SPACECOM, Navy No. 2
+
+    Melania Trump ‘secured ceasefire’ in Ukrainian city Oleshky: White House'
+  note: null
+LV085:
+  label: DIFFERENT
+  confidence: high
+  passage: '‘Hold the status quo’? US Congress reviews Xi-Trump summit outcomes
+
+    China’s Communist Party opens fifth plenum with focus on discipline and loyalty to Xi'
+  note: null
+LV086:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Lindsay Clancy in court to drop child murder charges after mistrial
+
+    US judge sets March retrial for Lindsay Clancy, accused of killing her 3 children'
+  note: null
+LV087:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Sheikh Hasina’s plan for return to Bangladesh fuels fears of renewed unrest
+
+    Violence rises in Bangladesh as ex-PM Hasina’s supporters escalate protests'
+  note: null
+LV088:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Christa Pike ha ripreso conoscenza e parla
+
+    Christa Pike agradece el apoyo recibido tras sobrevivir a dos inyecciones letales: "Me han recordado que no estoy sola"'
+  note: null
+LV089:
+  label: CANNOT_TELL
+  confidence: low
+  passage: 'General Assembly, 28th Meeting (AM) 28 October 2026
+
+    Notice of Public Hearing and Business Meeting November 4, 2026 and December 3, 2026
+
+    General Assembly, 33rd & 34th Meetings (AM & PM) 2 November 2026
+
+    Press briefing - Eurogroup meeting of 9 November 2026'
+  note: Only the Assembly meetings form a clear series. The other notices cover separate bodies and activities.
+LV090:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Xi-Trump dinner puts US tech titans in spotlight – what does it mean for China ties?
+
+    Trump announcing new Iowa steel plant the White House says will be biggest in US'
+  note: null
+LV091:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Xi-Trump dinner puts US tech titans in spotlight – what does it mean for China ties?
+
+    US TV networks back at White House, as Trump praises ‘fair’ coverage of Xi visit'
+  note: null
+LV092:
+  label: DIFFERENT
+  confidence: high
+  passage: 'In Japan, Takaichi’s first-year leadership style threatens hold on power
+
+    Japan’s Takaichi meets Putin in rare talks amid strained ties with Russia'
+  note: null
+LV093:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Poland deploys riot police, as court chief’s ousting sparks crisis
+
+    US loses measles-free status as vaccinations fall, cases and deaths mount'
+  note: null
+LV094:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Marco Rubio visits India this week, with a visit to the world''s largest oil refinery topping the agenda
+
+    US State Secretary Marco Rubio blames Irans'
+  note: null
+LV095:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Commission welcomes political agreement on the future organic rulebook
+
+    Emissions trading system: Council and Parliament agree to boost free carbon allowances for energy-intensive industries'
+  note: null
+LV096:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Tenerife striker De Miguel dies after on-field collision
+
+    Tenerife honour teammate Jesus De Miguel with tearful tribute'
+  note: null
+LV097:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Press release - 2027 EU budget: press conference with lead MEPs on Wednesday at 14.30
+
+    An outside-in perspective on the future of the European Commission''s civil service'
+  note: null
+LV098:
+  label: DIFFERENT
+  confidence: high
+  passage: 'US court upholds Pentagon’s blacklisting of Anthropic
+
+    Hegseth to cut number of US general and admiral positions by 20%'
+  note: null
+LV099:
+  label: SAME_EPISODE
+  confidence: high
+  passage: '"No ha habido un solo momento desde esa noche que no sienta dolor": Christa Pike en su primera declaración desde
+    la fallida ejecución
+
+    Christa Pike says she’s in constant pain after failed US execution, slams ‘incompetence’'
+  note: null
+LV100:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'Xi-Trump dinner puts US tech titans in spotlight – what does it mean for China ties?
+
+    ‘Right now, it’s fine’: Trump brushes off questions about summit talk on Taiwan'
+  note: null
+LV101:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Australia captain Pat Cummins denies involvement in ‘Sandpapergate’ scandal
+
+    Cricket Australia backs Pat Cummins as captain amid renewed Sandpaper Gate scrutiny'
+  note: null
+LV102:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Melania Trump ‘secured ceasefire’ in Ukrainian city Oleshky: White House
+
+    La festa di Donald e Melania Trump tra dolcetti, travestimenti e musica da brividi'
+  note: null
+LV103:
+  label: SAME_EPISODE
+  confidence: medium
+  passage: 'Iran says seven ships hit in Hormuz Strait, warns US of wider response
+
+    La Guardia Revolucionaria iraní afirma haber atacado cuatro buques que movían petróleo en el golfo Pérsico
+
+    Agrega que otros tres han chocado con minas y advierte con atacar bases militares de EEUU si sigue fomentando el tráfico
+    en el estrecho'
+  note: A1 and B2 report the same seven vessels on October 22. B2 breaks the total into four struck and three affected by
+    mines.
+LV104:
+  label: DIFFERENT
+  confidence: high
+  passage: 'UAE confirms Netanyahu visit to Abu Dhabi
+
+    Missile Houthi sull''aeroporto di Riad, 12 morti e centinaia di feriti. Trump: attacchi intollerabili'
+  note: null
+LV105:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'Canada says Russia sanctions to keep increasing while Ukraine war continues
+
+    Zelenski señala como prioridad la defensa antiaérea y parar el conflicto antes de la Coalición de Voluntarios'
+  note: Canada’s sanctions and Kyiv’s defense priorities share the war as context. Neither report describes a response to
+    the other.
+LV106:
+  label: DIFFERENT
+  confidence: high
+  passage: 'US fines Bank of America US$1.2 billion, says it violated money laundering, sanctions laws
+
+    Fact Sheet: President Donald J. Trump Further Modifies Canadian Products Subject to Tariffs Under Section 338'
+  note: null
+LV107:
+  label: SAME_EPISODE
+  confidence: high
+  passage: '''Inhumane punishment'': California governor Gavin Newsom to commute 548 death sentences
+
+    El gobernador de California conmuta todas las condenas a muerte en el estado'
+  note: null
+LV108:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: medium
+  passage: 'Ex-PM Hasina plans December return to Bangladesh despite ‘threat of death’
+
+    Bangladesh: Hasina supporters vandalise ruling party office
+
+    Hundreds of supporters of ousted Bangladesh premier Sheikh Hasina staged street protests on Thursday, as a wave of arson
+    attacks escalated tensions ahead of her planned return from exile next month'
+  note: null
+LV109:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'UN Security Council: UN Security Council to meet on situation in the Middle East
+
+    La ONU busca sucesor para Guterres: no hay consenso sobre el próximo secretario general'
+  note: null
+LV110:
+  label: DIFFERENT
+  confidence: high
+  passage: 'US court upholds Pentagon’s blacklisting of Anthropic
+
+    Neros, Perennial Autonomy lead in Pentagon’s drone competition'
+  note: null
+LV111:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Anthropic’s IPO filing shows explosive growth, risks and staggering costs
+
+    As 1 mainland Chinese chip IPO soars, another stumbles in busy Hong Kong week'
+  note: null
+LV112:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'King Charles confronts calls for slavery apology during Caribbean tour
+
+    UK’s King Charles calls slavery ‘monstrous injustice’, as PM mulls apology'
+  note: null
+LV113:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'Xi: ''Serve maggiore cooperazione internazionale sull''intelligenza artificiale''
+
+    China and Asian countries must embrace more open trade, Xi tells Apec summit'
+  note: The coverage overlaps at APEC, but the AI initiative and trade agenda are distinct.
+LV114:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'Egypt to provide ‘necessary’ support to Saudi Arabia amid Houthi attacks
+
+    Yemen’s Houthis launch strikes on Riyadh after Saudi coalition ‘special operation’'
+  note: B describes renewed attacks without linking them to Egypt’s support decision.
+LV115:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'School meals | World Food Programme
+
+    WFP plans to assist 91 million in 2027 as hunger crisis deepens'
+  note: null
+LV116:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Hegseth to cut number of US general and admiral positions by 20%
+
+    Pentagon awards Raytheon up to $20.7 billion to nearly double AMRAAM production'
+  note: null
+LV117:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Thomas Markle, father of Meghan, cut off ankle monitor days after arrest
+
+    Thomas Markle charged over child sex abuse material in Philippines'
+  note: null
+LV118:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Which countries waste the most food, and how to reduce waste at home
+
+    Sudan, Ethiopia order tit-for-tat diplomatic expulsions'
+  note: null
+LV119:
+  label: FOLLOW_UP_SAME_STORYLINE
+  confidence: high
+  passage: 'Macklemore opens ‘Free Palestine’ tour in Dublin
+
+    Macklemore concludes ‘Free Palestine’ tour with solidarity message'
+  note: null
+LV120:
+  label: DIFFERENT
+  confidence: high
+  passage: 'China uses military drones, heavy-lift and C909 planes in huge forest fire drill
+
+    Falso allarme bomba in 300 scuole dell''Irlanda del Nord, alcune evacuate'
+  note: null
+LV121:
+  label: SAME_EPISODE
+  confidence: high
+  passage: 'Democrat Abdul El-Sayed wins Michigan Senate race, will become first Muslim senator
+
+    La victoria de Abdul El-Sayed en Míchigan permite al ala progresista de los demócratas soñar con la Casa Blanca'
+  note: null
+LV122:
+  label: DIFFERENT
+  confidence: high
+  passage: 'More than 250,000 displaced in Yemen since fighting escalated: UNHCR
+
+    Houston mayor curbs cooperation of US city’s police with ICE'
+  note: null
+LV123:
+  label: DIFFERENT
+  confidence: high
+  passage: '‘New path’: UK’s Burnham promises huge expansion of public services
+
+    Burnham se muestra abierto a recuperar la libertad de movimiento de personas entre el Reino Unido y la UE'
+  note: null
+LV124:
+  label: RECURRING_SEPARATE_OCCURRENCE
+  confidence: medium
+  passage: 'Houthi strikes on Riyadh airport killed three Saudis as war escalates
+
+    Yemen''s Houthi rebels claim new attacks on oil facilities and airports across Saudi Arabia'
+  note: The later attacks are new rounds in the same Houthi campaign against Saudi targets.
+LV125:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'At Warsaw Security Forum, Poland’s Tusk raises alarm over ‘real threat’ from Russia
+
+    Poland foils attempted ''provocation'' on Russian border, PM Tusk says'
+  note: The earlier general security warning does not identify the later border incident or the specific intelligence behind
+    it.
+LV126:
+  label: DIFFERENT
+  confidence: high
+  passage: 'US Military Totals 81 Aircraft and Drones Lost or Damaged in Iran War, Report Shows
+
+    Crypto giant Binance hit by $6.3bn hack suspected to be largest in history'
+  note: null
+LV127:
+  label: DIFFERENT
+  confidence: high
+  passage: 'India''s costliest film retells a beloved Hindu epic - but divides critics
+
+    ATP Finals: Cobolli says Sinner and Alcaraz best in the world—by a long shot'
+  note: null
+LV128:
+  label: DIFFERENT
+  confidence: medium
+  passage: 'US Supreme Court agrees to hear watchdog case on Elon Musk’s DOGE records
+
+    US Supreme Court to hear Maryland case involving race in school admissions'
+  note: The court is hearing two independently identified disputes involving records access and school admissions.
+LV129:
+  label: DIFFERENT
+  confidence: high
+  passage: 'Elon Musk hits out at ‘certain oligarchs’ for blocking Starlink in India
+
+    Elon Musk reprocha a Ucrania un uso indebido de Starlink "para matar gente"'
+  note: null

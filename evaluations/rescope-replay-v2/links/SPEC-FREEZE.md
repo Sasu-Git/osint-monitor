@@ -32,4 +32,20 @@
 `manifest.json` also lists script and output hashes.
 
 ## Amendments
-(none)
+
+**A1, 2026-12-18 (owner ruling "apply, import, freeze")**
+
+1. **Import.** The owner labelled offline in `cases_labelled.json` instead of on the label page. The file is copied
+   unchanged to `owner-labels-import.json`, sha256 `58a70021348191b66ac010b2492949f04f2c4077a83751dcd5c463ba1c8adf9f`.
+   - All 129 cases are present, and the shown content of every case matches `cases.json` exactly.
+   - `key.json` was not opened before the import, either by the owner or by the agent.
+   - `label-history.jsonl` records the owner's original answers first (the blind first answer), then the rule changes.
+2. **Main-story rule.** Each side is judged by its main story, meaning at least 2 of the 3 shown reports describe it. If a
+   side has no main story, the case is CANNOT_TELL. This affects 3 cases:
+   - LV035: CANNOT_TELL to DIFFERENT, confidence medium.
+   - LV042: CANNOT_TELL to DIFFERENT, confidence low. The same article appears in both Developments, which is a data fault.
+   - LV021: RECURRING to CANNOT_TELL, confidence low.
+   - LV032, LV068, LV075 and LV089 stay CANNOT_TELL.
+3. **Final label counts:** DIFFERENT 70, FOLLOW_UP 32, SAME_EPISODE 19, CANNOT_TELL 5, RECURRING 3.
+
+   Scoring basis is the final labels. The first-answer basis is reported next to it.
