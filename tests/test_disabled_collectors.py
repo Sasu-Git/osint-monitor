@@ -20,6 +20,13 @@ def test_config_turns_off_hot_tier_and_warm_non_news():
     assert not {"RSSCollector", "GDELTCollector"} & off
 
 
+def test_never_working_collectors_off():
+    off = set(load_sources_config().tiers.disabled_collectors)
+    assert {"XForYouCollector", "FinanceBridgeCollector", "CongressCollector", "WikipediaEditMonitor"} <= off
+    lawfare = [f for f in load_sources_config().rss_feeds if f.name == "Lawfare"]
+    assert lawfare and not lawfare[0].enabled
+
+
 def test_active_tiers():
     assert active_tiers(set()) == {"hot", "warm", "cold"}
     assert active_tiers(HOT) == {"warm", "cold"}

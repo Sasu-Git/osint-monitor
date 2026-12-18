@@ -36,6 +36,11 @@ tiers:
     - BGPMonitor
     # warm tier, social (option d)
     - NitterCollector
+    # never succeeded on the VM (checked 2026-12-18; owner ruling same day)
+    - XForYouCollector         # no Chrome / CDP on the VM
+    - FinanceBridgeCollector   # finance_agent not installed on the VM
+    - CongressCollector        # no CONGRESS_API_KEY
+    - WikipediaEditMonitor     # 403 from the Wikipedia API
 
 # RSS Feeds - these work without API keys.
 # Per feed: `identity` is the organisation (several feeds may share one; default: the feed name),
@@ -330,6 +335,8 @@ rss_feeds:
     credibility_score: 0.7
     priority: 2
     poll_interval: 3600
+    enabled: false
+    access: "lawfaremedia.org answers 403 to feed clients from the VM (never succeeded; checked 2026-12-18)"
 
   - name: "CSIS"
     language: en
