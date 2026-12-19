@@ -180,17 +180,6 @@ def get_propagation(event_id: int):
 # ADS-B
 # ---------------------------------------------------------------------------
 
-@router.get("/adsb/{region}")
-def get_adsb(region: str):
-    """Get current military ADS-B tracks for a region."""
-    from osint_monitor.collectors.adsb import ADSBCollector
-    collector = ADSBCollector(region_name=region)
-    items = collector.collect()
-    return {
-        "region": region,
-        "aircraft_count": len(items),
-        "tracks": [{"title": i.title, "content": i.content, "url": i.url} for i in items],
-    }
 
 
 # ---------------------------------------------------------------------------

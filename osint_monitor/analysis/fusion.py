@@ -299,10 +299,25 @@ def modality_coverage(health_rows: dict | None = None) -> dict[str, bool]:
     return covered
 
 
+def modalities_in_scope(health_rows: dict | None = None) -> set[str]:
+    """Modalities with at least one collector not turned off by configuration (``tiers.disabled_collectors``,
+    a feed's ``enabled: false``). A modality outside this set is out of deployment scope by choice: its absence
+    is neither a finding nor an outage, so no gap is reported for it."""
+    if health_rows is None:
+        from osint_monitor.collectors import status as collector_status
+        health_rows = collector_status.health_report()["rows"]
+    scope: set[str] = set()
+    for row in health_rows.values():
+        if row.get("health") != "disabled":
+            scope.add(SOURCE_MODALITY.get(row.get("source_type") or "", "narrative"))
+    return scope
+
+
 def detect_signal_gaps(
     session: Session,
     hours_back: int = 24,
     coverage: dict[str, bool] | None = None,
+    scope: set[str] | None = None,
 ) -> list[dict[str, Any]]:
     """Detect suspicious signal absences.
 
@@ -318,9 +333,16 @@ def detect_signal_gaps(
     failed, stale, disabled or have not run (``coverage``, from collector health), the gap is returned as
     ``collection_outage`` with ``operational: True``: an outage of ours, never a finding about the world, and
     no contradiction or negative confirmation is derived from it.
+
+    A modality whose collectors are all turned off by configuration (``scope``) is skipped entirely: that is a
+    deployment choice, not an outage, so it produces no gap of any kind.
     """
     cutoff = datetime.utcnow() - timedelta(hours=hours_back)
-    coverage = modality_coverage() if coverage is None else coverage
+    if coverage is None or scope is None:
+        from osint_monitor.collectors import status as collector_status
+        rows = collector_status.health_report()["rows"]
+        coverage = modality_coverage(rows) if coverage is None else coverage
+        scope = modalities_in_scope(rows) if scope is None else scope
 
     # Count items per source type
     source_counts: dict[str, int] = {}
@@ -349,6 +371,8 @@ def detect_signal_gaps(
     }
 
     for modality, description in expected_modalities.items():
+        if modality not in scope:        # turned off by configuration: out of scope, not an outage
+            continue
         if source_counts.get(modality, 0) == 0:
             if not coverage.get(modality, False):
                 gaps.append({

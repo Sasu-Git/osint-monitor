@@ -136,3 +136,12 @@ def test_a_rare_entity_needs_at_least_five_mentions(s):
     assert detect_anomalies(s, NOW) == []
     w.items(a, NOW - timedelta(hours=2), 1, ["Waze"])
     assert names(detect_anomalies(s, NOW)) == ["Waze"]
+
+
+def test_a_removed_source_leaves_the_cohort_and_cannot_mask_a_surge(s):
+    w = World(s)
+    a, gone = w.source("old"), w.source("disabled")
+    w.steady(a, 20)
+    w.steady(gone, 20, per_day=30, bogota=12)              # heavy Bogota coverage, then turned off a day ago
+    w.items(a, NOW - timedelta(hours=3), 15, ["Bogota"])
+    assert names(detect_anomalies(s, NOW)) == ["Bogota"]
