@@ -62,27 +62,27 @@ SOURCE  ->  COLLECTOR  ->  TIER  ->  PIPELINE STAGE  ->  PRODUCT  ->  FUSION EVI
 
 ### 3.2 Off (code kept; switched off 2026-12-18 because 0 items reached Developments or never worked on the VM)
 
-| id | name | domain | collector | why off |
-|---|---|---|---|---|
-| adsb | ADS-B military tracks | military-conflict | ADSBTrackCollector, ADSBCollector | 0 of 948 items in Developments; aviation scope now = advisories only. |
-| infra | DNS, BGP, RIPE Atlas, submarine cables | other-structured | DNSHealthMonitor, BGPMonitor, RIPEAtlasMonitor, SubmarineCableMonitor | 0 in Developments. |
-| markets | Currency, commodities, defense stocks | other-structured | CurrencyCollector, CommodityMonitor, DefenseStockMonitor | 0 in Developments. |
-| seismic-expl | Seismic explosion detector | military-conflict | SeismicExplosionDetector | 0 in Developments. |
-| travel | Travel advisories | aviation-advisory | TravelAdvisoryCollector | 0 in Developments; may return under aviation advisories. |
-| ooni | OONI censorship | other-structured | OONICollector | 0 in Developments. |
-| flights | Flight routes | aviation-advisory | FlightRouteMonitor | Never succeeded (3,049 consecutive failures). |
-| social | Nitter, X For You | general-news | NitterCollector, XForYouCollector | Nitter dead; X needs a browser session. |
-| misc | Congress, Wikipedia edits, Finance bridge | policy | CongressCollector, WikipediaEditMonitor, FinanceBridgeCollector | Never succeeded on the VM. |
-| feeds-off | Reuters World, EFE, Lawfare, CSIS | general-news, policy | RSSCollector | Feed dead, blocked (403) or stale (CSIS newest 2016). |
+| id | name | domain | actors | collector | tier | why off |
+|---|---|---|---|---|---|---|
+| adsb | ADS-B military tracks | military-conflict | GLOBAL | ADSBTrackCollector, ADSBCollector | hot | 0 of 948 items in Developments; aviation scope now = advisories only. |
+| infra | DNS, BGP, RIPE Atlas, submarine cables | other-structured | GLOBAL | DNSHealthMonitor, BGPMonitor, RIPEAtlasMonitor, SubmarineCableMonitor | hot (DNS, RIPE), warm (BGP, cables) | 0 in Developments. |
+| markets | Currency, commodities, defense stocks | other-structured | GLOBAL | CurrencyCollector, CommodityMonitor, DefenseStockMonitor | hot | 0 in Developments. |
+| seismic-expl | Seismic explosion detector | military-conflict | GLOBAL | SeismicExplosionDetector | hot | 0 in Developments. |
+| travel | Travel advisories | aviation-advisory | GLOBAL | TravelAdvisoryCollector | warm | 0 in Developments; may return under aviation advisories. |
+| ooni | OONI censorship | other-structured | GLOBAL | OONICollector | warm | 0 in Developments. |
+| flights | Flight routes | aviation-advisory | GLOBAL | FlightRouteMonitor | warm | Never succeeded (3,049 consecutive failures). |
+| social | Nitter, X For You | general-news | GLOBAL | NitterCollector, XForYouCollector | warm | Nitter dead; X needs a browser session. |
+| misc | Congress, Wikipedia edits, Finance bridge | policy | US, GLOBAL | CongressCollector, WikipediaEditMonitor, FinanceBridgeCollector | cold | Never succeeded on the VM. |
+| feeds-off | Reuters World, EFE, Lawfare, CSIS | general-news, policy | GLOBAL, US | RSSCollector | warm | Feed dead, blocked (403) or stale (CSIS newest 2016). |
 
 ### 3.3 Needs key (code exists; not built on the VM)
 
-| id | name | domain | collector | key |
-|---|---|---|---|---|
-| sam | SAM.gov contract awards | defense-contracts | SAMContractMonitor | SAM_GOV_API_KEY |
-| notam | FAA NOTAMs | aviation-advisory | NOTAMCollector | FAA_NOTAM_KEY |
-| comtrade | UN COMTRADE | other-structured | COMTRADECollector | COMTRADE_API_KEY |
-| spacetrack | Satellite tracking | other-structured | SatelliteTracker | SPACETRACK_USER |
+| id | name | domain | actors | collector | tier | key |
+|---|---|---|---|---|---|---|
+| sam | SAM.gov contract awards | defense-contracts | US | SAMContractMonitor | cold | SAM_GOV_API_KEY |
+| notam | FAA NOTAMs | aviation-advisory | US, GLOBAL | NOTAMCollector | cold | FAA_NOTAM_KEY |
+| comtrade | UN COMTRADE | other-structured | GLOBAL | COMTRADECollector | cold | COMTRADE_API_KEY |
+| spacetrack | Satellite tracking | other-structured | GLOBAL | SatelliteTracker | cold | SPACETRACK_USER |
 
 Any key on the VM needs owner approval and coordination with the Data & AI Team.
 
@@ -105,6 +105,7 @@ Any key on the VM needs owner approval and coordination with the Data & AI Team.
 
 | id | stage | description |
 |---|---|---|
+| tier-hot | Hot tier (2.5 min) | Disabled since 2026-12-18: every hot collector is switched off, no job scheduled. |
 | tier-warm | Warm tier (10 min) | RSS and GDELT. |
 | tier-cold | Cold tier (60 min) | Structured and slow sources. |
 | st-dedup | Dedup | Drops repeats by content hash and near-duplicate text. |
@@ -137,7 +138,7 @@ Any key on the VM needs owner approval and coordination with the Data & AI Team.
 | pr-dev, fu-score | v-dev | |
 | pr-sit, pr-rel | v-sit | |
 | proposed `p-*` | tier-cold | Daily or hourly; exact tier set per source after volume check. |
-| off and needs-key sources | their tier, dashed | Drawn dashed and greyed; no edge beyond the tier. |
+| off and needs-key sources | their tier (hot tier drawn as an empty, disabled lane), dashed | Drawn dashed and greyed; no edge beyond the tier. |
 
 ## 6. HTML build notes
 

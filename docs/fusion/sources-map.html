@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSINT Monitor: sources and paths (draft 2026-12-19)</title>
+<style>
+  :root {
+    --ink: #1d2330; --muted: #5d6675; --line: #d5d9e0; --bg: #f6f7f9; --card: #ffffff;
+    --live: #1d2330; --off: #8a919c; --key: #c98a00; --prop: #2f6fd6; --hl: #e4572e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  header { padding: 14px 20px 8px; background: var(--card); border-bottom: 1px solid var(--line); }
+  h1 { font-size: 19px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; margin: 0; }
+  .counters { display: flex; gap: 10px; margin: 10px 0 4px; flex-wrap: wrap; align-items: center; }
+  .counter { border: 1px solid var(--line); border-radius: 6px; padding: 4px 12px; background: var(--bg); min-width: 120px; }
+  .counter b { font-size: 18px; margin-right: 6px; }
+  .counter.live { border-left: 4px solid var(--live); }
+  .counter.off { border-left: 4px dashed var(--off); }
+  .counter.needs-key { border-left: 4px solid var(--key); }
+  .counter.proposed { border-left: 4px solid var(--prop); }
+  .counter-note { color: var(--muted); font-size: 12px; }
+  .filters { display: grid; grid-template-columns: 70px 1fr; gap: 4px 10px; margin-top: 8px; align-items: center; }
+  .filters .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { font: inherit; font-size: 12px; padding: 2px 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); cursor: pointer; color: var(--ink); display: inline-flex; align-items: center; gap: 5px; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .chip:focus-visible, .node:focus-visible { outline: 3px solid var(--hl); outline-offset: 2px; }
+  .chip .sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .chip.clear { border-style: dashed; color: var(--muted); }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 8px; align-items: center; }
+  .legend span.item { display: inline-flex; align-items: center; gap: 5px; }
+  .legend .box { width: 26px; height: 14px; border-radius: 3px; background: #fff; display: inline-block; }
+  main { padding: 10px 20px 30px; }
+  #canvas { width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow-x: auto; }
+  svg { display: block; width: 100%; min-width: 1240px; height: auto; }
+  .lane-bg { fill: #fafbfc; }
+  .lane-title { font-size: 12px; font-weight: 600; fill: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .dom-head { font-size: 11px; font-weight: 600; fill: var(--muted); }
+  .node { cursor: pointer; }
+  .node rect.body { fill: #fff; stroke: var(--live); stroke-width: 1.4; }
+  .node.st-off rect.body { stroke: var(--off); stroke-dasharray: 4 3; fill: #f1f2f4; }
+  .node.st-needs-key rect.body { stroke: var(--key); stroke-width: 2.2; }
+  .node.st-proposed rect.body { stroke: var(--prop); stroke-width: 2.2; fill: #f5f8ff; }
+  .node.stage rect.body { fill: #eef1f5; }
+  .node.stage.st-proposed rect.body { fill: #f5f8ff; stroke-dasharray: 6 3; }
+  .node text { font-size: 12px; fill: var(--ink); pointer-events: none; }
+  .node.st-off text { fill: #6b727d; }
+  .node text.mark { font-size: 10px; font-weight: 700; letter-spacing: .03em; }
+  .node.st-live text.mark { fill: var(--live); }
+  .node.st-off text.mark { fill: var(--off); }
+  .node.st-needs-key text.mark { fill: #9a6a00; }
+  .node.st-proposed text.mark { fill: var(--prop); }
+  .edge { fill: none; stroke: #9aa3b1; stroke-width: 1.2; opacity: .55; }
+  .edge.e-proposed { stroke: var(--prop); stroke-dasharray: 6 4; opacity: .6; }
+  .edge.e-inactive { stroke: #b9bec6; stroke-dasharray: 3 4; opacity: .7; }
+  svg.focus .edge { opacity: .08; }
+  svg.focus .node { opacity: .25; }
+  svg.focus .node.hl, svg.focus .edge.hl { opacity: 1; }
+  svg.focus .edge.hl { stroke-width: 2.2; }
+  svg.focus .edge.hl:not(.e-proposed):not(.e-inactive) { stroke: var(--hl); }
+  .node.selected rect.body { stroke: var(--hl); stroke-width: 3; }
+  #panel { position: fixed; top: 0; right: 0; width: 360px; max-width: 92vw; height: 100vh; background: var(--card); border-left: 1px solid var(--line); box-shadow: -6px 0 20px rgba(0,0,0,.08); padding: 18px 20px; overflow-y: auto; transform: translateX(105%); transition: transform .15s ease; z-index: 10; }
+  #panel.open { transform: translateX(0); }
+  #panel h2 { font-size: 17px; margin: 0 30px 6px 0; }
+  #panel .close { position: absolute; top: 12px; right: 12px; font: inherit; font-size: 18px; border: 1px solid var(--line); background: #fff; border-radius: 6px; width: 32px; height: 32px; cursor: pointer; }
+  #panel dl { margin: 12px 0 0; display: grid; grid-template-columns: 92px 1fr; gap: 6px 10px; font-size: 13px; }
+  #panel dt { color: var(--muted); }
+  #panel dd { margin: 0; }
+  #panel .desc { font-size: 14px; margin: 8px 0 0; }
+  #panel .badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 10px; border: 1.5px solid; }
+  #panel .badge.live { border-color: var(--live); }
+  #panel .badge.off { border-color: var(--off); border-style: dashed; color: #6b727d; }
+  #panel .badge.needs-key { border-color: var(--key); color: #9a6a00; }
+  #panel .badge.proposed { border-color: var(--prop); color: var(--prop); }
+  #panel .dom { display: inline-flex; align-items: center; gap: 4px; margin-right: 8px; }
+  #panel .note { color: var(--muted); font-size: 12px; margin-top: 14px; }
+  #panel ul.edges { margin: 4px 0 0; padding-left: 18px; font-size: 13px; }
+  footer { color: var(--muted); font-size: 12px; padding: 0 20px 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>OSINT Monitor: sources and paths (draft 2026-12-19)</h1>
+  <p class="sub">Source &rarr; collector/tier &rarr; pipeline &rarr; product &rarr; fusion evidence &rarr; view. Built only from docs/fusion/SOURCES-MAP.md. Hover or focus a node to trace its path; click or press Enter for details; Esc closes.</p>
+  <div class="counters" id="counters" aria-live="polite"></div>
+  <div class="filters">
+    <span class="lbl" id="lbl-domain">Domain</span><div class="chips" id="f-domain" role="group" aria-labelledby="lbl-domain"></div>
+    <span class="lbl" id="lbl-actor">Actor</span><div class="chips" id="f-actor" role="group" aria-labelledby="lbl-actor"></div>
+    <span class="lbl" id="lbl-status">Status</span><div class="chips" id="f-status" role="group" aria-labelledby="lbl-status"></div>
+  </div>
+  <div class="legend" id="legend"></div>
+</header>
+<main>
+  <div id="canvas"><svg id="map" role="group" aria-label="Sources and paths map"></svg></div>
+</main>
+<footer>No scores or volumes: a later version can add 30-day item counts per source once VM counts are in. Filters apply to source nodes; empty filter group means all.</footer>
+<aside id="panel" role="dialog" aria-modal="false" aria-labelledby="panel-title" aria-hidden="true">
+  <button class="close" id="panel-close" aria-label="Close panel">&times;</button>
+  <div id="panel-body"></div>
+</aside>
+
+<script type="application/json" id="map-data">
+{
+  "meta": {
+    "title": "OSINT Monitor: sources and paths (draft 2026-12-19)",
+    "spec": "docs/fusion/SOURCES-MAP.md",
+    "domains": ["policy", "defense-contracts", "military-conflict", "aviation-advisory", "general-news", "other-structured"],
+    "actors": ["EU", "EZ", "US", "JP", "CA", "MX", "VE", "CN", "RU", "KP", "KR", "TW", "UA", "GLOBAL"],
+    "statuses": ["live", "off", "needs-key", "proposed"],
+    "lanes": ["Source", "Collector / Tier", "Pipeline", "Product", "Fusion", "View"]
+  },
+  "nodes": [
+    {"id": "rss-defense-gov", "kind": "source", "name": "Defense.gov", "status": "live", "domains": ["policy", "defense-contracts"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "US DoD news releases; includes daily contract announcements."},
+    {"id": "rss-state", "kind": "source", "name": "State Department", "status": "live", "domains": ["policy"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "US foreign-policy statements and briefings."},
+    {"id": "rss-whitehouse", "kind": "source", "name": "White House", "status": "live", "domains": ["policy"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "Presidential actions, statements, fact sheets."},
+    {"id": "rss-ecb", "kind": "source", "name": "ECB Press", "status": "live", "domains": ["policy"], "actors": ["EZ"], "collector": "RSSCollector", "tier": "warm", "description": "Monetary-policy decisions and press releases."},
+    {"id": "rss-fed-press", "kind": "source", "name": "Federal Reserve Press", "status": "live", "domains": ["policy"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "Fed policy releases."},
+    {"id": "rss-fed-speeches", "kind": "source", "name": "Federal Reserve Speeches", "status": "live", "domains": ["policy"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "Speeches; early signals of policy shifts."},
+    {"id": "rss-bis", "kind": "source", "name": "BIS Press", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Central-bank coordination and research releases."},
+    {"id": "rss-ec", "kind": "source", "name": "European Commission Press", "status": "live", "domains": ["policy"], "actors": ["EU"], "collector": "RSSCollector", "tier": "warm", "description": "Commission decisions, proposals, sanctions packages."},
+    {"id": "rss-council", "kind": "source", "name": "Council of the EU Press", "status": "live", "domains": ["policy"], "actors": ["EU"], "collector": "RSSCollector", "tier": "warm", "description": "Council conclusions and adopted acts."},
+    {"id": "rss-ep", "kind": "source", "name": "European Parliament Press", "status": "live", "domains": ["policy"], "actors": ["EU"], "collector": "RSSCollector", "tier": "warm", "description": "Parliament votes and positions."},
+    {"id": "rss-un-news", "kind": "source", "name": "UN News", "status": "live", "domains": ["general-news"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "UN reporting on crises."},
+    {"id": "rss-un-press", "kind": "source", "name": "UN Press", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Security Council and GA meeting coverage."},
+    {"id": "rss-wires", "kind": "source", "name": "ANSA (it, en), Europa Press", "status": "live", "domains": ["general-news"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Wire services (3 feeds)."},
+    {"id": "rss-news", "kind": "source", "name": "BBC World, BBC Mundo, Rai News, DW, France 24 (en, es), Al Jazeera, SCMP, Il Sole 24 Ore, El País, Clarín, Kyiv Independent", "status": "live", "domains": ["general-news"], "actors": ["GLOBAL", "CN", "UA"], "collector": "RSSCollector", "tier": "warm", "description": "Broadcast and newspaper international desks (12 feeds)."},
+    {"id": "rss-analysis", "kind": "source", "name": "War on the Rocks, Crisis Group, SIPRI, Bruegel", "status": "live", "domains": ["policy", "military-conflict"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Analysis and think-tank output (4 feeds)."},
+    {"id": "rss-defense-press", "kind": "source", "name": "Defense News, Breaking Defense", "status": "live", "domains": ["defense-contracts", "military-conflict"], "actors": ["US", "GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Defense trade press; procurement and programmes."},
+    {"id": "gdelt", "kind": "source", "name": "GDELT", "status": "live", "domains": ["general-news"], "actors": ["GLOBAL"], "collector": "GDELTCollector", "tier": "warm", "description": "Global news index; largest volume feeding Developments."},
+    {"id": "acled", "kind": "source", "name": "ACLED", "status": "live", "domains": ["military-conflict"], "actors": ["GLOBAL"], "collector": "ACLEDCollector", "tier": "cold", "description": "Coded conflict events with place and date. Check on the VM that it returns data (API access)."},
+    {"id": "firms", "kind": "source", "name": "NASA FIRMS", "status": "live", "domains": ["military-conflict"], "actors": ["GLOBAL"], "collector": "NASAFIRMSCollector", "tier": "cold", "description": "Satellite thermal anomalies; can corroborate strikes and fires."},
+    {"id": "usgs", "kind": "source", "name": "USGS Seismic", "status": "live", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "USGSSeismicCollector", "tier": "cold", "description": "Earthquakes; separates natural events from explosions."},
+    {"id": "sanctions", "kind": "source", "name": "UN Consolidated + second sanctions list", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "SanctionsCollector", "tier": "cold", "description": "Sanctions designations; implementation of policy."},
+    {"id": "iaea", "kind": "source", "name": "IAEA", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "IAEACollector", "tier": "cold", "description": "Nuclear safeguards statements."},
+    {"id": "nvd", "kind": "source", "name": "NVD", "status": "live", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "NVDCollector", "tier": "cold", "description": "Vulnerability records. Outside focus domains."},
+    {"id": "unhcr", "kind": "source", "name": "UNHCR", "status": "live", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "UNHCRCollector", "tier": "cold", "description": "Displacement figures; slow-moving consequence of conflict."},
+    {"id": "sec", "kind": "source", "name": "SEC Defense filings", "status": "live", "domains": ["defense-contracts"], "actors": ["US"], "collector": "SECDefenseMonitor", "tier": "cold", "description": "Defense-company filings (8-K etc.)."},
+    {"id": "documents", "kind": "source", "name": "Government documents", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "DocumentCollector", "tier": "cold", "description": "Official documents; modality unmapped in fusion today."},
+
+    {"id": "adsb", "kind": "source", "name": "ADS-B military tracks", "status": "off", "domains": ["military-conflict"], "actors": ["GLOBAL"], "collector": "ADSBTrackCollector, ADSBCollector", "tier": "hot", "whyOff": "0 of 948 items in Developments; aviation scope now = advisories only."},
+    {"id": "infra", "kind": "source", "name": "DNS, BGP, RIPE Atlas, submarine cables", "status": "off", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "DNSHealthMonitor, BGPMonitor, RIPEAtlasMonitor, SubmarineCableMonitor", "tier": "hot (DNS, RIPE), warm (BGP, cables)", "whyOff": "0 in Developments."},
+    {"id": "markets", "kind": "source", "name": "Currency, commodities, defense stocks", "status": "off", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "CurrencyCollector, CommodityMonitor, DefenseStockMonitor", "tier": "hot", "whyOff": "0 in Developments."},
+    {"id": "seismic-expl", "kind": "source", "name": "Seismic explosion detector", "status": "off", "domains": ["military-conflict"], "actors": ["GLOBAL"], "collector": "SeismicExplosionDetector", "tier": "hot", "whyOff": "0 in Developments."},
+    {"id": "travel", "kind": "source", "name": "Travel advisories", "status": "off", "domains": ["aviation-advisory"], "actors": ["GLOBAL"], "collector": "TravelAdvisoryCollector", "tier": "warm", "whyOff": "0 in Developments; may return under aviation advisories."},
+    {"id": "ooni", "kind": "source", "name": "OONI censorship", "status": "off", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "OONICollector", "tier": "warm", "whyOff": "0 in Developments."},
+    {"id": "flights", "kind": "source", "name": "Flight routes", "status": "off", "domains": ["aviation-advisory"], "actors": ["GLOBAL"], "collector": "FlightRouteMonitor", "tier": "warm", "whyOff": "Never succeeded (3,049 consecutive failures)."},
+    {"id": "social", "kind": "source", "name": "Nitter, X For You", "status": "off", "domains": ["general-news"], "actors": ["GLOBAL"], "collector": "NitterCollector, XForYouCollector", "tier": "warm", "whyOff": "Nitter dead; X needs a browser session."},
+    {"id": "misc", "kind": "source", "name": "Congress, Wikipedia edits, Finance bridge", "status": "off", "domains": ["policy"], "actors": ["US", "GLOBAL"], "collector": "CongressCollector, WikipediaEditMonitor, FinanceBridgeCollector", "tier": "cold", "whyOff": "Never succeeded on the VM."},
+    {"id": "feeds-off", "kind": "source", "name": "Reuters World, EFE, Lawfare, CSIS", "status": "off", "domains": ["general-news", "policy"], "actors": ["GLOBAL", "US"], "collector": "RSSCollector", "tier": "warm", "whyOff": "Feed dead, blocked (403) or stale (CSIS newest 2016)."},
+
+    {"id": "sam", "kind": "source", "name": "SAM.gov contract awards", "status": "needs-key", "domains": ["defense-contracts"], "actors": ["US"], "collector": "SAMContractMonitor", "tier": "cold", "key": "SAM_GOV_API_KEY"},
+    {"id": "notam", "kind": "source", "name": "FAA NOTAMs", "status": "needs-key", "domains": ["aviation-advisory"], "actors": ["US", "GLOBAL"], "collector": "NOTAMCollector", "tier": "cold", "key": "FAA_NOTAM_KEY"},
+    {"id": "comtrade", "kind": "source", "name": "UN COMTRADE", "status": "needs-key", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "COMTRADECollector", "tier": "cold", "key": "COMTRADE_API_KEY"},
+    {"id": "spacetrack", "kind": "source", "name": "Satellite tracking", "status": "needs-key", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "SatelliteTracker", "tier": "cold", "key": "SPACETRACK_USER"},
+
+    {"id": "p-fedreg", "kind": "source", "name": "US Federal Register", "status": "proposed", "domains": ["policy"], "actors": ["US"], "collector": null, "tier": "cold", "description": "Executive orders, rules, notices; dated, structured; the US implementation record."},
+    {"id": "p-eurlex", "kind": "source", "name": "EU Official Journal (EUR-Lex)", "status": "proposed", "domains": ["policy"], "actors": ["EU"], "collector": null, "tier": "cold", "description": "Adopted acts incl. sanctions regulations; the EU implementation record."},
+    {"id": "p-cb", "kind": "source", "name": "Central banks: BoJ, Bank of Canada, Banxico, PBoC, CBR", "status": "proposed", "domains": ["policy"], "actors": ["JP", "CA", "MX", "CN", "RU"], "collector": null, "tier": "cold", "description": "Rate and policy decisions outside ECB/Fed."},
+    {"id": "p-mfa", "kind": "source", "name": "Foreign ministries: MOFA Japan, Global Affairs Canada, SRE Mexico, PRC MFA, Russian MFA, Taiwan MOFA, ROK MOFA", "status": "proposed", "domains": ["policy"], "actors": ["JP", "CA", "MX", "CN", "RU", "TW", "KR"], "collector": null, "tier": "cold", "description": "Official statements; the \"said\" side of say-vs-do."},
+    {"id": "p-kremlin", "kind": "source", "name": "Kremlin and Venezuelan government releases", "status": "proposed", "domains": ["policy"], "actors": ["RU", "VE"], "collector": null, "tier": "cold", "description": "Head-of-state decrees and statements."},
+    {"id": "p-dod-contracts", "kind": "source", "name": "DoD daily contract announcements (structured)", "status": "proposed", "domains": ["defense-contracts"], "actors": ["US"], "collector": null, "tier": "cold", "description": "Parse the Defense.gov contracts page into award records (vendor, value, programme)."},
+    {"id": "p-eu-defence", "kind": "source", "name": "EU EDF / EDA / NATO NSPA notices", "status": "proposed", "domains": ["defense-contracts"], "actors": ["EU"], "collector": null, "tier": "cold", "description": "European defence funding and procurement awards."},
+    {"id": "p-mod-reports", "kind": "source", "name": "Official MoD daily reports: Ukraine General Staff, Japan Joint Staff (intercepts, ship transits), Taiwan MND (PLA activity), ROK JCS", "status": "proposed", "domains": ["military-conflict"], "actors": ["UA", "JP", "TW", "KR", "KP", "CN", "RU"], "collector": null, "tier": "cold", "description": "Daily, attributable counts; high value for JP/TW/KR/UA."},
+    {"id": "p-easa-czib", "kind": "source", "name": "EASA conflict-zone bulletins + FAA advisories", "status": "proposed", "domains": ["aviation-advisory"], "actors": ["GLOBAL"], "collector": null, "tier": "cold", "description": "Airspace risk notices; low volume, place and date attached."},
+    {"id": "p-notam-closures", "kind": "source", "name": "Airspace closure NOTAMs (focus regions only)", "status": "proposed", "domains": ["aviation-advisory"], "actors": ["GLOBAL"], "collector": null, "tier": "cold", "description": "Closures that precede or follow military action."},
+
+    {"id": "tier-hot", "kind": "stage", "lane": 1, "name": "Hot tier (2.5 min, disabled)", "status": "off", "mark": "\u25CB DISABLED", "description": "Drawn as an empty, disabled lane: no live source runs in it. Off sources that were hot-tier connect here, dashed; no edge beyond the tier."},
+    {"id": "tier-warm", "kind": "stage", "lane": 1, "name": "Warm tier (10 min)", "description": "RSS and GDELT."},
+    {"id": "tier-cold", "kind": "stage", "lane": 1, "name": "Cold tier (60 min)", "description": "Structured and slow sources."},
+    {"id": "st-dedup", "kind": "stage", "lane": 2, "name": "Dedup", "description": "Drops repeats by content hash and near-duplicate text."},
+    {"id": "st-nlp", "kind": "stage", "lane": 2, "name": "NLP: entities, claims", "description": "Who, what, where; structured claims."},
+    {"id": "st-cluster", "kind": "stage", "lane": 2, "name": "Clustering + segmentation", "description": "Groups items into stories; cuts links that cannot be one Development."},
+    {"id": "st-records", "kind": "stage", "lane": 2, "name": "Structured records grouping", "description": "Groups structured rows (ACLED, FIRMS, sanctions) by identity."},
+    {"id": "st-geo", "kind": "stage", "lane": 2, "name": "Geocoding", "description": "Place names to coordinates; in-memory cache, cold after each restart."},
+    {"id": "st-corrob", "kind": "stage", "lane": 2, "name": "Corroboration", "description": "Independent-source agreement; stored on each Event."},
+    {"id": "pr-dev", "kind": "stage", "lane": 3, "name": "Development", "description": "One story over time. The unit the analyst reads."},
+    {"id": "pr-sit", "kind": "stage", "lane": 3, "name": "Situation", "description": "A theatre or conflict grouping Developments."},
+    {"id": "pr-rel", "kind": "stage", "lane": 3, "name": "Development links (proposed)", "status": "proposed", "description": "Typed links: implements, reaction_to, follow_up, contradicts. Lets a past policy statement be re-read when a later event happens (D2)."},
+    {"id": "fu-evidence", "kind": "stage", "lane": 4, "name": "Fusion evidence (redesigned)", "description": "Non-news records attached to a Development by place, time and actor; shown as an evidence list (D3)."},
+    {"id": "fu-score", "kind": "stage", "lane": 4, "name": "View-time score", "description": "Temporary, computed on page load, never stored; drill-down shows the evidence behind it (D3)."},
+    {"id": "v-dev", "kind": "stage", "lane": 5, "name": "Development view", "description": "Story, sources, evidence, links."},
+    {"id": "v-sit", "kind": "stage", "lane": 5, "name": "Situation view", "description": "Developments in a theatre, links between them."}
+  ],
+  "edges": [
+    {"from": "rss-defense-gov", "to": "tier-warm", "style": "live"},
+    {"from": "rss-state", "to": "tier-warm", "style": "live"},
+    {"from": "rss-whitehouse", "to": "tier-warm", "style": "live"},
+    {"from": "rss-ecb", "to": "tier-warm", "style": "live"},
+    {"from": "rss-fed-press", "to": "tier-warm", "style": "live"},
+    {"from": "rss-fed-speeches", "to": "tier-warm", "style": "live"},
+    {"from": "rss-bis", "to": "tier-warm", "style": "live"},
+    {"from": "rss-ec", "to": "tier-warm", "style": "live"},
+    {"from": "rss-council", "to": "tier-warm", "style": "live"},
+    {"from": "rss-ep", "to": "tier-warm", "style": "live"},
+    {"from": "rss-un-news", "to": "tier-warm", "style": "live"},
+    {"from": "rss-un-press", "to": "tier-warm", "style": "live"},
+    {"from": "rss-wires", "to": "tier-warm", "style": "live"},
+    {"from": "rss-news", "to": "tier-warm", "style": "live"},
+    {"from": "rss-analysis", "to": "tier-warm", "style": "live"},
+    {"from": "rss-defense-press", "to": "tier-warm", "style": "live"},
+    {"from": "gdelt", "to": "tier-warm", "style": "live"},
+    {"from": "acled", "to": "tier-cold", "style": "live"},
+    {"from": "firms", "to": "tier-cold", "style": "live"},
+    {"from": "usgs", "to": "tier-cold", "style": "live"},
+    {"from": "sanctions", "to": "tier-cold", "style": "live"},
+    {"from": "iaea", "to": "tier-cold", "style": "live"},
+    {"from": "nvd", "to": "tier-cold", "style": "live"},
+    {"from": "unhcr", "to": "tier-cold", "style": "live"},
+    {"from": "sec", "to": "tier-cold", "style": "live"},
+    {"from": "documents", "to": "tier-cold", "style": "live"},
+    {"from": "tier-warm", "to": "st-dedup", "style": "live", "note": "Narrative path."},
+    {"from": "st-dedup", "to": "st-nlp", "style": "live", "note": "Narrative path."},
+    {"from": "st-nlp", "to": "st-cluster", "style": "live", "note": "Narrative path."},
+    {"from": "st-cluster", "to": "st-geo", "style": "live", "note": "Narrative path."},
+    {"from": "st-geo", "to": "st-corrob", "style": "live", "note": "Narrative path."},
+    {"from": "st-corrob", "to": "pr-dev", "style": "live", "note": "Narrative path."},
+    {"from": "tier-cold", "to": "st-dedup", "style": "live", "note": "Structured path; today it almost never reaches a Development."},
+    {"from": "st-dedup", "to": "st-records", "style": "live", "note": "Structured path; today it almost never reaches a Development."},
+    {"from": "st-records", "to": "fu-evidence", "style": "live", "note": "Structured path; today it almost never reaches a Development."},
+    {"from": "pr-dev", "to": "pr-sit", "style": "live", "note": "Grouping."},
+    {"from": "pr-dev", "to": "pr-rel", "style": "proposed", "note": "Proposed: typed links between Developments."},
+    {"from": "pr-rel", "to": "pr-sit", "style": "proposed", "note": "A new link can move a past Development into or across a Situation."},
+    {"from": "fu-evidence", "to": "pr-dev", "style": "proposed", "note": "Proposed attachment by place + time + actor (rule = D5, open)."},
+    {"from": "fu-evidence", "to": "fu-score", "style": "live", "note": "View only."},
+    {"from": "pr-dev", "to": "v-dev", "style": "live"},
+    {"from": "fu-score", "to": "v-dev", "style": "live"},
+    {"from": "pr-sit", "to": "v-sit", "style": "live"},
+    {"from": "pr-rel", "to": "v-sit", "style": "proposed"},
+    {"from": "p-fedreg", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-eurlex", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-cb", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-mfa", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-kremlin", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-dod-contracts", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-eu-defence", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-mod-reports", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-easa-czib", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "p-notam-closures", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
+    {"from": "feeds-off", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "adsb", "to": "tier-hot", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "infra", "to": "tier-hot", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "infra", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "markets", "to": "tier-hot", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "seismic-expl", "to": "tier-hot", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "travel", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "ooni", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "flights", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "social", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "misc", "to": "tier-cold", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "sam", "to": "tier-cold", "style": "inactive", "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "notam", "to": "tier-cold", "style": "inactive", "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "comtrade", "to": "tier-cold", "style": "inactive", "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."},
+    {"from": "spacetrack", "to": "tier-cold", "style": "inactive", "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."}
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("map-data").textContent);
+  var SVGNS = "http://www.w3.org/2000/svg";
+
+  var DOMAIN_COLORS = {
+    "policy": "#7b5ea7",
+    "defense-contracts": "#1b9e77",
+    "military-conflict": "#c0392b",
+    "aviation-advisory": "#a0522d",
+    "general-news": "#7f8c1f",
+    "other-structured": "#d16ba5"
+  };
+  var STATUS_INFO = {
+    "live": { label: "Live", mark: "● LIVE", desc: "running on the VM" },
+    "off": { label: "Off", mark: "○ OFF", desc: "code kept, switched off in config" },
+    "needs-key": { label: "Needs key", mark: "⚿ KEY", desc: "code exists, runs only with an API key not on the VM" },
+    "proposed": { label: "Proposed", mark: "◇ PROP", desc: "no collector yet" }
+  };
+
+  var byId = {};
+  DATA.nodes.forEach(function (n) { byId[n.id] = n; });
+  var sources = DATA.nodes.filter(function (n) { return n.kind === "source"; });
+  var stages = DATA.nodes.filter(function (n) { return n.kind === "stage"; });
+
+  // ---------- geometry ----------
+  var W = 1640;
+  var LANES = [
+    { name: "Source", x: 12, w: 286 },
+    { name: "Collector / Tier", x: 318, w: 150 },
+    { name: "Pipeline", x: 482, w: 640 },
+    { name: "Product", x: 1136, w: 160 },
+    { name: "Fusion", x: 1310, w: 160 },
+    { name: "View", x: 1484, w: 144 }
+  ];
+  var SRC = { x: 22, w: 268, h: 24, gap: 6, head: 24, top: 52 };
+  var STAGE_POS = {
+    "tier-hot":   { x: 330, y: 70, w: 128 },
+    "tier-warm":  { x: 330, y: 240, w: 128 },
+    "tier-cold":  { x: 330, y: 560, w: 128 },
+    "st-dedup":   { x: 494, y: 400, w: 112 },
+    "st-nlp":     { x: 622, y: 240, w: 112 },
+    "st-cluster": { x: 748, y: 240, w: 112 },
+    "st-geo":     { x: 874, y: 240, w: 112 },
+    "st-corrob":  { x: 1000, y: 240, w: 112 },
+    "st-records": { x: 622, y: 560, w: 112 },
+    "pr-dev":     { x: 1150, y: 240, w: 132 },
+    "pr-rel":     { x: 1150, y: 390, w: 132 },
+    "pr-sit":     { x: 1150, y: 540, w: 132 },
+    "fu-evidence":{ x: 1324, y: 560, w: 132 },
+    "fu-score":   { x: 1324, y: 700, w: 132 },
+    "v-dev":      { x: 1496, y: 240, w: 120 },
+    "v-sit":      { x: 1496, y: 540, w: 120 }
+  };
+
+  function wrap(text, max) {
+    var words = text.split(" "), lines = [], cur = "";
+    words.forEach(function (w) {
+      if (cur && (cur + " " + w).length > max) { lines.push(cur); cur = w; }
+      else { cur = cur ? cur + " " + w : w; }
+    });
+    if (cur) lines.push(cur);
+    return lines;
+  }
+  function trunc(s, n) { return s.length > n ? s.slice(0, n - 1) + "…" : s; }
+
+  // ---------- filters ----------
+  var filters = { domain: new Set(), actor: new Set(), status: new Set() };
+
+  function sourceMatches(n) {
+    if (filters.domain.size && !n.domains.some(function (d) { return filters.domain.has(d); })) return false;
+    if (filters.actor.size && !n.actors.some(function (a) { return filters.actor.has(a); })) return false;
+    if (filters.status.size && !filters.status.has(n.status)) return false;
+    return true;
+  }
+
+  function makeChip(container, group, value, label, swatch) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.setAttribute("aria-pressed", "false");
+    if (swatch) { var s = document.createElement("span"); s.className = "sw"; s.style.background = swatch; b.appendChild(s); }
+    b.appendChild(document.createTextNode(label));
+    b.addEventListener("click", function () {
+      if (filters[group].has(value)) filters[group].delete(value); else filters[group].add(value);
+      b.setAttribute("aria-pressed", filters[group].has(value) ? "true" : "false");
+      render();
+    });
+    container.appendChild(b);
+  }
+  function makeClear(container, group) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip clear"; b.textContent = "clear";
+    b.setAttribute("aria-label", "Clear " + group + " filter");
+    b.addEventListener("click", function () {
+      filters[group].clear();
+      container.querySelectorAll(".chip[aria-pressed]").forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+      render();
+    });
+    container.appendChild(b);
+  }
+  var fd = document.getElementById("f-domain"), fa = document.getElementById("f-actor"), fs = document.getElementById("f-status");
+  DATA.meta.domains.forEach(function (d) { makeChip(fd, "domain", d, d, DOMAIN_COLORS[d]); });
+  makeClear(fd, "domain");
+  DATA.meta.actors.forEach(function (a) { makeChip(fa, "actor", a, a); });
+  makeClear(fa, "actor");
+  DATA.meta.statuses.forEach(function (s) { makeChip(fs, "status", s, STATUS_INFO[s].mark.split(" ")[0] + " " + STATUS_INFO[s].label); });
+  makeClear(fs, "status");
+
+  // ---------- legend ----------
+  (function () {
+    var lg = document.getElementById("legend"), html = "<strong>Domain band:</strong>";
+    DATA.meta.domains.forEach(function (d) {
+      html += '<span class="item"><span class="box" style="background:' + DOMAIN_COLORS[d] + '"></span>' + d + "</span>";
+    });
+    html += "<strong>Status:</strong>" +
+      '<span class="item"><span class="box" style="border:1.5px solid #1d2330"></span>● LIVE</span>' +
+      '<span class="item"><span class="box" style="border:1.5px dashed #8a919c;background:#f1f2f4"></span>○ OFF</span>' +
+      '<span class="item"><span class="box" style="border:2.5px solid #c98a00"></span>⚿ KEY (needs key)</span>' +
+      '<span class="item"><span class="box" style="border:2.5px solid #2f6fd6;background:#f5f8ff"></span>◇ PROP (proposed)</span>' +
+      "<strong>Edges:</strong>" +
+      '<span class="item"><svg width="30" height="8"><line x1="0" y1="4" x2="30" y2="4" stroke="#9aa3b1" stroke-width="1.5"/></svg>live</span>' +
+      '<span class="item"><svg width="30" height="8"><line x1="0" y1="4" x2="30" y2="4" stroke="#2f6fd6" stroke-width="1.5" stroke-dasharray="6 4"/></svg>proposed</span>' +
+      '<span class="item"><svg width="30" height="8"><line x1="0" y1="4" x2="30" y2="4" stroke="#b9bec6" stroke-width="1.5" stroke-dasharray="3 4"/></svg>off / needs key (stops at tier)</span>';
+    lg.innerHTML = html;
+  })();
+
+  // ---------- graph traversal ----------
+  function pathFrom(startId) {
+    var nodes = new Set([startId]), edges = new Set();
+    function walk(dir) {
+      var queue = [startId], seen = new Set([startId]);
+      while (queue.length) {
+        var cur = queue.shift();
+        DATA.edges.forEach(function (e, i) {
+          if (!visibleEdge[i]) return;
+          var a = dir === "down" ? e.from : e.to, b = dir === "down" ? e.to : e.from;
+          if (a !== cur) return;
+          // inactive (off / needs-key) edges carry nothing beyond the tier:
+          // follow them only when the hovered node is one of their endpoints.
+          if (e.style === "inactive" && cur !== startId) return;
+          edges.add(i); nodes.add(b);
+          if (e.style === "inactive") return;
+          if (!seen.has(b)) { seen.add(b); queue.push(b); }
+        });
+      }
+    }
+    walk("down"); walk("up");
+    return { nodes: nodes, edges: edges };
+  }
+
+  // ---------- render ----------
+  var svg = document.getElementById("map");
+  var pos = {}, visibleEdge = [], nodeEls = {}, edgeEls = [];
+  var selectedId = null, lastFocus = null;
+
+  function el(tag, attrs, parent) {
+    var e = document.createElementNS(SVGNS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+
+  function render() {
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    pos = {}; nodeEls = {}; edgeEls = [];
+
+    var visibleSources = sources.filter(sourceMatches);
+    var counts = { "live": 0, "off": 0, "needs-key": 0, "proposed": 0 };
+    visibleSources.forEach(function (n) { counts[n.status]++; });
+    var total = 0; for (var k in counts) total += counts[k];
+    document.getElementById("counters").innerHTML = DATA.meta.statuses.map(function (s) {
+      return '<div class="counter ' + s + '"><b>' + counts[s] + "</b>" + STATUS_INFO[s].mark + " " + STATUS_INFO[s].label + "</div>";
+    }).join("") + '<span class="counter-note">' + total + " of " + sources.length + " sources match the filters</span>";
+
+    // layout sources grouped by primary domain
+    var y = SRC.top, headers = [];
+    DATA.meta.domains.forEach(function (d) {
+      var group = visibleSources.filter(function (n) { return n.domains[0] === d; });
+      if (!group.length) return;
+      headers.push({ d: d, y: y + 14 });
+      y += SRC.head;
+      group.forEach(function (n) {
+        pos[n.id] = { x: SRC.x, y: y, w: SRC.w, h: SRC.h };
+        y += SRC.h + SRC.gap;
+      });
+      y += 8;
+    });
+    stages.forEach(function (n) {
+      var p = STAGE_POS[n.id], lines = wrap(n.name, 17);
+      pos[n.id] = { x: p.x, y: p.y, w: p.w, h: 14 + lines.length * 15, lines: lines };
+    });
+    var H = Math.max(y + 20, 820);
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+
+    // lanes
+    LANES.forEach(function (l) {
+      el("rect", { x: l.x, y: 8, width: l.w, height: H - 16, rx: 6, class: "lane-bg" }, svg);
+      var t = el("text", { x: l.x + 10, y: 30, class: "lane-title" }, svg); t.textContent = l.name;
+    });
+    headers.forEach(function (h) {
+      var t = el("text", { x: SRC.x, y: h.y, class: "dom-head" }, svg); t.textContent = h.d;
+    });
+
+    // arrow markers
+    var defs = el("defs", {}, svg);
+    [["live", "#9aa3b1"], ["proposed", "#2f6fd6"], ["inactive", "#b9bec6"], ["hl", "#e4572e"]].forEach(function (m) {
+      var mk = el("marker", { id: "arr-" + m[0], viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto-start-reverse" }, defs);
+      el("path", { d: "M0,0 L10,5 L0,10 z", fill: m[1] }, mk);
+    });
+
+    // edges
+    var gEdges = el("g", {}, svg);
+    DATA.edges.forEach(function (e, i) {
+      var a = pos[e.from], b = pos[e.to];
+      visibleEdge[i] = !!(a && b);
+      if (!visibleEdge[i]) { edgeEls[i] = null; return; }
+      var d;
+      if (Math.abs(a.x - b.x) < 5) { // same column: vertical
+        var x = a.x + a.w / 2;
+        d = "M" + x + "," + (a.y + a.h) + " L" + x + "," + (b.y - 2);
+      } else if (b.x > a.x) {
+        var x1 = a.x + a.w, y1 = a.y + a.h / 2, x2 = b.x - 2, y2 = b.y + b.h / 2, dx = Math.max(40, (x2 - x1) / 2);
+        d = "M" + x1 + "," + y1 + " C" + (x1 + dx) + "," + y1 + " " + (x2 - dx) + "," + y2 + " " + x2 + "," + y2;
+      } else { // backward: leave from top of source, enter bottom of target
+        var bx1 = a.x + a.w / 2, by1 = a.y, bx2 = b.x + b.w * 0.75, by2 = b.y + b.h + 2;
+        d = "M" + bx1 + "," + by1 + " C" + bx1 + "," + (by1 - 80) + " " + bx2 + "," + (by2 + 80) + " " + bx2 + "," + by2;
+      }
+      var p = el("path", { d: d, class: "edge e-" + e.style, "marker-end": "url(#arr-" + e.style + ")" }, gEdges);
+      var t = el("title", {}, p); t.textContent = e.from + " → " + e.to + (e.note ? ": " + e.note : "");
+      edgeEls[i] = p;
+    });
+
+    // nodes
+    var gNodes = el("g", {}, svg);
+    DATA.nodes.forEach(function (n) {
+      var p = pos[n.id]; if (!p) return;
+      var status = n.status || (n.kind === "stage" ? "live" : "live");
+      var cls = "node " + n.kind + " st-" + status + (n.id === selectedId ? " selected" : "");
+      var g = el("g", { class: cls, tabindex: 0, role: "button", "data-id": n.id,
+        "aria-label": n.name + (n.mark ? ", disabled" : n.status ? ", " + STATUS_INFO[n.status].label : "") + (n.kind === "source" ? ", domain " + n.domains.join(" and ") : ", stage") }, gNodes);
+      var title = el("title", {}, g); title.textContent = n.name;
+      el("rect", { class: "body", x: p.x, y: p.y, width: p.w, height: p.h, rx: 4 }, g);
+      if (n.kind === "source") {
+        var bh = p.h / n.domains.length;
+        n.domains.forEach(function (d, k) {
+          el("rect", { x: p.x, y: p.y + k * bh, width: 7, height: bh, fill: DOMAIN_COLORS[d] }, g);
+        });
+        var t = el("text", { x: p.x + 13, y: p.y + 16 }, g); t.textContent = trunc(n.name, 33);
+        var m = el("text", { x: p.x + p.w - 6, y: p.y + 16, "text-anchor": "end", class: "mark" }, g);
+        m.textContent = STATUS_INFO[n.status].mark;
+      } else {
+        p.lines.forEach(function (line, k) {
+          var t2 = el("text", { x: p.x + 8, y: p.y + 19 + k * 15 }, g); t2.textContent = line;
+        });
+        if (n.status) {
+          var m2 = el("text", { x: p.x + p.w - 6, y: p.y - 4, "text-anchor": "end", class: "mark" }, g);
+          m2.textContent = n.mark || STATUS_INFO[n.status].mark;
+        }
+      }
+      g.addEventListener("mouseenter", function () { highlight(n.id); });
+      g.addEventListener("mouseleave", function () { highlight(null); });
+      g.addEventListener("focus", function () { highlight(n.id); });
+      g.addEventListener("blur", function () { highlight(null); });
+      g.addEventListener("click", function () { openPanel(n.id, g); });
+      g.addEventListener("keydown", function (ev) {
+        if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); openPanel(n.id, g); }
+      });
+      nodeEls[n.id] = g;
+    });
+  }
+
+  function highlight(id) {
+    Object.keys(nodeEls).forEach(function (k) { nodeEls[k].classList.remove("hl"); });
+    edgeEls.forEach(function (e) { if (e) { e.classList.remove("hl"); } });
+    if (!id) { svg.classList.remove("focus"); restoreMarkers(); return; }
+    var p = pathFrom(id);
+    svg.classList.add("focus");
+    p.nodes.forEach(function (k) { if (nodeEls[k]) nodeEls[k].classList.add("hl"); });
+    p.edges.forEach(function (i) {
+      var e = edgeEls[i]; if (!e) return;
+      e.classList.add("hl");
+      if (DATA.edges[i].style === "live") e.setAttribute("marker-end", "url(#arr-hl)");
+    });
+  }
+  function restoreMarkers() {
+    edgeEls.forEach(function (e, i) { if (e) e.setAttribute("marker-end", "url(#arr-" + DATA.edges[i].style + ")"); });
+  }
+
+  // ---------- panel ----------
+  var panel = document.getElementById("panel"), body = document.getElementById("panel-body");
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  function openPanel(id, fromEl) {
+    var n = byId[id];
+    selectedId = id; lastFocus = fromEl || document.activeElement;
+    Object.keys(nodeEls).forEach(function (k) { nodeEls[k].classList.toggle("selected", k === id); });
+    var h = "<h2 id=\"panel-title\">" + esc(n.name) + "</h2>";
+    if (n.status) h += '<span class="badge ' + n.status + '">' + (n.mark || STATUS_INFO[n.status].mark) + "</span> ";
+    var desc = n.description || (n.whyOff ? "Why off: " + n.whyOff : null) ||
+      (n.key ? "Code exists; not built on the VM. Needs key " + n.key + ". Any key on the VM needs owner approval and coordination with the Data & AI Team." : null);
+    if (desc) h += '<p class="desc">' + esc(desc) + "</p>";
+    h += "<dl><dt>ID</dt><dd><code>" + esc(n.id) + "</code></dd>";
+    if (n.kind === "source") {
+      h += "<dt>Status</dt><dd>" + STATUS_INFO[n.status].label + " (" + STATUS_INFO[n.status].desc + ")</dd>";
+      h += "<dt>Domain</dt><dd>" + n.domains.map(function (d) {
+        return '<span class="dom"><span style="width:10px;height:10px;display:inline-block;border-radius:2px;background:' + DOMAIN_COLORS[d] + '"></span>' + esc(d) + "</span>";
+      }).join("") + "</dd>";
+      h += "<dt>Actors</dt><dd>" + esc(n.actors.join(", ")) + "</dd>";
+      h += "<dt>Collector</dt><dd>" + (n.collector ? esc(n.collector) : "<em>none yet</em>") + "</dd>";
+      var tierTxt = esc(n.tier || "");
+      if (n.status === "proposed") tierTxt = "cold (spec: daily or hourly; exact tier set per source after volume check)";
+      h += "<dt>Tier</dt><dd>" + tierTxt + "</dd>";
+      if (n.key) h += "<dt>Key</dt><dd><code>" + esc(n.key) + "</code></dd>";
+    } else {
+      h += "<dt>Lane</dt><dd>" + esc(DATA.meta.lanes[n.lane]) + "</dd>";
+    }
+    h += "</dl>";
+    var outs = DATA.edges.filter(function (e) { return e.from === id; });
+    var ins = DATA.edges.filter(function (e) { return e.to === id; });
+    function edgeList(list, key) {
+      return '<ul class="edges">' + list.map(function (e) {
+        return "<li>" + esc(byId[e[key]].name.length > 60 ? byId[e[key]].name.slice(0, 59) + "…" : byId[e[key]].name) +
+          (e.style !== "live" ? " <em>(" + (e.style === "inactive" ? "dashed, stops at tier" : "proposed") + ")</em>" : "") +
+          (e.note ? "<br><small>" + esc(e.note) + "</small>" : "") + "</li>";
+      }).join("") + "</ul>";
+    }
+    if (n.kind === "stage") {
+      if (ins.length) h += '<p class="note">From (' + ins.length + "):</p>" + edgeList(ins.length > 8 ? [] : ins, "from") + (ins.length > 8 ? '<p class="note">' + ins.length + " incoming edges; hover the node to see them.</p>" : "");
+    }
+    if (outs.length) h += '<p class="note">To:</p>' + edgeList(outs, "to");
+    body.innerHTML = h;
+    panel.classList.add("open"); panel.setAttribute("aria-hidden", "false");
+    document.getElementById("panel-close").focus({ preventScroll: true });
+  }
+  function closePanel() {
+    if (!panel.classList.contains("open")) return;
+    panel.classList.remove("open"); panel.setAttribute("aria-hidden", "true");
+    selectedId = null;
+    Object.keys(nodeEls).forEach(function (k) { nodeEls[k].classList.remove("selected"); });
+    var target = lastFocus && lastFocus.getAttribute && nodeEls[lastFocus.getAttribute("data-id")];
+    if (target) target.focus({ preventScroll: true });
+  }
+  document.getElementById("panel-close").addEventListener("click", closePanel);
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") closePanel(); });
+
+  render();
+})();
+</script>
+</body>
+</html>
