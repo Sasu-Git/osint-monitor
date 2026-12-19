@@ -9,7 +9,7 @@ Structured feeds are excluded, because they are grouped by record identity inste
 **Reproduce:**
 ```
 OSINT_DB_URL=sqlite:///data/eval/recall-2026-09-25.db python main.py inspect clustering --export review.json
-python main.py inspect clustering --review evaluations/clustering-recall-2026-09-25.json
+python main.py inspect clustering --review evaluations/_archive/clustering-recall-2026-09-25.json
 ```
 The review file carries both the labelled noise sample and the labelled near-band pairs; `--review` scores the rule and a sweep of cut-offs.
 
