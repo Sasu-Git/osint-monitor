@@ -38,7 +38,7 @@ from pathlib import Path
 
 # Collector families, in report order.
 FAMILIES = ["rss", "social", "government", "documents", "sanctions", "structured", "sigint",
-            "infrastructure", "spectrum", "financial", "adsb"]
+            "infrastructure", "spectrum", "financial", "contracts", "adsb"]
 
 ACTIVE, NO_OBSERVATIONS, DISABLED, ERRORS, UNKNOWN = (
     "active", "enabled / no observations", "disabled", "recurrent errors observed", "unknown")
@@ -134,7 +134,7 @@ def gate_status(gate: Gate, env=None) -> tuple[bool, str | None]:
 
 def configured_endpoints(config=None) -> list[Endpoint]:
     from osint_monitor.collectors import (
-        adsb, adsb_tracks, financial, govint, infrastructure as infra, sanctions, sigint, spectrum, structured,
+        adsb, adsb_tracks, contracts, financial, govint, infrastructure as infra, sanctions, sigint, spectrum, structured,
     )
     from osint_monitor.core.config import load_sources_config
     from osint_monitor.processors.documents import DocumentCollector
@@ -246,6 +246,12 @@ def configured_endpoints(config=None) -> list[Endpoint]:
                      financial.SAMContractMonitor.API_URL, target=kw, gate=Gate(env=("SAM_GOV_API_KEY",))))
     add(Endpoint("financial", "FinanceBridgeCollector", "finance_agent (sibling repository)", "Financial Intelligence (Quant)",
                  "local subprocess run.py", "local", gate=Gate(prerequisite="finance_agent")))
+
+    add(Endpoint("contracts", "USAspendingDoDCollector", "USAspending.gov (US Treasury)", "USAspending DoD Contracts",
+                 "award search (DoD, FMS or focus actor) + award detail", contracts.SEARCH_URL,
+                 gate=Gate(config_enabled=config.contracts.enabled,
+                           access=None if config.contracts.enabled else "contracts.enabled is false"),
+                 note="DoD awards are published ~90 days after the action date"))
 
     add(Endpoint("adsb", "ADSBTrackCollector", "ADSB.lol", "ADSB Military Tracks", "global military aircraft",
                  adsb_tracks.ADSB_LOL_MIL, note=f"filtered locally to {len(adsb_tracks.WATCH_REGIONS)} regions"))

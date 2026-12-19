@@ -50,6 +50,8 @@ SOURCE_MODALITY: dict[str, str] = {
     "infrastructure": "infrastructure",
     # Financial
     "financial": "financial",
+    # Contract awards (USAspending)
+    "contracts": "contracts",
     # Spectrum / RF
     "spectrum": "spectrum",
     # Aviation & maritime tracking

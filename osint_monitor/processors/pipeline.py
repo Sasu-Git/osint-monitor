@@ -179,6 +179,11 @@ def build_collectors() -> list[BaseCollector]:
     except ImportError:
         logger.debug("Financial collectors not available")
 
+    # Contract awards (USAspending DoD), off unless contracts.enabled in sources.yaml
+    if config.contracts.enabled:
+        from osint_monitor.collectors.contracts import USAspendingDoDCollector
+        collectors.append(USAspendingDoDCollector(config=config.contracts.usaspending_dod))
+
     # Spectrum intelligence (satellite tracking, RIPE Atlas, Wikipedia edits, cable monitoring)
     try:
         from osint_monitor.collectors.spectrum import (

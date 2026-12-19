@@ -42,6 +42,67 @@ tiers:
     - CongressCollector        # no CONGRESS_API_KEY
     - WikipediaEditMonitor     # 403 from the Wikipedia API
 
+# Contract awards (cold tier). USAspending.gov public API, no key. DoD data arrives ~90 days after the
+# action date: backfill and history, not a same-day signal (docs/fusion/dod-contracts-usaspending.md).
+# Off by default; the owner turns it on at deploy. One item per award that is an FMS or concerns a focus actor.
+contracts:
+  enabled: false
+  usaspending_dod:
+    min_amount: 7500000
+    award_type_codes: [A, B, C, D]       # BPA call, purchase order, delivery order, definitive contract
+    date_type: new_awards_only           # window on the base obligation date; last_modified_date also accepted
+    initial_lookback_days: 120           # first run (no state file)
+    overlap_days: 14                     # re-read before the watermark for late-published awards
+    page_size: 100
+    max_pages: 10
+    max_detail_calls: 300                # award-detail requests (FMS flag) per run
+    timeout_seconds: 30
+    state_path: data/state/usaspending_dod.json
+    # Focus actors: `terms` match whole words in the award description (case-insensitive), after `not_terms`
+    # are removed; `country_codes` (ISO alpha-3) match the place of performance. The US is the buyer of every
+    # award, so it has no terms or codes: listing it would keep every award.
+    focus_actors:
+      - name: European Union
+        terms: [European Union]
+        country_codes: [AUT, BEL, BGR, HRV, CYP, CZE, DNK, EST, FIN, FRA, DEU, GRC, HUN, IRL, ITA, LVA, LTU,
+                        LUX, MLT, NLD, POL, PRT, ROU, SVK, SVN, ESP, SWE]
+      - name: Eurozone
+        terms: [Eurozone, euro area]
+      - name: United States
+      - name: Japan
+        terms: [Japan, Japanese]
+        country_codes: [JPN]
+      - name: Canada
+        terms: [Canada, Canadian]
+        country_codes: [CAN]
+      - name: Mexico
+        terms: [Mexico, Mexican]
+        not_terms: [New Mexico]
+        country_codes: [MEX]
+      - name: Venezuela
+        terms: [Venezuela, Venezuelan]
+        country_codes: [VEN]
+      - name: China
+        terms: [China, Chinese, PRC, People's Republic of China]
+        not_terms: [China Lake]
+        country_codes: [CHN]
+      - name: Russia
+        terms: [Russia, Russian]
+        country_codes: [RUS]
+      - name: North Korea
+        terms: [North Korea, DPRK]
+        country_codes: [PRK]
+      - name: South Korea
+        terms: [South Korea, Republic of Korea, ROK, Korea, Korean]
+        not_terms: [North Korea, North Korean]
+        country_codes: [KOR]
+      - name: Taiwan
+        terms: [Taiwan, Taiwanese, TECRO, Taipei]
+        country_codes: [TWN]
+      - name: Ukraine
+        terms: [Ukraine, Ukrainian, USAI]
+        country_codes: [UKR]
+
 # RSS Feeds - these work without API keys.
 # Per feed: `identity` is the organisation (several feeds may share one; default: the feed name),
 # `language` the ISO 639-1 language of the content (stored as published, never translated),

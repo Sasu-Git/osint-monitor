@@ -37,6 +37,7 @@ COLLECTOR_TIERS: dict[str, str] = {
     "ADSBCollector": "hot",
     "COMTRADECollector": "cold",
     "SAMContractMonitor": "cold",
+    "USAspendingDoDCollector": "cold",   # contracts.enabled in sources.yaml
     "SatelliteTracker": "cold",
     "RIPEAtlasMonitor": "hot",
     # Browser-based collectors

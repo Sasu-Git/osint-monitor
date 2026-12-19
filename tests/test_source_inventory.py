@@ -25,9 +25,11 @@ def test_inventory_covers_every_collector_build_collectors_can_build(monkeypatch
     for k, v in GATED_ENV.items():
         monkeypatch.setenv(k, v)
     built = {type(c).__name__ for c in build_collectors()}
-    listed = {e.collector for e in inv.configured_endpoints()}
+    eps = inv.configured_endpoints()
+    listed = {e.collector for e in eps}
     off = set(load_sources_config().tiers.disabled_collectors)   # listed, but off in this deployment
-    assert built == listed - {"ADSBCollector"} - off      # the OpenSky fallback is built only if adsb_tracks fails
+    config_off = listed - {e.collector for e in eps if e.gate.config_enabled}   # every endpoint off in sources.yaml
+    assert built == listed - {"ADSBCollector"} - off - config_off   # OpenSky fallback built only if adsb_tracks fails
     assert not built & {u.collector for u in inv.UNWIRED}
 
 
