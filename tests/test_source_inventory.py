@@ -26,7 +26,8 @@ def test_inventory_covers_every_collector_build_collectors_can_build(monkeypatch
         monkeypatch.setenv(k, v)
     built = {type(c).__name__ for c in build_collectors()}
     listed = {e.collector for e in inv.configured_endpoints()}
-    assert built == listed - {"ADSBCollector"}            # the OpenSky fallback is built only if adsb_tracks fails
+    off = set(load_sources_config().tiers.disabled_collectors)   # listed, but off in this deployment
+    assert built == listed - {"ADSBCollector"} - off      # the OpenSky fallback is built only if adsb_tracks fails
     assert not built & {u.collector for u in inv.UNWIRED}
 
 
@@ -136,19 +137,19 @@ def test_reading_a_wal_database_creates_no_side_files(tmp_path):
 def test_log_evidence_marks_recurrent_errors_without_judging_silence(tmp_path):
     log = tmp_path / "daemon.out.log"
     log.write_text("\n".join(["  [err] @NATO: all Nitter instances failed (last: timeout)"] * 4
-                             + ["  [ok] Lawfare: 0 items"] * 4
+                             + ["  [ok] CSIS: 0 items"] * 4
                              + ["  [ok] UN Consolidated: 50 entries", "  [skip] X-ForYou: Chrome CDP not available"]),
                    encoding="utf-8")
     evidence = inv.read_log(str(log))
-    assert evidence["@NATO"].err == 4 and evidence["Lawfare"].returned == 0
+    assert evidence["@NATO"].err == 4 and evidence["CSIS"].returned == 0
     assert evidence["UN Consolidated"].returned == 50 and evidence["X-ForYou"].skip == 1
     db = tmp_path / "copy.db"
     make_db(db, ROWS)
     rows = {r.endpoint.source_name: r for r in inv.build_inventory(
         inv.configured_endpoints(), inv.read_observations(str(db)), evidence, env={})}
     assert rows["@NATO"].state == inv.ERRORS and "all Nitter instances failed" in rows["@NATO"].evidence
-    assert rows["Lawfare"].state == inv.NO_OBSERVATIONS           # silent, not declared broken
-    assert "0 items returned" in rows["Lawfare"].evidence
+    assert rows["CSIS"].state == inv.NO_OBSERVATIONS           # silent, not declared broken
+    assert "0 items returned" in rows["CSIS"].evidence
 
 
 def test_naming_issues_are_reported_not_merged(tmp_path):

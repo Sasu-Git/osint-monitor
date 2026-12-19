@@ -48,45 +48,7 @@ LOCK_BACKOFF_SECONDS = 1.0       # 1 s, 2 s, 4 s
 # Tier assignment — single source of truth
 # ---------------------------------------------------------------------------
 
-COLLECTOR_TIERS: dict[str, str] = {
-    # Hot: lightweight real-time checks, pre-narrative signals
-    "ADSBTrackCollector": "hot",
-    "DNSHealthMonitor": "hot",
-    "CurrencyCollector": "hot",
-    "CommodityMonitor": "hot",
-    "DefenseStockMonitor": "hot",
-    "SeismicExplosionDetector": "hot",
-    # Warm: match actual source update frequency
-    "RSSCollector": "warm",
-    "NitterCollector": "warm",
-    "TravelAdvisoryCollector": "warm",
-    "OONICollector": "warm",
-    "FlightRouteMonitor": "warm",
-    "GDELTCollector": "warm",
-    "SubmarineCableMonitor": "warm",
-    "BGPMonitor": "warm",              # ~160 s of RIPE queries: longer than the hot interval
-    # Cold: everything else (slow-updating, rate-limited, heavy)
-    "NASAFIRMSCollector": "cold",
-    "USGSSeismicCollector": "cold",
-    "ACLEDCollector": "cold",
-    "SanctionsCollector": "cold",
-    "NVDCollector": "cold",
-    "UNHCRCollector": "cold",
-    "IAEACollector": "cold",
-    "WikipediaEditMonitor": "cold",
-    "SECDefenseMonitor": "cold",
-    "DocumentCollector": "cold",
-    "FinanceBridgeCollector": "cold",
-    "CongressCollector": "cold",
-    "NOTAMCollector": "cold",
-    "ADSBCollector": "hot",
-    "COMTRADECollector": "cold",
-    "SAMContractMonitor": "cold",
-    "SatelliteTracker": "cold",
-    "RIPEAtlasMonitor": "hot",
-    # Browser-based collectors
-    "XForYouCollector": "warm",
-}
+from osint_monitor.core.tiers import COLLECTOR_TIERS  # noqa: E402  (tier map lives in a light module)
 
 
 def build_collectors() -> list[BaseCollector]:
@@ -242,6 +204,9 @@ def build_collectors() -> list[BaseCollector]:
     except ImportError:
         logger.debug("Browser collector not available (playwright not installed)")
 
+    disabled = set(config.tiers.disabled_collectors)
+    if disabled:
+        collectors = [c for c in collectors if type(c).__name__ not in disabled]
     budgets = config.tiers.collector_budgets
     for c in collectors:
         if type(c).__name__ in budgets:
@@ -257,6 +222,9 @@ def build_collectors_by_tier() -> dict[str, list[BaseCollector]]:
         tier = COLLECTOR_TIERS.get(type(c).__name__, "cold")
         tiers[tier].append(c)
     return tiers
+
+
+from osint_monitor.core.tiers import active_tiers  # noqa: E402,F401
 
 
 def ensure_source(session: Session, name: str, source_type: str, url: str, credibility: float = 0.5) -> Source:

@@ -29,7 +29,15 @@ def daemon_lines(now: datetime) -> list[str]:
     if not ticks:
         return lines + ["Daemon heartbeat: no tier ticks recorded (daemon never ran here, or ran before tick tracking)"]
     intervals = default_intervals()
+    try:
+        from osint_monitor.core.tiers import active_tiers
+        active = active_tiers()
+    except Exception:
+        active = {"hot", "warm", "cold"}
     for tier in ("hot", "warm", "cold"):
+        if tier not in active:
+            lines.append(f"  {tier:4s}: disabled (no enabled collectors)")
+            continue
         t = ticks.get(tier)
         if t is None:
             lines.append(f"  {tier:4s}: no tick recorded")

@@ -59,10 +59,15 @@ def tier_cadence(conn, since: datetime, now: datetime | None = None) -> list[tup
     tier (2026-11-23: warm hung 15 days while hot kept the total normal)."""
     from osint_monitor.core.config import load_sources_config
     from osint_monitor.core.scheduler import GAP_FACTOR, GAP_MIN_SECONDS
+    from osint_monitor.core.tiers import active_tiers
     tiers_cfg = load_sources_config().tiers
     now = now or datetime.utcnow()
     out = []
+    active = active_tiers()
     for tier in ("hot", "warm", "cold"):
+        if tier not in active:
+            out.append((f"{tier} tier disabled (no enabled collectors)", True, "skipped"))
+            continue
         interval = getattr(tiers_cfg, f"{tier}_interval_seconds")
         rows = conn.execute("SELECT started_at, COALESCE(items_new, 0) FROM pipeline_runs WHERE tier = ? "
                             "AND started_at >= ? ORDER BY started_at", (tier, since.isoformat(sep=" "))).fetchall()
