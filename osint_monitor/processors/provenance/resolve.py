@@ -150,7 +150,7 @@ class ProvenanceResolver:
         Pairs are checked first against quick_ratio()'s bound, computed from precomputed character counts:
         ratio() never exceeds it (matching blocks are a subset of the shared characters), so a pair below the
         threshold there cannot match and the expensive ratio() is skipped. Same pairs, same order, same first
-        match: the result is unchanged (evaluations/performance/pair-matcher/EQUIVALENCE.md)."""
+        match: the result is unchanged (evaluations/performance/pair-matcher/READINESS.md, Equivalence)."""
         cfg = self.config
         n = cfg.syndication_min_chars
         threshold = cfg.syndication_similarity
