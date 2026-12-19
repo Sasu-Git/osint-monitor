@@ -277,6 +277,18 @@ def _run_daily_briefing_job():
         logger.error(f"Daily briefing job failed: {e}")
 
 
+def _briefing_llm_ready() -> bool:
+    """Whether the default LLM provider can be built (hosted providers need their API key). The VM runs without
+    one by design, so the daily briefing job is not scheduled there instead of failing every morning."""
+    from osint_monitor.analysis.llm import LLMConfigurationError, get_llm
+    try:
+        get_llm()
+    except LLMConfigurationError as e:
+        logger.info(f"Daily briefing not scheduled: {e}")
+        return False
+    return True
+
+
 def create_scheduler() -> BackgroundScheduler:
     """Create and configure the tiered background scheduler."""
     from osint_monitor.core.config import load_sources_config
@@ -331,13 +343,14 @@ def create_scheduler() -> BackgroundScheduler:
         name="Alert evaluation",
     )
 
-    scheduler.add_job(
-        _run_daily_briefing_job,
-        "cron",
-        hour=6,
-        minute=0,
-        id="daily_briefing",
-        name="Daily briefing",
-    )
+    if _briefing_llm_ready():
+        scheduler.add_job(
+            _run_daily_briefing_job,
+            "cron",
+            hour=6,
+            minute=0,
+            id="daily_briefing",
+            name="Daily briefing",
+        )
 
     return scheduler
