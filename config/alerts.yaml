@@ -1,5 +1,7 @@
 # Alert configuration
-# Updated: 2026-03-16
+# Updated: 2026-12-19
+# No external delivery: alerts are stored and shown in the dashboard only (owner ruling 2026-12-19).
+# Adding Slack/email/webhook later needs a secret on the VM: owner approval first.
 
 rules:
   # Compound rules (entity + keyword co-occurrence)
@@ -10,7 +12,7 @@ rules:
       keyword: "nuclear"
     severity: 0.9
     cooldown_minutes: 120
-    channels: ["desktop", "slack"]
+    channels: []
 
   - name: "China Taiwan military"
     type: compound
@@ -19,7 +21,7 @@ rules:
       keyword: "military"
     severity: 0.85
     cooldown_minutes: 120
-    channels: ["desktop"]
+    channels: []
 
   - name: "Russia nuclear"
     type: compound
@@ -28,14 +30,10 @@ rules:
       keyword: "nuclear"
     severity: 0.95
     cooldown_minutes: 60
-    channels: ["desktop", "slack"]
+    channels: []
 
-channels:
-  # Desktop notifications off (owner ruling 2026-11-09): the daemon moves to a headless Linux VM, where they
-  # cannot be delivered. Alerts are still stored and shown in the dashboard; no external channel is configured.
-  - type: desktop
-    enabled: false
-    config: {}
+channels: []
+  # Desktop removed (owner ruling 2026-11-09, removed 2026-12-19): the VM is headless.
 
   # Uncomment and configure as needed:
   # - type: slack
