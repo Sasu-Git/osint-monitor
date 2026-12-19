@@ -566,3 +566,23 @@ Owner chose (a) after the replay-v2 bar 2 FAIL.
 - **Rejected for now:** (b) keep typed P1, (c) prompt rework (needs a third frozen set and a fresher pool),
   (d) drop P1.
 - **Blocked until that test:** step 4 linker design; automatic confirmation stays off.
+
+## Decision, 2026-12-19: fusion redesign, first owner rulings
+
+The old fusion engine marks a 1-hour global bucket as a pattern when source types co-occur anywhere, with fixed
+confidence weights. On the VM, "Conflict Escalation" matches almost every hour. Redesign rulings:
+
+- **D1 purpose:** corroborate stories. Non-news records are attached to a Development as evidence.
+- **D2 unit:** evidence attaches to a Development. Developments get typed links (implements, reaction_to,
+  contradicts) so an earlier policy statement can be re-read when a later event happens, and a new link can move a
+  past Development into or across a Situation. Restarts the paused relations work, narrowed to the focus below.
+- **Focus domains:** policy and its implementation, defense contracts, military conflict.
+- **Focus actors:** EU, Eurozone, US, Japan, Canada, Mexico, Venezuela, China, Russia, North and South Korea,
+  Taiwan, Ukraine.
+- **D3 output:** evidence list. A score may be shown only when a page loads, with drill-down; never stored.
+- **D4 sources:** add official policy texts, defense contracts, military open data and civil-aviation advisories.
+  Map: `docs/fusion/SOURCES-MAP.md`.
+- **Aviation scope:** airspace closures and conflict-zone advisories only; no live transponder tracking.
+- **D7 alerting:** annotate only; no fusion alerts until validation (D8) passes.
+- **Open:** D5 attachment rule, D6 absences as findings, D8 validation. They need read-only VM counts first.
+- **Merges:** feat/collector-scope, fix/scope-followups and chore/vm-era-cleanup go to main only after C2 passes.
