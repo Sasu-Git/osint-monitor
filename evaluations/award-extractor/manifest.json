@@ -1,0 +1,25 @@
+{
+ "input": "defpress.jsonl",
+ "pool_sha256": "5ae14cccb1222496dc6ad6a103b726098a2b7ebfe7830775eee24582ed0a2541",
+ "pool_items": 584,
+ "seed": 20261219,
+ "regex": {
+  "money": "\\$\\s?\\d[\\d.,]*\\s?(million|billion|bn|m)\\b",
+  "award": "\\b(award(ed|s)?|contract|order|deal|buy|purchase|sale)\\b",
+  "flags": "IGNORECASE",
+  "text": "title + ' ' + content"
+ },
+ "counts": {
+  "candidates_raw": 58,
+  "candidate_duplicates_removed": 0,
+  "S1": 58,
+  "non_candidates_raw": 526,
+  "non_candidate_duplicates_removed": 0,
+  "S2": 30,
+  "total_cases": 88
+ },
+ "excluded_duplicates": {
+  "S1_pool": [],
+  "S2_pool": []
+ }
+}
