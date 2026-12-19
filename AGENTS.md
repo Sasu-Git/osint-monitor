@@ -4,7 +4,7 @@
 
 This is a predictive intelligence system. Not a news aggregator. Not a dashboard that shows what happened. The point is to figure out **what is going to happen next** based on what is observable right now.
 
-The system has collectors for 40+ open sources across multiple intelligence disciplines -- news, military transponders, sanctions lists, seismic sensors, trade flows, internet censorship, displacement data, nuclear safeguards, vulnerability databases. Since 2026-12-18 production runs 45 of them (34 RSS feeds, GDELT and 10 structured cold-tier collectors); the rest is off via `tiers.disabled_collectors` in `config/sources.yaml`. It extracts structured claims, entities, and relationships. It clusters events, tracks narrative propagation, and detects coordination.
+The system has collectors for 40+ open sources across multiple intelligence disciplines -- news, military transponders, sanctions lists, seismic sensors, trade flows, internet censorship, displacement data, nuclear safeguards, vulnerability databases. Since 2026-12-18 production runs 44 of them (33 RSS feeds, GDELT and 10 structured cold-tier collectors); the rest is off via `tiers.disabled_collectors` in `config/sources.yaml`. It extracts structured claims, entities, and relationships. It clusters events, tracks narrative propagation, and detects coordination.
 
 All of that is infrastructure. The actual product is **deduction**: a chain of reasoning from observed facts to predicted outcomes.
 

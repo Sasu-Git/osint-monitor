@@ -345,7 +345,9 @@ rss_feeds:
 
   - name: "CSIS"
     language: en
-    url: "https://www.csis.org/rss.xml"      # stale: newest entry 2016; no current CSIS feed found
+    url: "https://www.csis.org/rss.xml"
+    enabled: false
+    access: "stale: newest entry 2016; no current CSIS feed found (disabled 2026-12-19)"
     category: "analysis"
     credibility_score: 0.7
     priority: 2

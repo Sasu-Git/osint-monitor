@@ -4,7 +4,7 @@ Autonomous geopolitical intelligence collection and analysis platform.
 
 ## What It Does
 
-- **Collects** from 42+ open sources across six intelligence disciplines -- RSS feeds, social media, government databases, sanctions lists, ADS-B transponders, seismic sensors, trade flows, and more. Production (GCP VM, since 2026-12-18) runs 45 collectors: 34 RSS feeds and GDELT in the warm tier, 10 structured collectors in the cold tier; the rest is switched off in `config/sources.yaml` (`tiers.disabled_collectors`).
+- **Collects** from 42+ open sources across six intelligence disciplines -- RSS feeds, social media, government databases, sanctions lists, ADS-B transponders, seismic sensors, trade flows, and more. Production (GCP VM, since 2026-12-18) runs 44 collectors: 33 RSS feeds and GDELT in the warm tier, 10 structured collectors in the cold tier; the rest is switched off in `config/sources.yaml` (`tiers.disabled_collectors`).
 - **Extracts** named entities, claims, and event triples using spaCy NLP and LLM-assisted analysis, then resolves them against a seeded knowledge base with alias matching.
 - **Clusters** related reports into discrete events using HDBSCAN over sentence embeddings, deduplicates across sources, and tracks narrative propagation over time.
 - **Produces** structured intelligence assessments including daily briefings, Admiralty-scored corroboration matrices, Analysis of Competing Hypotheses (ACH), Indicators and Warnings (I&W) evaluations, and STIX 2.1 exports.
@@ -178,7 +178,7 @@ Sources are organized by intelligence discipline. Most work without API keys; op
 |------------|------------|----------|------------------|
 | **OSINT -- News** | RSS feeds | Reuters, BBC World, Al Jazeera, SCMP, Defense News, Breaking Defense | No |
 | **OSINT -- Government** | RSS feeds | Defense.gov, State Department | No |
-| **OSINT -- Analysis** | RSS feeds | War on the Rocks, Lawfare, CSIS | No |
+| **OSINT -- Analysis** | RSS feeds | War on the Rocks, Crisis Group (Lawfare, CSIS off) | No |
 | **OSINT -- Social** | Nitter scraping | 14 accounts (Bellingcat, CENTCOM, NATO, regional analysts) | No |
 | **OSINT -- Social** | Twitter API v2 | Same accounts via official API | Optional |
 | **OSINT -- Social** | Telegram | Configurable channels | Optional |
