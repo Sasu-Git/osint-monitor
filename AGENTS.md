@@ -4,7 +4,7 @@
 
 This is a predictive intelligence system. Not a news aggregator. Not a dashboard that shows what happened. The point is to figure out **what is going to happen next** based on what is observable right now.
 
-The system collects signals from 40+ open sources across multiple intelligence disciplines -- news, military transponders, sanctions lists, seismic sensors, trade flows, internet censorship, displacement data, nuclear safeguards, vulnerability databases. It extracts structured claims, entities, and relationships. It clusters events, tracks narrative propagation, and detects coordination.
+The system has collectors for 40+ open sources across multiple intelligence disciplines -- news, military transponders, sanctions lists, seismic sensors, trade flows, internet censorship, displacement data, nuclear safeguards, vulnerability databases. Since 2026-12-18 production runs 45 of them (34 RSS feeds, GDELT and 10 structured cold-tier collectors); the rest is off via `tiers.disabled_collectors` in `config/sources.yaml`. It extracts structured claims, entities, and relationships. It clusters events, tracks narrative propagation, and detects coordination.
 
 All of that is infrastructure. The actual product is **deduction**: a chain of reasoning from observed facts to predicted outcomes.
 
@@ -74,8 +74,9 @@ When generating counter-assessments, do not simply list alternative possibilitie
 
 ## Technical Notes
 
-- Pipeline: collectors -> dedup -> NLP -> claims -> clustering -> geocoding -> corroboration -> I&W -> alerting
+- Pipeline: collectors -> dedup -> NLP -> claims -> clustering -> geocoding -> corroboration -> I&W -> alerting -> fusion
+- Production: GCP Linux VM, daemon and web as separate systemd units (`scripts/ops/linux/README.md`). Tier map: `COLLECTOR_TIERS` in `osint_monitor/core/tiers.py`; hot tier empty since 2026-12-18
 - Database: SQLite default, PostgreSQL+pgvector for scale
-- LLM: OpenAI (gpt-5-mini default) for briefings, ACH, Red Team, I&W relevance scoring
+- LLM: OpenAI (gpt-5-mini default) for briefings, ACH, Red Team, I&W relevance scoring. Needs `OPENAI_API_KEY`, which the VM does not have
 - All scores in the API are kept for programmatic use but the UI shows evidence, not numbers
 - Corroboration is pre-cached on Event records during pipeline run for instant dashboard loads

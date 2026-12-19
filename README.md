@@ -4,7 +4,7 @@ Autonomous geopolitical intelligence collection and analysis platform.
 
 ## What It Does
 
-- **Collects** from 42+ open sources across six intelligence disciplines -- RSS feeds, social media, government databases, sanctions lists, ADS-B transponders, seismic sensors, trade flows, and more.
+- **Collects** from 42+ open sources across six intelligence disciplines -- RSS feeds, social media, government databases, sanctions lists, ADS-B transponders, seismic sensors, trade flows, and more. Production (GCP VM, since 2026-12-18) runs 45 collectors: 34 RSS feeds and GDELT in the warm tier, 10 structured collectors in the cold tier; the rest is switched off in `config/sources.yaml` (`tiers.disabled_collectors`).
 - **Extracts** named entities, claims, and event triples using spaCy NLP and LLM-assisted analysis, then resolves them against a seeded knowledge base with alias matching.
 - **Clusters** related reports into discrete events using HDBSCAN over sentence embeddings, deduplicates across sources, and tracks narrative propagation over time.
 - **Produces** structured intelligence assessments including daily briefings, Admiralty-scored corroboration matrices, Analysis of Competing Hypotheses (ACH), Indicators and Warnings (I&W) evaluations, and STIX 2.1 exports.
@@ -107,7 +107,7 @@ simulated ticks. It opens the snapshot read-only and invents nothing.
 The first `smoke` / `collect` downloads the sentence-transformers embedding model
 (`all-MiniLM-L6-v2`, ~90 MB) into the Hugging Face cache.
 
-Optional scaling only (not needed locally): PostgreSQL and Redis via Docker Compose:
+Optional scaling only (not needed locally; dev-only, the production VM does not use Docker Compose): PostgreSQL and Redis via Docker Compose:
 
 ```bash
 docker compose up -d
@@ -203,6 +203,10 @@ Sources are organized by intelligence discipline. Most work without API keys; op
 
 Region focus areas with keyword-based filtering: Iran, China/Taiwan, Russia/Ukraine, Middle East, North Korea, and Africa/Sahel.
 
+Production scope since 2026-12-18: disabled in config (code kept) are Nitter, X browser, ADS-B, DNS, currency,
+commodities, defense stocks, seismic-explosion, RIPE Atlas, travel advisories, OONI, flight routes, submarine cables,
+BGP, Congress, Wikipedia edits and the finance bridge; the Lawfare feed is `enabled: false` (403 from the VM).
+
 The table lists what the code can collect; some rows are not wired into collection (AIS is a stub; Telegram and the
 Twitter API collector are not built) and several need a key. For the exact inventory -- source identities, every
 endpoint, which are enabled here and what a database shows each produced -- run `python main.py inspect sources`
@@ -239,11 +243,11 @@ Includes escalation probability estimation with forward-looking threat scoring.
 
 ### Structured ACH with Bayesian Updating
 
-Generates Analysis of Competing Hypotheses matrices for events using LLM-assisted hypothesis and evidence generation. Computes posterior probabilities, identifies diagnostic evidence, and exports formatted matrices in JSON or Markdown.
+Generates Analysis of Competing Hypotheses matrices for events using LLM-assisted hypothesis and evidence generation. Computes posterior probabilities, identifies diagnostic evidence, and exports formatted matrices in JSON or Markdown. Library only (`analysis/ach.py`); no API route since 2026-12-19.
 
 ### Knowledge Graph with Community Detection
 
-Builds an entity relationship graph from co-occurrence and extracted relations. Supports community detection (Louvain), centrality scoring (degree, betweenness, eigenvector), broker identification, and ego-graph exploration. Exports in vis.js-compatible format for interactive visualization.
+Builds an entity relationship graph from co-occurrence and extracted relations. Supports community detection (Louvain), centrality scoring (degree, betweenness, eigenvector), broker identification, and ego-graph exploration. Exports in vis.js-compatible format for interactive visualization. Only the ego-graph is served (`/api/entities/{id}/graph`).
 
 ### STIX 2.1 Export
 
@@ -255,7 +259,7 @@ Detects how a story propagates across sources over time, identifying origin sour
 
 ### Coordination and Influence Detection
 
-Identifies coordinated posting patterns by detecting temporally clustered publications across sources within configurable time windows. Tracks narrative adoption by keyword across sources and maps amplification networks.
+Identifies coordinated posting patterns by detecting temporally clustered publications across sources within configurable time windows. Tracks narrative adoption by keyword across sources and maps amplification networks. Library only (`analysis/coordination.py`); no API route since 2026-12-19.
 
 ## API Reference
 
@@ -307,59 +311,43 @@ The API is served by FastAPI at `http://localhost:8000`. When `OSINT_API_KEY` is
 | GET | `/api/intel/corroboration/{id}` | Admiralty/NATO corroboration score |
 | GET | `/api/intel/corroboration/{id}/disagreements` | Source disagreement detection |
 | GET | `/api/intel/indicators` | All I&W scenario evaluations |
-| GET | `/api/intel/indicators/{key}` | Specific scenario status |
-| GET | `/api/intel/escalation/{key}` | Escalation probability estimate |
 | GET | `/api/intel/stance/{id}` | Claim-level stance detection for an event |
-| POST | `/api/intel/ach/{id}` | Build ACH matrix for an event |
-| GET | `/api/intel/ach/{id}/markdown` | ACH matrix as Markdown |
-| GET | `/api/intel/report/cir/{id}` | Generate Current Intelligence Report |
-| GET | `/api/intel/report/iir/{id}` | Generate Intelligence Information Report |
+| GET | `/api/intel/adsb/{region}` | Live military ADS-B tracks for a region (collector disabled in production config) |
 
 ### Temporal Analysis
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
 | GET | `/api/intel/timeline/event/{id}` | Event timeline |
-| GET | `/api/intel/timeline/entity/{id}` | Entity mention timeline |
 | GET | `/api/intel/propagation/{id}` | Narrative propagation analysis |
-
-### Coordination Detection
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/api/intel/coordination/posting` | Coordinated posting detection |
-| GET | `/api/intel/coordination/narrative` | Narrative tracking by keywords |
-| GET | `/api/intel/coordination/amplification` | Amplification network mapping |
-
-### Graph Analytics
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/api/intel/graph/communities` | Community detection |
-| GET | `/api/intel/graph/centrality` | Entity centrality scores |
-| GET | `/api/intel/graph/brokers` | Key broker entity identification |
-| GET | `/api/intel/graph/full` | Full graph export (vis.js format) |
-
-### Data Export
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/api/intel/export/events/csv` | Events as CSV |
-| GET | `/api/intel/export/entities/csv` | Entities as CSV |
-| GET | `/api/intel/export/items/json` | Raw items as JSON |
 
 ### Ingest
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| POST | `/api/intel/webhook` | Ingest an item via webhook |
-| POST | `/api/intel/imint/analyze` | Analyze an image URL (EXIF, OCR, manipulation) |
+| POST | `/api/ingest` | Ingest browser-collected items (list of title/content/url) into the pipeline |
+
+### Situations
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/situations` | List Situations |
+| GET | `/api/situations/{slug}` | Situation detail |
+
+### Daemon control
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/daemon/status` | Paused/running state and job schedule |
+| POST | `/api/daemon/pause` | Pause (writes `data/pause`) |
+| POST | `/api/daemon/resume` | Resume |
+| POST | `/api/daemon/toggle` | Toggle pause/resume |
 
 ### Streaming
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| GET | `/api/stream` | Server-Sent Events for live updates |
+| GET | `/api/stream` | Server-Sent Events for live updates (in-process push + 15 s DB poll; with daemon and web as separate processes, as on the VM, only the poll applies) |
 
 ## Dashboard
 
@@ -486,7 +474,7 @@ docker compose up -d redis
 # Set CELERY_BROKER_URL=redis://localhost:6379/0
 ```
 
-**Docker Compose** -- The included `docker-compose.yml` provides PostgreSQL 16 with pgvector and Redis 7.
+**Docker Compose** -- The included `docker-compose.yml` provides PostgreSQL 16 with pgvector and Redis 7. It is for local development only; the production VM runs SQLite under systemd (`scripts/ops/linux/README.md`).
 
 ## CLI Commands
 
