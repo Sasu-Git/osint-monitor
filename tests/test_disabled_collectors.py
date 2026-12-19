@@ -66,3 +66,13 @@ def test_status_marks_disabled_collectors():
                                    "tier": "hot", "last_success": old, "last_attempt": old, "state": "ok"}}
     rows = health_report(data, now, configured=[])["rows"]
     assert rows["DNSHealthMonitor:x"]["health"] == "disabled"
+
+
+def test_postdeploy_ignores_stale_failures_of_disabled_collectors():
+    spec = importlib.util.spec_from_file_location(
+        "postdeploy_check", Path(__file__).resolve().parents[1] / "scripts" / "postdeploy_check.py")
+    pc = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pc)
+    assert pc._turned_off("NitterCollector:someone", {"collector_type": "NitterCollector"})
+    assert pc._turned_off("BGPMonitor", {"collector_type": "BGPMonitor"})
+    assert not pc._turned_off("GDELTCollector", {"collector_type": "GDELTCollector"})

@@ -52,6 +52,13 @@ def development_growth(conn, pre: dict, since: datetime) -> tuple[int, int]:
     return fresh, backlog
 
 
+def _turned_off(key: str, entry: dict) -> bool:
+    """A collector disabled by configuration keeps its last recorded state; that is not a live failure."""
+    from osint_monitor.collectors.status import configured_collectors, disabled_collector_types
+    off_keys = {c["key"] for c in configured_collectors() if c["disabled"]}
+    return entry.get("collector_type") in disabled_collector_types() or key in off_keys
+
+
 def tier_cadence(conn, since: datetime, now: datetime | None = None) -> list[tuple[str, bool, str]]:
     """Per tier: runs, new items, and the longest silence between run starts (and since the last start).
     A tier whose longest silence exceeds the scheduler's gap rule (GAP_FACTOR x interval, at least GAP_MIN_SECONDS)
@@ -151,7 +158,8 @@ def runtime_checks(conn, pre: dict, since: datetime, logs_dir: Path | None, max_
         try:
             raw = json.loads(status_file.read_text(encoding="utf-8"))
             ok = raw.get("schema") == 2 and isinstance(raw.get("collectors"), dict)
-            failing = [e.get("name") for e in raw.get("collectors", {}).values() if e.get("state") == "failed"]
+            failing = [e.get("name") for k, e in raw.get("collectors", {}).items()
+                       if e.get("state") == "failed" and not _turned_off(k, e)]
             check("collector status file valid (schema 2)", ok, f"{len(raw.get('collectors', {}))} collectors")
             check("no failed collectors", not failing, f"{len(failing)} failed: {failing[:10]}", warn=True)
         except FileNotFoundError:
