@@ -95,7 +95,7 @@ Any key on the VM needs owner approval and coordination with the Data & AI Team.
 | p-cb | Central banks: BoJ, Bank of Canada, Banxico, PBoC, CBR | policy | JP, CA, MX, CN, RU | Rate and policy decisions outside ECB/Fed. |
 | p-mfa | Foreign ministries: MOFA Japan, Global Affairs Canada, SRE Mexico, PRC MFA, Russian MFA, Taiwan MOFA, ROK MOFA | policy | JP, CA, MX, CN, RU, TW, KR | Official statements; the "said" side of say-vs-do. |
 | p-kremlin | Kremlin and Venezuelan government releases | policy | RU, VE | Head-of-state decrees and statements. |
-| p-dod-contracts | DoD daily contract announcements (structured) | defense-contracts | US | Parse the Defense.gov contracts page into award records (vendor, value, programme). |
+| p-dod-contracts | DoD contract awards via USAspending (structured) | defense-contracts | US | Official award records, no key; about 90 days late for DoD, so history and trends. Same-day awards come from Defense News and Breaking Defense (war.gov pages block automated readers). |
 | p-eu-defence | EU EDF / EDA / NATO NSPA notices | defense-contracts | EU | European defence funding and procurement awards. |
 | p-mod-reports | Official MoD daily reports: Ukraine General Staff, Japan Joint Staff (intercepts, ship transits), Taiwan MND (PLA activity), ROK JCS | military-conflict | UA, JP, TW, KR, KP, CN, RU | Daily, attributable counts; high value for JP/TW/KR/UA. |
 | p-easa-czib | EASA conflict-zone bulletins + FAA advisories | aviation-advisory | GLOBAL | Airspace risk notices; low volume, place and date attached. |

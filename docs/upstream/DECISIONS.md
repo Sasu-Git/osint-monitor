@@ -586,3 +586,14 @@ confidence weights. On the VM, "Conflict Escalation" matches almost every hour. 
 - **D7 alerting:** annotate only; no fusion alerts until validation (D8) passes.
 - **Open:** D5 attachment rule, D6 absences as findings, D8 validation. They need read-only VM counts first.
 - **Merges:** feat/collector-scope, fix/scope-followups and chore/vm-era-cleanup go to main only after C2 passes.
+
+## Decision, 2026-12-19: DoD contract awards, sources
+
+- **Test fetches:** war.gov contracts RSS answers 200 (links only). The daily contract pages answer 403 (Akamai)
+  from the laptop, from the VM and in the owner's saved copies. USAspending API answers 200 from both, without a
+  key.
+- **Same-day awards:** from Defense News and Breaking Defense, already collected. No scraping of war.gov pages.
+- **Structured awards:** USAspending collector on `feat/dod-contracts` (A+B reduced to B). About 90 days late for
+  DoD, so it serves history and trends, not same-day corroboration. Off by default.
+- **Follow-up candidate:** extract award fields (vendor, value, programme, buyer country) from the Defense News /
+  Breaking Defense items, so same-day awards become structured evidence too.
