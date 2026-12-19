@@ -1,5 +1,8 @@
 # Running the daemon continuously
 
+> **Laptop-era; production is the GCP VM -- see `scripts/ops/linux/README.md`.** Kept as a historical record; the
+> Windows supervisor and keep-awake tooling it mentions were removed on 2026-12-19 (see git history).
+
 `python main.py daemon` runs three collection tiers on APScheduler (hot 150 s, warm 600 s, cold
 3600 s), plus alert evaluation every 10 min, trend analysis every 2 h and a daily briefing. This page
 covers what the daemon does when it is interrupted, and how to deploy it so it isn't.
@@ -61,7 +64,7 @@ Keep power management outside the application.
   `powercfg /change hibernate-timeout-ac 0`. For a bounded period on a workstation, hold a
   `SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED)` request from a separate process.
   The evaluation windows used a small PowerShell script launched through WMI so it outlives the
-  terminal (see `evaluations/situations/holdout-2026-10-03.md`). To survive logoff and reboot, run
+  terminal. To survive logoff and reboot, run
   the daemon as a scheduled task ("Run whether user is logged on or not", "At startup") or as a
   service wrapper such as NSSM.
 - **Linux.** Run the daemon as a systemd service. Hold sleep with
