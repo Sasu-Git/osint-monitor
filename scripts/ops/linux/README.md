@@ -1,6 +1,6 @@
 # Live daemon on a Linux host (Google Cloud VM)
 
-Replaces the Windows supervisor, keep-awake and launcher (`scripts/ops/supervisor/`, `scripts/ops/keepawake/`) with
+Replaces the Windows supervisor, keep-awake and launcher (formerly `scripts/ops/supervisor/` and `scripts/ops/keepawake/`, retired 2026-11-23 and removed; see git history) with
 one systemd unit. The rules are the same:
 - only the pinned commit starts;
 - a stopped daemon is restarted;
