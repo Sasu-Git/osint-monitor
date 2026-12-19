@@ -4,7 +4,7 @@
 
 This is a predictive intelligence system. Not a news aggregator. Not a dashboard that shows what happened. The point is to figure out **what is going to happen next** based on what is observable right now.
 
-The system collects signals from 40+ open sources across multiple intelligence disciplines -- news, military transponders, sanctions lists, seismic sensors, trade flows, internet censorship, displacement data, nuclear safeguards, vulnerability databases. It extracts structured claims, entities, and relationships. It clusters events, tracks narrative propagation, and detects coordination.
+The system has collectors for 40+ open sources across multiple intelligence disciplines -- news, military transponders, sanctions lists, seismic sensors, trade flows, internet censorship, displacement data, nuclear safeguards, vulnerability databases. Since 2026-12-18 production runs a narrower scope: 33 RSS feeds and GDELT (warm) plus FIRMS, USGS, ACLED, two sanctions lists, NVD, UNHCR, IAEA, SEC and documents (cold), 44 collectors in all (CSIS off since 2026-12-19); the rest is switched off in config (see Deployment scope below). It extracts structured claims, entities, and relationships. It clusters events, tracks narrative propagation, and detects coordination.
 
 All of that is infrastructure. The actual product is **deduction**: a chain of reasoning from observed facts to predicted outcomes.
 
@@ -131,17 +131,17 @@ The daemon runs three collection tiers at different intervals:
 
 | Tier | Interval | Sources | What it catches |
 |------|----------|---------|-----------------|
-| **Hot** | 2.5 min | ADS-B, DNS, currency, commodities, defense stocks, seismic | Pre-narrative signals — military aircraft, infrastructure disruptions, market moves |
-| **Warm** | 10 min | RSS feeds (11), Nitter/social (14), GDELT, travel advisories, OONI, flight routes, cables, BGP | News cycle — matches actual source update frequency |
-| **Cold** | 60 min | FIRMS, USGS, ACLED, sanctions, NVD, UNHCR, IAEA, Wikipedia, SEC, finance bridge, Congress | Slow-updating datasets — rate-limited or heavy APIs |
+| **Hot** | 2.5 min | None enabled (ADS-B, DNS, currency, commodities, defense stocks, seismic explosion, RIPE Atlas: all disabled) | No job is scheduled |
+| **Warm** | 10 min | RSS feeds (34 enabled), GDELT. Disabled: Nitter, X browser, travel advisories, OONI, flight routes, cables, BGP | News cycle — matches actual source update frequency |
+| **Cold** | 60 min | FIRMS, USGS, ACLED, sanctions (2), NVD, UNHCR, IAEA, SEC, documents; NOTAM/COMTRADE/SAM only with keys. Disabled: Wikipedia, finance bridge, Congress | Slow-updating datasets — rate-limited or heavy APIs |
 
-Each tier does **delta-only processing**: dedup immediately, NLP/embedding/clustering only on NEW items, fusion re-evaluates after any tier produces new data. The dashboard gets SSE push updates within seconds of new items landing.
+Each tier does **delta-only processing**: dedup immediately, NLP/embedding/clustering only on NEW items, fusion re-evaluates after any tier produces new data. The dashboard sees new items through the SSE stream (see Technical Notes for how fast).
 
 Tier intervals are configurable in `config/sources.yaml` under the `tiers:` section.
 
-**Deployment scope (2026-12-14):** `tiers.disabled_collectors` turns collectors off without deleting code. The whole hot tier and the warm non-news collectors (travel advisories, OONI, flight routes, cables, BGP) plus Nitter are off: on the 30 days to 2026-11-23 they fed 0 of 948 items into a Development. With no enabled hot collectors the hot tier gets no scheduler job, and `status` / the post-deploy check report it as disabled. Delete a line from the list to turn a collector back on.
+**Deployment scope (2026-12-14, extended 2026-12-18):** `tiers.disabled_collectors` turns collectors off without deleting code. The whole hot tier and the warm non-news collectors (travel advisories, OONI, flight routes, cables, BGP) plus Nitter are off: on the 30 days to 2026-11-23 they fed 0 of 948 items into a Development. On 2026-12-18 five sources that never succeeded on the VM were added: XForYouCollector (no Chrome), FinanceBridgeCollector (no `finance_agent`), CongressCollector (no key), WikipediaEditMonitor (403), and the Lawfare RSS feed (`enabled: false`, 403). With no enabled hot collectors the hot tier gets no scheduler job, and `status` / the post-deploy check report it as disabled. Delete a line from the list to turn a collector back on.
 
-After a host suspend, stale runs are skipped rather than replayed, job slots are staggered, tiers write to SQLite one at a time, and collection gaps are logged (`data/logs/collection_gaps.jsonl`, `python main.py status`). The daemon does not keep the host awake: see `docs/operations.md` for continuous-collection deployment.
+After a host suspend, stale runs are skipped rather than replayed, job slots are staggered, tiers write to SQLite one at a time, and collection gaps are logged (`data/logs/collection_gaps.jsonl`, `python main.py status`). Production runs on a GCP Linux VM as two systemd units (daemon and web, separate processes): see `scripts/ops/linux/README.md`. `docs/operations.md` is laptop-era.
 
 ### On/Off Control
 
@@ -178,7 +178,7 @@ python main.py daemon
 python main.py serve
 ```
 
-The daemon pushes updates to the SSE stream at `/api/stream`, so the dashboard shows new items in near-realtime.
+The SSE stream is at `/api/stream`. The in-process push only reaches clients of the same process, so with daemon and web as separate processes (as on the VM) the dashboard sees new data through the 15 s DB poll.
 
 ## Technical Notes
 
@@ -186,12 +186,12 @@ The daemon pushes updates to the SSE stream at `/api/stream`, so the dashboard s
 - Development segmentation (`processors/development_segmentation.py`, `development_segmentation` in `config/event_grouping.yaml`, enabled): re-checks links inside each narrative cluster and cuts those between items that cannot be one Development (analysis vs report headline, two outlets' headlines that describe different things, places with no containment relation). The coarse clusterer is unchanged; validation: `evaluations/clustering/segmentation-compatibility.md`
 - Tiered pipeline: hot (2.5min) / warm (10min) / cold (60min) with delta processing and skip-if-running guards
 - Database: SQLite default, PostgreSQL+pgvector for scale
-- LLM: OpenAI (gpt-5-mini default) for briefings, ACH, Red Team, I&W relevance scoring
+- LLM: OpenAI (gpt-5-mini default) for briefings, ACH, Red Team, I&W relevance scoring. Needs `OPENAI_API_KEY`, which the VM does not have: the production pipeline runs without an LLM, and briefings must be generated elsewhere
 - All scores in the API are kept for programmatic use but the UI shows evidence, not numbers
 - Corroboration is pre-cached on Event records during pipeline run for instant dashboard loads
-- Finance bridge: runs `finance_agent` (sibling repo) to generate daily macro report, extracts intelligence signals
-- Fusion engine: cross-correlates signals across 10 modalities, detects convergence patterns and signal gaps
+- Finance bridge: runs `finance_agent` (sibling repo) to generate daily macro report, extracts intelligence signals. Disabled since 2026-12-18 (`finance_agent` not installed on the VM)
+- Fusion engine: cross-correlates signals across 11 modalities (`SOURCE_MODALITY` in `analysis/fusion.py`; several have no enabled source under the 2026-12-18 scope), detects convergence patterns and signal gaps
 - Reports archive: `reports/YYYY-MM-DD/` — every analysis archived with date, type, and source inventory
-- SSE stream: hybrid push (event bus from tier jobs) + poll (DB check every 15s for alerts/events from other sources)
-- Tier assignments: defined in `COLLECTOR_TIERS` dict in `osint_monitor/processors/pipeline.py`
+- SSE stream: hybrid push (in-process event bus from tier jobs) + poll (DB check every 15s). On the VM daemon and web are separate processes, so live updates arrive only via the DB poll
+- Tier assignments: defined in `COLLECTOR_TIERS` dict in `osint_monitor/core/tiers.py` (re-exported by `processors/pipeline.py`)
 - Pause mechanism: file-based flag at `data/pause`, checked by all tier jobs before running

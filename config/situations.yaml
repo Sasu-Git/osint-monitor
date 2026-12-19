@@ -22,9 +22,9 @@ policy:
   min_actors_to_create: 2
   create_min_developments: 2
   # Founder-distinctness guard (post-soak item 1, option a): OFF. Founders with no language in common, reported
-  # within N hours, naming one specific place would count once. It changes the Situation creation contract, so it is
-  # evaluated on its own branch (feat/situation-founder-guard) before it can be enabled. null = exact actor-set
-  # recurrence as accepted by the Situation holdout.
+  # within N hours, naming one specific place would count once. The guard code is in main
+  # (processors/situations/grouper.py); this flag keeps it off. It changes the Situation creation contract, so
+  # enabling it needs its own evaluation. null = exact actor-set recurrence as accepted by the Situation holdout.
   founder_same_occurrence_hours: null
   create_window_days: 7
   dormant_after_days: 14

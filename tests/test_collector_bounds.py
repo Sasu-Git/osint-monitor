@@ -9,7 +9,6 @@ import time
 import pytest
 
 from osint_monitor.collectors import infrastructure as infra
-from osint_monitor.core.config import load_sources_config
 from osint_monitor.processors.pipeline import COLLECTOR_TIERS, _run_single_collector
 
 
@@ -89,11 +88,8 @@ def test_bgp_monitor_uses_bounded_timeouts_and_stops_on_budget(monkeypatch):
     assert mon.current_target.startswith("AS") and not mon.current_target.startswith("ASAS")
 
 
-def test_bgp_runs_in_the_warm_tier_and_budgets_fit_their_tiers():
-    tiers = load_sources_config().tiers
+def test_bgp_runs_in_the_warm_tier():
     assert COLLECTOR_TIERS["BGPMonitor"] == "warm" and COLLECTOR_TIERS["DNSHealthMonitor"] == "hot"
-    assert tiers.collector_budgets["DNSHealthMonitor"] < tiers.hot_interval_seconds
-    assert tiers.collector_budgets["BGPMonitor"] < tiers.warm_interval_seconds
 
 
 def test_runner_starts_the_clock_and_reports_a_partial_collection(monkeypatch, caplog):

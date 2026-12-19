@@ -1,5 +1,8 @@
 # Deployment runbook: live daemon → current `main`
 
+> **Laptop-era; production is the GCP VM -- see `scripts/ops/linux/README.md`.** Kept as a historical record; the
+> Windows supervisor and keep-awake tooling it mentions were removed on 2026-12-19 (see git history).
+
 This runbook upgrades the live collection daemon from its old state to the accepted foundation. **Nothing in this
 document has been executed against the live system.** The migration chain was rehearsed on a backup-API copy of
 the live database. That rehearsal is in the evidence section at the end.

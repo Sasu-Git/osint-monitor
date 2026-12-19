@@ -1,10 +1,14 @@
 # OSINT Sources Configuration
-# Updated: 2026-03-19
+# Updated: 2026-12-19
 
-# Tiered polling intervals (seconds)
-# Hot:  pre-narrative signals (ADS-B, DNS, currency, commodities, defense stocks, seismic)
-# Warm: news and social (RSS, Nitter, travel advisories, OONI, flight routes, GDELT, cables, BGP)
-# Cold: slow-updating datasets (FIRMS, USGS, ACLED, sanctions, NVD, UNHCR, IAEA, SEC, finance)
+# Tiered polling intervals (seconds). Tier membership: COLLECTOR_TIERS in osint_monitor/core/tiers.py.
+# Scope since 2026-12-18 (tiers.disabled_collectors below; Lawfare RSS enabled: false):
+# Hot:  empty -- every hot collector (ADS-B, DNS, currency, commodities, defense stocks, seismic, RIPE Atlas)
+#       is disabled, so the hot tier has no job.
+# Warm: news -- enabled RSS feeds and GDELT. Nitter, travel advisories, OONI, flight routes, cables, BGP and
+#       the X browser collector are disabled.
+# Cold: slow-updating datasets (FIRMS, USGS, ACLED, sanctions, NVD, UNHCR, IAEA, SEC, documents; NOTAM, COMTRADE,
+#       SAM only when their keys are set). Finance bridge, Congress and Wikipedia edits are disabled.
 tiers:
   hot_interval_seconds: 150    # 2.5 min
   warm_interval_seconds: 600   # 10 min
@@ -12,9 +16,10 @@ tiers:
   # Wall-clock budget per collect() call (seconds), by collector class. A collector past its
   # budget stops between targets and returns partial results, logged as "stopped early".
   # Keep hot-tier budgets well under hot_interval_seconds.
-  collector_budgets:
-    DNSHealthMonitor: 90       # observed 83 s for all domains
-    BGPMonitor: 180            # observed 164 s; runs in the warm tier (600 s)
+  # No collector with a budget is enabled. A collector without an entry has no budget. If DNSHealthMonitor
+  # or BGPMonitor is turned back on, restore its budget: DNSHealthMonitor: 90 (observed 83 s, hot tier),
+  # BGPMonitor: 180 (observed 164 s, warm tier).
+  collector_budgets: {}
   # Off in this deployment (owner ruling 2026-12-14, re-scope v2): on the 30 days to 2026-11-23 these
   # fed 0 of 948 items into a Development; Nitter produced 0 items (public instances dead). Code kept;
   # delete a line here to turn a collector back on. With every hot collector off, the hot tier has no job.
@@ -340,7 +345,9 @@ rss_feeds:
 
   - name: "CSIS"
     language: en
-    url: "https://www.csis.org/rss.xml"      # stale: newest entry 2016; no current CSIS feed found
+    url: "https://www.csis.org/rss.xml"
+    enabled: false
+    access: "stale: newest entry 2016; no current CSIS feed found (disabled 2026-12-19)"
     category: "analysis"
     credibility_score: 0.7
     priority: 2
@@ -388,7 +395,8 @@ rss_feeds:
     priority: 2
     poll_interval: 1800
 
-# Nitter instances for Twitter/X (no API needed)
+# Nitter instances for Twitter/X (no API needed).
+# nitter_instances and twitter_accounts are unused while NitterCollector is disabled; kept for re-enabling.
 nitter_instances:
   - "https://nitter.net"
   - "https://nitter.poast.org"

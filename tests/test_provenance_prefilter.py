@@ -1,7 +1,7 @@
 """The syndicated-copy pre-check is a pure shortcut: same pairs accepted, same provenance, same order.
 
 The reference below is the matcher as it was before the pre-check (main 44e0357), kept verbatim so the new code is
-compared against it on random and near-threshold inputs (evaluations/performance/pair-matcher/EQUIVALENCE.md).
+compared against it on random and near-threshold inputs (evaluations/performance/pair-matcher/READINESS.md).
 """
 
 import random

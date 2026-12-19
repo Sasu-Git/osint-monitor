@@ -2,8 +2,8 @@
 
 Gold revision 2 (`gold/manifest.yaml`, commit bf39b7a) applies the owner-reviewed evaluation sheet
 (`owner-review-2026-09-30.md`) to the principal and role labels. This note rescored the **saved predictions** of
-every stage (`runs/*.json` -> `runs/r2/*.json`, `inspect entity-benchmark --rescore`) with no implementation
-change, so every difference from `entity-resolution.md` comes from the labels alone. Rescoring the saved
+every stage (`runs/*.json` -> `runs/r2/*.json`, both since moved to `evaluations/_archive/entities/runs/`;
+`inspect entity-benchmark --rescore`) with no implementation change, so every difference from `entity-resolution.md` comes from the labels alone. Rescoring the saved
 revision-1 runs against revision-1 gold reproduces their stored summaries exactly (checked before the change).
 
 ## Gold corrections (revision 1 -> 2)
@@ -116,7 +116,7 @@ fixes or neutral: D18 Trump's actor evidence came only from the roundup #1008 an
 | en | D16 | "Chelsea, MA" -> itself | city with state suffix not reduced |
 
 No learned-alias / lookalike substitution, state-vs-capital, nationality-to-state or person-to-state error
-remains among the scored units. The alias-pollution probe (`runs/07-alias-pollution.json`) still has 10/72 (en)
+remains among the scored units. The alias-pollution probe (`evaluations/_archive/entities/runs/07-alias-pollution.json`) still has 10/72 (en)
 and 12/56 (ml) suspect learned aliases resolving to their lookalike: those surfaces do not occur in the gold items.
 
 ## Decision
@@ -140,7 +140,7 @@ Not chosen (each needs a larger semantic change or rests on less evidence):
 - a nominal-notice issuer rule (D16);
 - a generic-body phrase rule (D22).
 
-## After the fix (`runs/r2/08-joint-coagents.json`)
+## After the fix (`evaluations/_archive/entities/runs/r2/08-joint-coagents.json`)
 
 `clause_role` now makes a polity a co-agent when it modifies a noun marked "joint" (it/es forms included) and
 the parse gave it only a place or topic role; target and affected roles are kept. No other runtime logic

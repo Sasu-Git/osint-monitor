@@ -23,7 +23,7 @@ first entry (some feeds list oldest first). No access restriction was worked aro
 | State Department (0) | `/rss/press-releases/` redirects to a PNG | bad endpoint | repointed to `/rss-feed/press-releases/feed/` (works) |
 | Reuters World (0) | 404; Reuters has no public feed | bad endpoint / licensed | disabled with `access` note |
 | Lawfare (0) | Cloudflare challenge (403) | access issue | kept enabled; RSS collector now logs `[err] ... 403` instead of `[ok] 0 items` |
-| CSIS | feed answers, newest entry 2016; no current feed found at csis.org | bad endpoint (stale) | kept, marked stale in config |
+| CSIS | feed answers, newest entry 2016; no current feed found at csis.org | bad endpoint (stale) | disabled 2026-12-19 |
 | 9 Nitter accounts (264/264 errors) | nitter.poast.org no longer resolves; nitter.net refuses connections | provider issue | unchanged (recurrent errors visible) |
 | IAEA (0) | feed healthy (15 entries); the collector keeps only safeguards/verification items | working as designed (sparse) | none |
 | Wikipedia (15 pages, 0), SEC (7, 0), Currency (0), UX=F | emit only on edit surges / 8-K filings / threshold moves | event-driven | none |
@@ -93,7 +93,7 @@ institution itself did or said; **wire / independent** = counts toward independe
 | ECFR, IISS, Chatham House, ISW | EU/UK/US | en | think tank | analysis | RSS | none | 403 (bot protection) | - | - | 2 | deferred: access blocked |
 | RUSI | UK | en | think tank | analysis | - | none | no feed found (404) | - | - | 3 | deferred: no feed |
 | PIIE | US | en | think tank | analysis | piie.com RSS | none | feed dominated by future events | - | - | 3 | rejected: signal-to-noise |
-| CSIS | US | en | think tank | analysis | csis.org/rss.xml (configured) | none | newest 2016 | stale | - | - | kept (stale, flagged) |
+| CSIS | US | en | think tank | analysis | csis.org/rss.xml (configured) | none | newest 2016 | stale | - | - | disabled 2026-12-19 |
 
 ## 3. Canonical source identity
 
