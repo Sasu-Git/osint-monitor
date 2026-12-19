@@ -553,3 +553,16 @@ no resumes.
 - **Reading:** P1 separates "linked" from "not linked" well. Its errors are mostly in choosing between FOLLOW_UP and
   SAME_EPISODE.
 - **Policy:** P1 stays review-only (O8 B), and nothing is confirmed automatically.
+
+## Decision, 2026-12-19: P1 next step, option (a)
+
+Owner chose (a) after the replay-v2 bar 2 FAIL.
+
+- **P1 output changes to binary:** "linked" or "not linked". P1's link type (SAME_EPISODE / FOLLOW_UP / RECURRING) is
+  no longer shown as a proposal; the owner assigns the type during review.
+- **Still review-only (O8 B).** No automatic confirmation.
+- **Not yet claimable:** the 50/54 any-link precision was not pre-registered. Before anyone relies on binary P1, a new
+  frozen set on a fresher production copy must pre-register and test "linked" precision once.
+- **Rejected for now:** (b) keep typed P1, (c) prompt rework (needs a third frozen set and a fresher pool),
+  (d) drop P1.
+- **Blocked until that test:** step 4 linker design; automatic confirmation stays off.
