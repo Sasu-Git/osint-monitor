@@ -78,10 +78,17 @@ def snapshot_trends(session: Session):
 def trend_cohort(session: Session, now: datetime) -> tuple[set[int], datetime | None]:
     """Sources that have collected for at least COHORT_MIN_DAYS, and the time from which all of them were collecting.
     Baseline and current window use only these sources, so adding (or removing) a source cannot raise an anomaly by
-    itself: a new source enters with COHORT_MIN_DAYS of its own history (docs/operations/deploy-20261005/PLAN.md)."""
-    first = dict(session.query(RawItem.source_id, func.min(RawItem.fetched_at)).group_by(RawItem.source_id).all())
+    itself: a new source enters with COHORT_MIN_DAYS of its own history (docs/operations/deploy-20261005/PLAN.md).
+    A source must also have collected inside the current 24 h window: a removed or disabled source leaves the cohort
+    at once, instead of staying in the baseline while it is absent from the current window."""
+    rows = session.query(RawItem.source_id, func.min(RawItem.fetched_at), func.max(RawItem.fetched_at)
+                         ).group_by(RawItem.source_id).all()
+    first = {s: t0 for s, t0, _ in rows}
+    last = {s: t1 for s, _, t1 in rows}
     cutoff = now - timedelta(days=COHORT_MIN_DAYS)
-    members = {s for s, t in first.items() if t is not None and t <= cutoff}
+    active_since = now - timedelta(hours=24)
+    members = {s for s, t in first.items()
+               if t is not None and t <= cutoff and last[s] is not None and last[s] >= active_since}
     return members, (max(first[s] for s in members) if members else None)
 
 
