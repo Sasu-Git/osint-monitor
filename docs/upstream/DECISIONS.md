@@ -597,3 +597,14 @@ confidence weights. On the VM, "Conflict Escalation" matches almost every hour. 
   DoD, so it serves history and trends, not same-day corroboration. Off by default.
 - **Follow-up candidate:** extract award fields (vendor, value, programme, buyer country) from the Defense News /
   Breaking Defense items, so same-day awards become structured evidence too.
+
+## Decision, 2026-12-19: same-day award extractor
+
+- Rules-based. Award verbs are allowed as an explicit exception to the 11-11 "no keyword lists" charter, which
+  stays in force for the topic and event-location models.
+- Output computed at view time; no schema change.
+- Event types: award, framework or multi-year deal, sale approval, purchase decision.
+- Input: title and feed summary of Defense News and Breaking Defense items.
+- Validation: frozen blind set on `eval/award-extractor-gold` (all money+award candidates plus 30 seeded
+  non-candidates), owner labels. Pass marks pre-registered: event precision ≥ 0.90; value exact ≥ 0.90.
+  The extractor is built only after the labels are frozen, and scored once.
