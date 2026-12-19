@@ -92,7 +92,37 @@ class TierConfig(BaseModel):
     disabled_collectors: list[str] = Field(default_factory=list)
 
 
+class FocusActorConfig(BaseModel):
+    """An actor a contract award is kept for: named in the award text, or its country is the place of performance."""
+    name: str
+    terms: list[str] = Field(default_factory=list)          # whole-word, case-insensitive
+    not_terms: list[str] = Field(default_factory=list)      # phrases removed before matching ("New Mexico")
+    country_codes: list[str] = Field(default_factory=list)  # ISO 3166 alpha-3, place of performance
+
+
+class USAspendingDoDConfig(BaseModel):
+    min_amount: float = 7_500_000
+    award_type_codes: list[str] = Field(default_factory=lambda: ["A", "B", "C", "D"])
+    awarding_toptier_agency: str = "Department of Defense"
+    # new_awards_only: window on the award's base obligation date; last_modified_date: on its last modification
+    date_type: str = "new_awards_only"
+    initial_lookback_days: int = 120
+    overlap_days: int = 14
+    page_size: int = 100
+    max_pages: int = 10
+    max_detail_calls: int = 300       # award-detail requests per run (FMS flag); later awards wait for the next run
+    timeout_seconds: float = 30
+    state_path: str = "data/state/usaspending_dod.json"
+    focus_actors: list[FocusActorConfig] = Field(default_factory=list)
+
+
+class ContractsConfig(BaseModel):
+    enabled: bool = False
+    usaspending_dod: USAspendingDoDConfig = Field(default_factory=USAspendingDoDConfig)
+
+
 class SourcesFileConfig(BaseModel):
+    contracts: ContractsConfig = Field(default_factory=ContractsConfig)
     rss_feeds: list[SourceConfig] = Field(default_factory=list)
     twitter_accounts: list[TwitterAccountConfig] = Field(default_factory=list)
     nitter_instances: list[str] = Field(default_factory=list)
