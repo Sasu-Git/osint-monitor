@@ -144,12 +144,30 @@ def test_a_collector_outage_never_creates_a_signal_finding(session):
     from osint_monitor.analysis.fusion import detect_signal_gaps
     _strike_news(session)
     down = {"narrative": True, "imagery": False, "infrastructure": False, "financial": False, "aviation": False}
-    gaps = detect_signal_gaps(session, coverage=down)
+    everything = set(down)
+    gaps = detect_signal_gaps(session, coverage=down, scope=everything)
     assert gaps and all(g["operational"] and g["gap_type"] == "collection_outage" for g in gaps)
     assert not any(g["gap_type"] in ("contradiction", "negative_confirmation") for g in gaps)
     # control: the same absence while FIRMS is collecting normally is an analytic contradiction
     up = {**down, "imagery": True}
-    assert any(g["gap_type"] == "contradiction" and not g["operational"] for g in detect_signal_gaps(session, coverage=up))
+    assert any(g["gap_type"] == "contradiction" and not g["operational"] for g in detect_signal_gaps(session, coverage=up, scope=everything))
+
+
+def test_modalities_turned_off_by_config_produce_no_gap(session):
+    from osint_monitor.analysis.fusion import detect_signal_gaps
+    _strike_news(session)
+    down = {"narrative": True, "imagery": False, "infrastructure": False, "financial": False, "aviation": False}
+    gaps = detect_signal_gaps(session, coverage=down, scope={"narrative", "financial"})
+    assert [g["modality"] for g in gaps] == ["financial"]          # only the in-scope modality is an outage
+
+
+def test_scope_comes_from_non_disabled_collectors():
+    from osint_monitor.analysis.fusion import modalities_in_scope
+    rows = {"a": {"source_type": "rss", "health": "failed"},
+            "b": {"source_type": "infrastructure", "health": "disabled"},
+            "c": {"source_type": "adsb", "health": "disabled"},
+            "d": {"source_type": "sigint_econ", "health": "not_run"}}
+    assert modalities_in_scope(rows) == {"narrative", "financial"}
 
 
 def test_operational_gaps_are_not_alerted(session, monkeypatch):
@@ -361,6 +379,8 @@ def test_pipeline_counts_analytic_gaps_and_outages_separately(session, monkeypat
     from osint_monitor.analysis import fusion
     from osint_monitor.processors import pipeline
     monkeypatch.setattr(fusion, "modality_coverage", lambda rows=None: {"narrative": True})
+    monkeypatch.setattr(fusion, "modalities_in_scope",
+                        lambda rows=None: {"narrative", "infrastructure", "financial", "aviation", "imagery"})
     monkeypatch.setattr(fusion, "fuse_signals", lambda s, hours_back=24: [])
     _strike_news(session)
     stats = pipeline.run_post_processing(session, quiet=True, offline=True)
