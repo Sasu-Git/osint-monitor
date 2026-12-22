@@ -47,6 +47,19 @@ tiers:
     - CongressCollector        # no CONGRESS_API_KEY
     - WikipediaEditMonitor     # 403 from the Wikipedia API
 
+# Collector health "silent": runs succeed but no new item (after dedup) for longer than this many days, by
+# source type ("default" for the rest). Measured from the last run with a new item, else from first record.
+# Shown by `python main.py status`; a silent collector does not count as modality coverage (fusion).
+health:
+  silent_after_days:
+    rss: 3
+    sanctions: 14
+    sigint_nuclear: 30         # IAEA
+    government: 30
+    structured_api: 3          # GDELT, USGS
+    sigint_displacement: 400   # UNHCR: annual statistics
+    default: 7
+
 # RSS Feeds - these work without API keys.
 # Per feed: `identity` is the organisation (several feeds may share one; default: the feed name),
 # `language` the ISO 639-1 language of the content (stored as published, never translated),

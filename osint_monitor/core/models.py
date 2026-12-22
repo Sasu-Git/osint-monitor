@@ -4,7 +4,7 @@ from datetime import datetime
 from enum import Enum
 from typing import Optional
 
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, PrivateAttr, field_validator
 
 
 class EntityType(str, Enum):
@@ -282,6 +282,9 @@ class RawItemModel(BaseModel):
     source_type: str = "rss"
     external_id: Optional[str] = None
     fetched_at: datetime = Field(default_factory=datetime.utcnow)
+    # stable key of the collector run that produced this item (collectors.status), set by the pipeline so new
+    # items after dedup can be counted per collector; private, never serialized or stored
+    _collector_key: Optional[str] = PrivateAttr(default=None)
 
 
 class ExtractedEntity(BaseModel):

@@ -92,6 +92,12 @@ class TierConfig(BaseModel):
     disabled_collectors: list[str] = Field(default_factory=list)
 
 
+class HealthConfig(BaseModel):
+    # source type -> days without a new item (after dedup) before a collector's health is "silent";
+    # "default" for types not listed. Merged over collectors.status.SILENT_AFTER_DAYS.
+    silent_after_days: dict[str, float] = Field(default_factory=dict)
+
+
 class SourcesFileConfig(BaseModel):
     rss_feeds: list[SourceConfig] = Field(default_factory=list)
     twitter_accounts: list[TwitterAccountConfig] = Field(default_factory=list)
@@ -99,6 +105,7 @@ class SourcesFileConfig(BaseModel):
     alert_keywords: AlertKeywordsConfig = Field(default_factory=AlertKeywordsConfig)
     regions: dict[str, RegionConfig] = Field(default_factory=dict)
     tiers: TierConfig = Field(default_factory=TierConfig)
+    health: HealthConfig = Field(default_factory=HealthConfig)
 
 
 class DevelopmentTypeDefaults(BaseModel):

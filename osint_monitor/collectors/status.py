@@ -14,7 +14,15 @@ errors. Each run is recorded in ``data/logs/collector_status.json`` under the co
 - run state ``failed``: an exception, or errors and no items (an empty result is then an outage, not "nothing new").
 
 Derived health (``health_of``, evaluated at read time): ``healthy`` / ``partial`` / ``failed`` / ``stale`` (no
-success within the freshness window) / ``disabled`` (configured off) / ``not_run`` (configured, never recorded).
+success within the freshness window) / ``silent`` (runs succeed, but no new item after dedup for longer than the
+source type's window, ``health.silent_after_days``) / ``disabled`` (configured off) / ``not_run`` (configured,
+never recorded).
+
+New items per run (after dedup) are recorded by the pipeline once the run's items are stored (``record_new_items``;
+a run that returned no items is recorded as 0 new at once). Fields, all optional so schema-2 readers that predate
+them keep working: ``new_items`` (last run), ``consecutive_empty`` (runs in a row with 0 new items),
+``last_nonempty_at`` (last run with at least one new item), ``first_seen`` (first run recorded with this field set;
+the silence clock starts here for an entry that never had a new item).
 
 State transitions (ok -> failed, failed -> ok, ...) are appended to ``data/logs/collector_events.jsonl`` so
 collector-level outage periods can be reconstructed later (``core.gaps``) without a per-run log.
@@ -36,9 +44,12 @@ EVENTS_FILE = Path(__file__).resolve().parents[2] / "data" / "logs" / "collector
 COLLECTOR_LOGGER = "osint_monitor.collectors"
 MAX_ERRORS = 5
 SCHEMA = 2
-HEALTH_STATES = ("healthy", "partial", "failed", "stale", "disabled", "not_run")
+HEALTH_STATES = ("healthy", "partial", "failed", "stale", "silent", "disabled", "not_run")
 STALE_FACTOR = 3                   # no success for > 3 tier intervals (and > STALE_MIN_SECONDS): stale
 STALE_MIN_SECONDS = 1800
+# no new item (after dedup) for longer than this many days, by source type: silent (config: health.silent_after_days)
+SILENT_AFTER_DAYS = {"rss": 3, "sanctions": 14, "sigint_nuclear": 30, "government": 30, "structured_api": 3,
+                     "sigint_displacement": 400, "default": 7}
 
 logger = logging.getLogger(__name__)
 _lock = threading.Lock()
@@ -184,9 +195,11 @@ def record(name: str, items: int, errors: list[str], exception: str | None, dura
            now: datetime | None = None, path: Path | None = None, *, key: str | None = None,
            collector_type: str | None = None, source_type: str | None = None, tier: str | None = None,
            endpoint: str | None = None, http_status: int | None = None, fallback_used: bool = False,
-           events_path: Path | None = None) -> dict:
+           events_path: Path | None = None, new_items: int | None = None) -> dict:
     """Record one run of a collector; returns its updated entry. ``key`` is the stable identity (defaults to
-    the name for callers without a better one); ``name`` is only the current display label."""
+    the name for callers without a better one); ``name`` is only the current display label. ``new_items``: items
+    new after dedup, when already known (0 for a run that returned nothing); otherwise ``record_new_items``
+    adds it after processing."""
     path = path or STATUS_FILE
     key = key or name
     now_s = (now or datetime.utcnow()).isoformat(timespec="seconds")
@@ -211,6 +224,9 @@ def record(name: str, items: int, errors: list[str], exception: str | None, dura
             legacy = data.pop(f"legacy:{name}", None)
             entry = {k: v for k, v in (legacy or {}).items() if k not in ("legacy", "key")}
         previous = entry.get("state")
+        entry.setdefault("first_seen", now_s)
+        if new_items is not None:
+            _apply_new_items(entry, new_items, now_s)
         entry.update({"key": key, "name": name, "last_run": now_s, "last_attempt": now_s, "state": state,
                       "items": items, "duration_s": round(duration_s, 1), "http_status": http_status,
                       "fallback_used": bool(fallback_used),
@@ -240,6 +256,43 @@ def record(name: str, items: int, errors: list[str], exception: str | None, dura
     return {**entry, "previous_state": previous}
 
 
+def _apply_new_items(entry: dict, new: int, now_s: str) -> None:
+    entry["new_items"] = int(new)
+    if new > 0:
+        entry["last_nonempty_at"] = now_s
+        entry["consecutive_empty"] = 0
+    else:
+        entry["consecutive_empty"] = int(entry.get("consecutive_empty") or 0) + 1
+
+
+def record_new_items(counts: dict[str, int], now: datetime | None = None, path: Path | None = None) -> None:
+    """After a run's items were deduplicated and stored: new items per collector key (0 for a collector whose
+    items were all duplicates). Keys without a recorded entry are ignored. One write for all collectors."""
+    if not counts:
+        return
+    path = path or STATUS_FILE
+    now_s = (now or datetime.utcnow()).isoformat(timespec="seconds")
+    with _lock:
+        try:
+            data = read(path)
+        except StatusFileError as e:
+            logger.warning("New-item counts not recorded: %s", e)
+            return
+        changed = False
+        for key, n in counts.items():
+            entry = data.get(key)
+            if entry is None:
+                continue
+            entry.setdefault("first_seen", now_s)
+            _apply_new_items(entry, n, now_s)
+            changed = True
+        if changed:
+            try:
+                _write(path, data)
+            except OSError as e:
+                logger.error("Collector status not written (%s): %s", path, e)
+
+
 # --- derived health --------------------------------------------------------------------------------------------------
 
 def default_intervals() -> dict[str, int]:
@@ -256,9 +309,39 @@ def freshness_window(tier: str | None, intervals: dict[str, int] | None = None) 
     return max(STALE_FACTOR * interval, STALE_MIN_SECONDS)
 
 
+def default_silent_windows() -> dict[str, float]:
+    """Days without a new item before a collector is silent, by source type (``default`` for the rest)."""
+    try:
+        from osint_monitor.core.config import load_sources_config
+        return {**SILENT_AFTER_DAYS, **load_sources_config().health.silent_after_days}
+    except Exception:
+        return dict(SILENT_AFTER_DAYS)
+
+
+def silent_window_days(source_type: str | None, windows: dict[str, float] | None = None) -> float:
+    w = windows or default_silent_windows()
+    return float(w.get(source_type or "", w.get("default", SILENT_AFTER_DAYS["default"])))
+
+
+def silent_since(entry: dict) -> datetime | None:
+    """Start of the current run of empty (no new item) runs: the last non-empty run, else the first recorded run.
+    None when the entry predates new-item recording (never silent then)."""
+    return parse_time(entry.get("last_nonempty_at")) or parse_time(entry.get("first_seen"))
+
+
+def is_silent(entry: dict, now: datetime, windows: dict[str, float] | None = None) -> bool:
+    if "new_items" not in entry and "last_nonempty_at" not in entry:
+        return False                                        # no new-item record yet
+    since = silent_since(entry)
+    if since is None:
+        return False
+    return (now - since).total_seconds() > silent_window_days(entry.get("source_type"), windows) * 86400
+
+
 def health_of(entry: dict | None, now: datetime | None = None, *, disabled: bool = False,
-              intervals: dict[str, int] | None = None) -> str:
-    """healthy / partial / failed / stale / disabled / not_run for one collector entry at ``now``."""
+              intervals: dict[str, int] | None = None, silent_windows: dict[str, float] | None = None) -> str:
+    """healthy / partial / failed / stale / silent / disabled / not_run for one collector entry at ``now``.
+    Precedence: disabled, not_run, failed, stale, silent, partial, healthy."""
     if disabled:
         return "disabled"
     if not entry or not entry.get("last_run"):
@@ -269,6 +352,8 @@ def health_of(entry: dict | None, now: datetime | None = None, *, disabled: bool
     last_ok = parse_time(entry.get("last_success"))           # unparseable counts as no success
     if not last_ok or (now - last_ok).total_seconds() > freshness_window(entry.get("tier"), intervals):
         return "stale"
+    if is_silent(entry, now, silent_windows):
+        return "silent"
     return "partial" if entry.get("state") == "partial" else "healthy"
 
 
@@ -306,6 +391,7 @@ def health_report(data: dict | None = None, now: datetime | None = None,
     configured = configured_collectors() if configured is None else configured
     now = now or datetime.utcnow()
     intervals = default_intervals()
+    windows = default_silent_windows()
     off = disabled_collector_types()
     legacy = {k: v for k, v in data.items() if v.get("legacy")}
     rows, used = {}, set()
@@ -316,10 +402,11 @@ def health_report(data: dict | None = None, now: datetime | None = None,
         if e is not None:
             used.add(e.get("key"))
         rows[c["key"]] = {**(e or {}), **{k: v for k, v in c.items() if k != "name"},
-                          "name": c["name"], "health": health_of(e, now, disabled=c["disabled"], intervals=intervals)}
+                          "name": c["name"], "health": health_of(e, now, disabled=c["disabled"], intervals=intervals,
+                                                     silent_windows=windows)}
     for k, e in data.items():
         if k not in rows and k not in used:
-            rows[k] = {**e, "health": health_of(e, now, intervals=intervals,
+            rows[k] = {**e, "health": health_of(e, now, intervals=intervals, silent_windows=windows,
                                                 disabled=e.get("collector_type") in off)}
     counts = {s: sum(1 for r in rows.values() if r["health"] == s) for s in HEALTH_STATES}
     return {"rows": rows, "counts": counts, "at": now.isoformat(timespec="seconds")}
@@ -327,7 +414,8 @@ def health_report(data: dict | None = None, now: datetime | None = None,
 
 def format_status(data: dict | None = None, now: datetime | None = None, configured: list[dict] | None = None,
                   path: Path | None = None) -> list[str]:
-    """A summary line, then one line per collector that is not healthy (failed, stale, partial, not run)."""
+    """A summary line, then one line per collector that is not healthy (failed, stale, silent, partial, not
+    run)."""
     if data is None:
         try:
             data = read(path)
@@ -338,7 +426,7 @@ def format_status(data: dict | None = None, now: datetime | None = None, configu
         return ["no collector runs recorded"]
     c = report["counts"]
     lines = [f"{len(report['rows'])} collectors: " + ", ".join(f"{c[s]} {s}" for s in HEALTH_STATES if c[s])]
-    order = {"failed": 0, "stale": 1, "partial": 2}
+    order = {"failed": 0, "stale": 1, "silent": 2, "partial": 3}
     bad = sorted((r for r in report["rows"].values() if r["health"] in order),
                  key=lambda r: (order[r["health"]], r.get("name") or ""))
     never = sorted(r.get("name") or "?" for r in report["rows"].values() if r["health"] == "not_run")
@@ -352,6 +440,9 @@ def format_status(data: dict | None = None, now: datetime | None = None, configu
             detail += f", {r['consecutive_failures']} consecutive failures"
         if r.get("fallback_used"):
             detail += ", fallback used"
+        if r["health"] == "silent":
+            detail += (f", no new item since {r.get('last_nonempty_at') or 'first seen ' + str(r.get('first_seen'))}"
+                       f" ({r.get('consecutive_empty', 0)} empty runs)")
         err = (r.get("errors") or [None])[0]
         lines.append(f"{r['health'].upper():8s} {r.get('name')} [{r.get('collector_type') or '?'}]: {detail}"
                      + (f" -- {err}" if err and r["health"] in ("failed", "partial") else ""))

@@ -277,9 +277,11 @@ def _run_single_collector(collector: BaseCollector, failures: list[str] | None =
                 logger.warning(f"Collector {collector.name} stopped early: {collector.time_budget_seconds:.0f}s "
                                f"budget spent, returning {len(items)} items (partial)")
                 errors.append(f"time budget spent after {len(items)} items")
+            key = getattr(collector, "health_key", None) or collector.name
             for item in items:
                 if item.source_type == "rss" and collector.source_type != "rss":
                     item.source_type = collector.source_type
+                item._collector_key = key          # new-after-dedup counts per collector (process_new_items)
         except Exception as e:
             exception = collector_status.redact(f"{type(e).__name__}: {e}")
             logger.error("Collector %s failed: %s", collector.name, exception, exc_info=True)
@@ -291,7 +293,8 @@ def _run_single_collector(collector: BaseCollector, failures: list[str] | None =
         key=getattr(collector, "health_key", None) or collector.name, collector_type=type(collector).__name__,
         source_type=getattr(collector, "source_type", None), tier=COLLECTOR_TIERS.get(type(collector).__name__, "cold"),
         endpoint=getattr(collector, "url", None), http_status=getattr(collector, "last_http_status", None),
-        fallback_used=bool(getattr(collector, "fallback_used", False)))
+        fallback_used=bool(getattr(collector, "fallback_used", False)),
+        new_items=None if items else 0)             # with items: counted after dedup, in process_new_items
     collector_status.log_run(entry)
     return items
 
@@ -367,7 +370,8 @@ def _record_abandoned(stragglers: list, tier: str, deadline: float) -> None:
         entry = collector_status.record(
             c.name, 0, [], msg, deadline, key=getattr(c, "health_key", None) or c.name,
             collector_type=type(c).__name__, source_type=getattr(c, "source_type", None), tier=tier,
-            endpoint=getattr(c, "url", None), http_status=None, fallback_used=bool(getattr(c, "fallback_used", False)))
+            endpoint=getattr(c, "url", None), http_status=None, fallback_used=bool(getattr(c, "fallback_used", False)),
+            new_items=0)
         collector_status.log_run(entry)
 
 
@@ -395,12 +399,21 @@ def process_new_items(session: Session, raw_items: list[RawItemModel]) -> dict:
         resolver.seed_from_config()
 
         lock_failures = 0
+        # new items after dedup per collector run (collectors.status "silent"); items without a collector key
+        # (API ingest, replays) are not counted
+        new_by_collector: dict[str, int] = {}
         for raw_item in raw_items:
+            key = getattr(raw_item, "_collector_key", None)
+            if key:
+                new_by_collector.setdefault(key, 0)
             for attempt in range(LOCK_RETRIES + 1):
                 savepoint = session.begin_nested()
                 try:
+                    before = stats["new_items"]
                     _process_single_item(session, raw_item, deduplicator, resolver, stats)
                     savepoint.commit()
+                    if key and stats["new_items"] > before:
+                        new_by_collector[key] += 1
                     break
                 except SpacyModelMissing:
                     savepoint.rollback()
@@ -417,6 +430,9 @@ def process_new_items(session: Session, raw_items: list[RawItemModel]) -> dict:
                     break
 
         _commit_with_retry(session)
+        if new_by_collector:
+            from osint_monitor.collectors import status as collector_status
+            collector_status.record_new_items(new_by_collector)
         if lock_failures:
             logger.error(f"{lock_failures} items not stored: the database stayed locked after {LOCK_RETRIES} "
                          f"retries. They are collected again while they remain in their feeds.")
