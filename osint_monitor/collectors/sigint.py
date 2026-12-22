@@ -46,6 +46,8 @@ class UNHCRCollector(BaseCollector):
 
     TOP_N = 20                 # origins kept per run, largest first
     THRESHOLD = 100_000        # and only origins with at least this many people
+    # "-": the global aggregate row; UNK: origin unknown; XXA: stateless (owner 2026-12-22: not origins)
+    EXCLUDED_ORIGINS = frozenset({"-", "UNK", "XXA"})
 
     def __init__(self, **kwargs):
         super().__init__(
@@ -95,7 +97,7 @@ class UNHCRCollector(BaseCollector):
                     total = int(rec.get("total", 0) or 0)
                 except (TypeError, ValueError):
                     continue
-                if not coo_iso or coo_iso == "-" or total == 0:     # "-": the global aggregate row
+                if not coo_iso or coo_iso in self.EXCLUDED_ORIGINS or total == 0:
                     continue
                 info = origin_totals.setdefault(coo_iso, {"name": rec.get("coo_name") or coo_iso, "total": 0})
                 info["total"] += total

@@ -91,6 +91,9 @@ class SanctionsCollector(BaseCollector):
 
         # sdn.xml has no per-entry dates and is not in listing order; UIDs are assigned in increasing order,
         # so the highest UIDs are the most recent designations. Newest first, then cap.
+    # Checked 2026-12-22 on the 12/18 file: entries sorted by UID; programs created recently have the highest
+    # minimum UIDs (ICC-EO14203 52965, PAIPA 56990); top UIDs = latest Iran/Cuba actions. Not caught: a new
+    # program added to an existing entry (keeps its old UID).
         items.sort(key=lambda i: _int_or_zero(i.external_id.removeprefix("ofac_")), reverse=True)
         return items[:self.max_items]
 

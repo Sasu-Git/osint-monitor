@@ -111,6 +111,8 @@ def test_unhcr_per_origin_rows_not_the_global_aggregate(monkeypatch):
     assert calls[0]["coo_all"] == "true"
     assert len(items) == 20 and len({i.external_id for i in items}) == 20
     assert not any("-" == i.external_id.split("-")[1] for i in items)
+    assert {"UNK", "XXA"} <= {r["coo_iso"] for r in payload["items"]}       # present in the source ...
+    assert not any(i.external_id.split("-")[1] in ("UNK", "XXA") for i in items)  # ... never kept as an origin
     assert items[0].external_id.startswith("unhcr-SYR-2025-")
     totals = [int(i.content.split("\n")[0].split(": ")[1].replace(",", "")) for i in items]
     assert totals == sorted(totals, reverse=True) and min(totals) >= 100_000
