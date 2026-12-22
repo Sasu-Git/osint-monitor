@@ -16,7 +16,8 @@ from osint_monitor.core.config import SourceConfig, SourcesFileConfig, TwitterAc
 from osint_monitor.core.database import Base, RawItem, Source
 
 GATED_ENV = {"FAA_NOTAM_KEY": "x", "COMTRADE_API_KEY": "x", "SAM_GOV_API_KEY": "x", "SPACETRACK_USER": "x",
-             "SPACETRACK_PASS": "x", "RIPE_ATLAS_KEY": "x"}
+             "SPACETRACK_PASS": "x", "RIPE_ATLAS_KEY": "x", "ACLED_EMAIL": "x", "ACLED_PASSWORD": "x",
+             "NASA_FIRMS_KEY": "x"}
 NOW = datetime(2026, 9, 29, 12, 0)
 
 

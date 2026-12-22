@@ -86,10 +86,14 @@ def build_collectors() -> list[BaseCollector]:
         from osint_monitor.collectors.structured import (
             ACLEDCollector, GDELTCollector, USGSSeismicCollector, NASAFIRMSCollector,
         )
-        collectors.append(ACLEDCollector())
+        # ACLED and FIRMS return nothing without credentials, which the status file recorded as a healthy run
+        # (VM, 2026-12-22: 0 items in 30 days, state "ok"). Build them only when configured, like NOTAM/SAM.
+        if os.environ.get("ACLED_EMAIL") and os.environ.get("ACLED_PASSWORD"):
+            collectors.append(ACLEDCollector())
         collectors.append(GDELTCollector())
         collectors.append(USGSSeismicCollector())
-        collectors.append(NASAFIRMSCollector())
+        if os.environ.get("NASA_FIRMS_KEY"):
+            collectors.append(NASAFIRMSCollector())
     except ImportError:
         logger.debug("Structured collectors not available")
 

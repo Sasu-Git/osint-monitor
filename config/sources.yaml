@@ -70,6 +70,8 @@ rss_feeds:
     language: en
     # /rss/press-releases/ now redirects to an image; this is the current press-release feed
     url: "https://www.state.gov/rss-feed/press-releases/feed/"
+    enabled: false
+    access: "403 'Technical Difficulties' page from the VM and the laptop since 2026-12-19 (40 failures); re-check monthly"
     category: "us_gov"
     credibility_score: 1.0
     priority: 1

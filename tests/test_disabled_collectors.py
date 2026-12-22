@@ -76,3 +76,11 @@ def test_postdeploy_ignores_stale_failures_of_disabled_collectors():
     assert pc._turned_off("NitterCollector:someone", {"collector_type": "NitterCollector"})
     assert pc._turned_off("BGPMonitor", {"collector_type": "BGPMonitor"})
     assert not pc._turned_off("GDELTCollector", {"collector_type": "GDELTCollector"})
+
+
+def test_acled_and_firms_need_credentials(monkeypatch):
+    from osint_monitor.processors.pipeline import build_collectors
+    for k in ("ACLED_EMAIL", "ACLED_PASSWORD", "NASA_FIRMS_KEY"):
+        monkeypatch.delenv(k, raising=False)
+    built = {type(c).__name__ for c in build_collectors()}
+    assert "ACLEDCollector" not in built and "NASAFIRMSCollector" not in built
