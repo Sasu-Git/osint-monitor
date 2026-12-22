@@ -1,0 +1,1860 @@
+{
+ "info": {
+  "n_developments": 2180,
+  "pairs_before_exclusion": 1222,
+  "pairs_excluded": 992,
+  "pool": 230,
+  "excluded_developments": {
+   "replay_v1_links": 174,
+   "replay_v1_history": 30,
+   "load_check": 80
+  },
+  "excluded_developments_union": 237
+ },
+ "pairs": [
+  {
+   "dev_a": 1,
+   "dev_b": 11,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 1.796
+  },
+  {
+   "dev_a": 1,
+   "dev_b": 39,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 3.488
+  },
+  {
+   "dev_a": 1,
+   "dev_b": 46,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 4.835
+  },
+  {
+   "dev_a": 1,
+   "dev_b": 49,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 4.666
+  },
+  {
+   "dev_a": 1,
+   "dev_b": 88,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 5.999
+  },
+  {
+   "dev_a": 1,
+   "dev_b": 91,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 6.791
+  },
+  {
+   "dev_a": 1,
+   "dev_b": 542,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 19.794
+  },
+  {
+   "dev_a": 1,
+   "dev_b": 901,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 29.417
+  },
+  {
+   "dev_a": 3,
+   "dev_b": 576,
+   "shared": [
+    "balendra shah"
+   ],
+   "gap_days": 19.691
+  },
+  {
+   "dev_a": 11,
+   "dev_b": 46,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 3.038
+  },
+  {
+   "dev_a": 11,
+   "dev_b": 91,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 4.995
+  },
+  {
+   "dev_a": 11,
+   "dev_b": 542,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 17.998
+  },
+  {
+   "dev_a": 11,
+   "dev_b": 901,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 27.621
+  },
+  {
+   "dev_a": 16,
+   "dev_b": 68,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 3.583
+  },
+  {
+   "dev_a": 16,
+   "dev_b": 73,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 3.969
+  },
+  {
+   "dev_a": 16,
+   "dev_b": 76,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 4.182
+  },
+  {
+   "dev_a": 16,
+   "dev_b": 78,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 3.956
+  },
+  {
+   "dev_a": 16,
+   "dev_b": 100,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 3.872
+  },
+  {
+   "dev_a": 16,
+   "dev_b": 103,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 4.05
+  },
+  {
+   "dev_a": 19,
+   "dev_b": 426,
+   "shared": [
+    "pope"
+   ],
+   "gap_days": 17.379
+  },
+  {
+   "dev_a": 27,
+   "dev_b": 19,
+   "shared": [
+    "pope"
+   ],
+   "gap_days": 0.152
+  },
+  {
+   "dev_a": 27,
+   "dev_b": 426,
+   "shared": [
+    "pope"
+   ],
+   "gap_days": 17.532
+  },
+  {
+   "dev_a": 39,
+   "dev_b": 49,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 1.178
+  },
+  {
+   "dev_a": 39,
+   "dev_b": 88,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 2.511
+  },
+  {
+   "dev_a": 39,
+   "dev_b": 960,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 28.83
+  },
+  {
+   "dev_a": 46,
+   "dev_b": 91,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 1.957
+  },
+  {
+   "dev_a": 46,
+   "dev_b": 542,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 14.959
+  },
+  {
+   "dev_a": 46,
+   "dev_b": 901,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 24.583
+  },
+  {
+   "dev_a": 48,
+   "dev_b": 396,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 12.645
+  },
+  {
+   "dev_a": 49,
+   "dev_b": 88,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 1.333
+  },
+  {
+   "dev_a": 49,
+   "dev_b": 960,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 27.652
+  },
+  {
+   "dev_a": 53,
+   "dev_b": 291,
+   "shared": [
+    "erdoğan"
+   ],
+   "gap_days": 8.827
+  },
+  {
+   "dev_a": 68,
+   "dev_b": 73,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.386
+  },
+  {
+   "dev_a": 68,
+   "dev_b": 76,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.599
+  },
+  {
+   "dev_a": 68,
+   "dev_b": 78,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.373
+  },
+  {
+   "dev_a": 68,
+   "dev_b": 100,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.29
+  },
+  {
+   "dev_a": 68,
+   "dev_b": 103,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.467
+  },
+  {
+   "dev_a": 73,
+   "dev_b": 76,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.214
+  },
+  {
+   "dev_a": 73,
+   "dev_b": 103,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.081
+  },
+  {
+   "dev_a": 74,
+   "dev_b": 330,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 8.74
+  },
+  {
+   "dev_a": 74,
+   "dev_b": 968,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 25.768
+  },
+  {
+   "dev_a": 76,
+   "dev_b": 199,
+   "shared": [
+    "boeing"
+   ],
+   "gap_days": 5.955
+  },
+  {
+   "dev_a": 76,
+   "dev_b": 773,
+   "shared": [
+    "boeing"
+   ],
+   "gap_days": 20.972
+  },
+  {
+   "dev_a": 78,
+   "dev_b": 73,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.013
+  },
+  {
+   "dev_a": 78,
+   "dev_b": 76,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.227
+  },
+  {
+   "dev_a": 78,
+   "dev_b": 103,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.094
+  },
+  {
+   "dev_a": 82,
+   "dev_b": 108,
+   "shared": [
+    "flydubai"
+   ],
+   "gap_days": 0.673
+  },
+  {
+   "dev_a": 88,
+   "dev_b": 960,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 26.318
+  },
+  {
+   "dev_a": 91,
+   "dev_b": 542,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 13.003
+  },
+  {
+   "dev_a": 91,
+   "dev_b": 901,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 22.626
+  },
+  {
+   "dev_a": 100,
+   "dev_b": 73,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.096
+  },
+  {
+   "dev_a": 100,
+   "dev_b": 76,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.31
+  },
+  {
+   "dev_a": 100,
+   "dev_b": 78,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.083
+  },
+  {
+   "dev_a": 100,
+   "dev_b": 103,
+   "shared": [
+    "defense department",
+    "department of defense"
+   ],
+   "gap_days": 0.178
+  },
+  {
+   "dev_a": 103,
+   "dev_b": 76,
+   "shared": [
+    "department of defense"
+   ],
+   "gap_days": 0.132
+  },
+  {
+   "dev_a": 107,
+   "dev_b": 617,
+   "shared": [
+    "carney"
+   ],
+   "gap_days": 13.089
+  },
+  {
+   "dev_a": 107,
+   "dev_b": 697,
+   "shared": [
+    "carney"
+   ],
+   "gap_days": 16.902
+  },
+  {
+   "dev_a": 114,
+   "dev_b": 148,
+   "shared": [
+    "bolsonaro"
+   ],
+   "gap_days": 3.689
+  },
+  {
+   "dev_a": 119,
+   "dev_b": 397,
+   "shared": [
+    "houthis"
+   ],
+   "gap_days": 9.706
+  },
+  {
+   "dev_a": 119,
+   "dev_b": 677,
+   "shared": [
+    "houthis"
+   ],
+   "gap_days": 16.639
+  },
+  {
+   "dev_a": 148,
+   "dev_b": 1013,
+   "shared": [
+    "flávio bolsonaro"
+   ],
+   "gap_days": 23.218
+  },
+  {
+   "dev_a": 163,
+   "dev_b": 265,
+   "shared": [
+    "lionel messi"
+   ],
+   "gap_days": 1.66
+  },
+  {
+   "dev_a": 185,
+   "dev_b": 751,
+   "shared": [
+    "us army"
+   ],
+   "gap_days": 13.853
+  },
+  {
+   "dev_a": 185,
+   "dev_b": 783,
+   "shared": [
+    "us army"
+   ],
+   "gap_days": 14.02
+  },
+  {
+   "dev_a": 199,
+   "dev_b": 773,
+   "shared": [
+    "boeing"
+   ],
+   "gap_days": 15.017
+  },
+  {
+   "dev_a": 263,
+   "dev_b": 1132,
+   "shared": [
+    "christa pike's"
+   ],
+   "gap_days": 23.691
+  },
+  {
+   "dev_a": 263,
+   "dev_b": 1133,
+   "shared": [
+    "christa pike's"
+   ],
+   "gap_days": 23.708
+  },
+  {
+   "dev_a": 263,
+   "dev_b": 1135,
+   "shared": [
+    "christa pike's"
+   ],
+   "gap_days": 23.726
+  },
+  {
+   "dev_a": 287,
+   "dev_b": 403,
+   "shared": [
+    "european commission"
+   ],
+   "gap_days": 6.489
+  },
+  {
+   "dev_a": 287,
+   "dev_b": 771,
+   "shared": [
+    "european commission"
+   ],
+   "gap_days": 14.817
+  },
+  {
+   "dev_a": 320,
+   "dev_b": 943,
+   "shared": [
+    "elon musk's"
+   ],
+   "gap_days": 16.838
+  },
+  {
+   "dev_a": 320,
+   "dev_b": 1309,
+   "shared": [
+    "elon musk's"
+   ],
+   "gap_days": 27.463
+  },
+  {
+   "dev_a": 330,
+   "dev_b": 968,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 17.028
+  },
+  {
+   "dev_a": 360,
+   "dev_b": 1166,
+   "shared": [
+    "mamdani"
+   ],
+   "gap_days": 23.006
+  },
+  {
+   "dev_a": 394,
+   "dev_b": 542,
+   "shared": [
+    "katie zacharia"
+   ],
+   "gap_days": 3.927
+  },
+  {
+   "dev_a": 397,
+   "dev_b": 677,
+   "shared": [
+    "houthis"
+   ],
+   "gap_days": 6.933
+  },
+  {
+   "dev_a": 397,
+   "dev_b": 1336,
+   "shared": [
+    "houthis"
+   ],
+   "gap_days": 24.22
+  },
+  {
+   "dev_a": 400,
+   "dev_b": 812,
+   "shared": [
+    "ejército de israel"
+   ],
+   "gap_days": 9.507
+  },
+  {
+   "dev_a": 403,
+   "dev_b": 771,
+   "shared": [
+    "european commission"
+   ],
+   "gap_days": 8.328
+  },
+  {
+   "dev_a": 418,
+   "dev_b": 413,
+   "shared": [
+    "international monetary fund"
+   ],
+   "gap_days": 0.085
+  },
+  {
+   "dev_a": 421,
+   "dev_b": 777,
+   "shared": [
+    "keiko fujimori"
+   ],
+   "gap_days": 8.221
+  },
+  {
+   "dev_a": 440,
+   "dev_b": 1253,
+   "shared": [
+    "donald tusk"
+   ],
+   "gap_days": 21.371
+  },
+  {
+   "dev_a": 499,
+   "dev_b": 906,
+   "shared": [
+    "psg"
+   ],
+   "gap_days": 9.814
+  },
+  {
+   "dev_a": 501,
+   "dev_b": 1252,
+   "shared": [
+    "bukele"
+   ],
+   "gap_days": 20.424
+  },
+  {
+   "dev_a": 528,
+   "dev_b": 595,
+   "shared": [
+    "sally rooney"
+   ],
+   "gap_days": 0.023
+  },
+  {
+   "dev_a": 530,
+   "dev_b": 724,
+   "shared": [
+    "us supreme court"
+   ],
+   "gap_days": 5.852
+  },
+  {
+   "dev_a": 530,
+   "dev_b": 740,
+   "shared": [
+    "us supreme court"
+   ],
+   "gap_days": 5.841
+  },
+  {
+   "dev_a": 540,
+   "dev_b": 958,
+   "shared": [
+    "real madrid"
+   ],
+   "gap_days": 9.927
+  },
+  {
+   "dev_a": 542,
+   "dev_b": 901,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 9.623
+  },
+  {
+   "dev_a": 542,
+   "dev_b": 1351,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 22.964
+  },
+  {
+   "dev_a": 596,
+   "dev_b": 1344,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 21.863
+  },
+  {
+   "dev_a": 596,
+   "dev_b": 1375,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 21.894
+  },
+  {
+   "dev_a": 596,
+   "dev_b": 1504,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 25.036
+  },
+  {
+   "dev_a": 596,
+   "dev_b": 1511,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 25.888
+  },
+  {
+   "dev_a": 616,
+   "dev_b": 641,
+   "shared": [
+    "rubio"
+   ],
+   "gap_days": 1.039
+  },
+  {
+   "dev_a": 616,
+   "dev_b": 710,
+   "shared": [
+    "rubio"
+   ],
+   "gap_days": 4.344
+  },
+  {
+   "dev_a": 617,
+   "dev_b": 697,
+   "shared": [
+    "carney"
+   ],
+   "gap_days": 3.813
+  },
+  {
+   "dev_a": 624,
+   "dev_b": 1811,
+   "shared": [
+    "wang yi"
+   ],
+   "gap_days": 29.367
+  },
+  {
+   "dev_a": 637,
+   "dev_b": 855,
+   "shared": [
+    "ott - italy"
+   ],
+   "gap_days": 6.053
+  },
+  {
+   "dev_a": 640,
+   "dev_b": 1412,
+   "shared": [
+    "tesla"
+   ],
+   "gap_days": 22.489
+  },
+  {
+   "dev_a": 641,
+   "dev_b": 710,
+   "shared": [
+    "rubio"
+   ],
+   "gap_days": 3.304
+  },
+  {
+   "dev_a": 653,
+   "dev_b": 1592,
+   "shared": [
+    "asean"
+   ],
+   "gap_days": 25.446
+  },
+  {
+   "dev_a": 676,
+   "dev_b": 1420,
+   "shared": [
+    "nato"
+   ],
+   "gap_days": 18.964
+  },
+  {
+   "dev_a": 676,
+   "dev_b": 1804,
+   "shared": [
+    "nato"
+   ],
+   "gap_days": 27.589
+  },
+  {
+   "dev_a": 677,
+   "dev_b": 1336,
+   "shared": [
+    "houthis"
+   ],
+   "gap_days": 17.287
+  },
+  {
+   "dev_a": 677,
+   "dev_b": 1929,
+   "shared": [
+    "houthis"
+   ],
+   "gap_days": 29.037
+  },
+  {
+   "dev_a": 679,
+   "dev_b": 1413,
+   "shared": [
+    "obama"
+   ],
+   "gap_days": 18.361
+  },
+  {
+   "dev_a": 697,
+   "dev_b": 1400,
+   "shared": [
+    "mark carney"
+   ],
+   "gap_days": 18.271
+  },
+  {
+   "dev_a": 697,
+   "dev_b": 1942,
+   "shared": [
+    "mark carney"
+   ],
+   "gap_days": 28.802
+  },
+  {
+   "dev_a": 709,
+   "dev_b": 972,
+   "shared": [
+    "daily news"
+   ],
+   "gap_days": 7.078
+  },
+  {
+   "dev_a": 709,
+   "dev_b": 1493,
+   "shared": [
+    "daily news"
+   ],
+   "gap_days": 20.718
+  },
+  {
+   "dev_a": 710,
+   "dev_b": 1146,
+   "shared": [
+    "marco rubio"
+   ],
+   "gap_days": 12.035
+  },
+  {
+   "dev_a": 710,
+   "dev_b": 1958,
+   "shared": [
+    "marco rubio"
+   ],
+   "gap_days": 28.729
+  },
+  {
+   "dev_a": 730,
+   "dev_b": 1982,
+   "shared": [
+    "claudia sheinbaum"
+   ],
+   "gap_days": 29.591
+  },
+  {
+   "dev_a": 740,
+   "dev_b": 724,
+   "shared": [
+    "us supreme court"
+   ],
+   "gap_days": 0.01
+  },
+  {
+   "dev_a": 750,
+   "dev_b": 1724,
+   "shared": [
+    "council of the european union",
+    "european parliament"
+   ],
+   "gap_days": 23.491
+  },
+  {
+   "dev_a": 750,
+   "dev_b": 1964,
+   "shared": [
+    "council of the european union",
+    "european parliament"
+   ],
+   "gap_days": 28.512
+  },
+  {
+   "dev_a": 751,
+   "dev_b": 783,
+   "shared": [
+    "us army"
+   ],
+   "gap_days": 0.167
+  },
+  {
+   "dev_a": 771,
+   "dev_b": 2035,
+   "shared": [
+    "european commission"
+   ],
+   "gap_days": 29.89
+  },
+  {
+   "dev_a": 787,
+   "dev_b": 1019,
+   "shared": [
+    "charles"
+   ],
+   "gap_days": 7.998
+  },
+  {
+   "dev_a": 787,
+   "dev_b": 1247,
+   "shared": [
+    "charles"
+   ],
+   "gap_days": 14.673
+  },
+  {
+   "dev_a": 793,
+   "dev_b": 846,
+   "shared": [
+    "international criminal court"
+   ],
+   "gap_days": 2.842
+  },
+  {
+   "dev_a": 797,
+   "dev_b": 1995,
+   "shared": [
+    "sanae takaichi"
+   ],
+   "gap_days": 28.63
+  },
+  {
+   "dev_a": 863,
+   "dev_b": 840,
+   "shared": [
+    "irgc"
+   ],
+   "gap_days": 1.272
+  },
+  {
+   "dev_a": 876,
+   "dev_b": 1208,
+   "shared": [
+    "rsf"
+   ],
+   "gap_days": 11.623
+  },
+  {
+   "dev_a": 901,
+   "dev_b": 1152,
+   "shared": [
+    "melania trump"
+   ],
+   "gap_days": 6.741
+  },
+  {
+   "dev_a": 901,
+   "dev_b": 1351,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 13.341
+  },
+  {
+   "dev_a": 901,
+   "dev_b": 1687,
+   "shared": [
+    "melania trump"
+   ],
+   "gap_days": 19.771
+  },
+  {
+   "dev_a": 901,
+   "dev_b": 1697,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 20.473
+  },
+  {
+   "dev_a": 901,
+   "dev_b": 2060,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 27.757
+  },
+  {
+   "dev_a": 905,
+   "dev_b": 1241,
+   "shared": [
+    "james talarico"
+   ],
+   "gap_days": 10.821
+  },
+  {
+   "dev_a": 943,
+   "dev_b": 1309,
+   "shared": [
+    "elon musk's"
+   ],
+   "gap_days": 10.624
+  },
+  {
+   "dev_a": 943,
+   "dev_b": 2001,
+   "shared": [
+    "elon musk's"
+   ],
+   "gap_days": 25.199
+  },
+  {
+   "dev_a": 954,
+   "dev_b": 1974,
+   "shared": [
+    "maria corina machado"
+   ],
+   "gap_days": 23.698
+  },
+  {
+   "dev_a": 960,
+   "dev_b": 1952,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 21.042
+  },
+  {
+   "dev_a": 960,
+   "dev_b": 1957,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 21.281
+  },
+  {
+   "dev_a": 963,
+   "dev_b": 1191,
+   "shared": [
+    "kimi antonelli"
+   ],
+   "gap_days": 7.155
+  },
+  {
+   "dev_a": 968,
+   "dev_b": 1686,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 18.079
+  },
+  {
+   "dev_a": 968,
+   "dev_b": 2047,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 24.135
+  },
+  {
+   "dev_a": 968,
+   "dev_b": 2052,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 25.267
+  },
+  {
+   "dev_a": 968,
+   "dev_b": 2177,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 28.508
+  },
+  {
+   "dev_a": 972,
+   "dev_b": 1493,
+   "shared": [
+    "daily news"
+   ],
+   "gap_days": 13.639
+  },
+  {
+   "dev_a": 976,
+   "dev_b": 1603,
+   "shared": [
+    "ipo"
+   ],
+   "gap_days": 14.63
+  },
+  {
+   "dev_a": 999,
+   "dev_b": 1219,
+   "shared": [
+    "macklemore"
+   ],
+   "gap_days": 5.357
+  },
+  {
+   "dev_a": 1019,
+   "dev_b": 1247,
+   "shared": [
+    "charles"
+   ],
+   "gap_days": 6.675
+  },
+  {
+   "dev_a": 1053,
+   "dev_b": 1691,
+   "shared": [
+    "federal reserve"
+   ],
+   "gap_days": 14.224
+  },
+  {
+   "dev_a": 1089,
+   "dev_b": 1181,
+   "shared": [
+    "taliban"
+   ],
+   "gap_days": 2.179
+  },
+  {
+   "dev_a": 1104,
+   "dev_b": 1139,
+   "shared": [
+    "binance"
+   ],
+   "gap_days": 0.629
+  },
+  {
+   "dev_a": 1108,
+   "dev_b": 1233,
+   "shared": [
+    "un general assembly"
+   ],
+   "gap_days": 5.033
+  },
+  {
+   "dev_a": 1132,
+   "dev_b": 1133,
+   "shared": [
+    "christa pike's"
+   ],
+   "gap_days": 0.018
+  },
+  {
+   "dev_a": 1132,
+   "dev_b": 1135,
+   "shared": [
+    "christa pike's"
+   ],
+   "gap_days": 0.036
+  },
+  {
+   "dev_a": 1133,
+   "dev_b": 1135,
+   "shared": [
+    "christa pike's"
+   ],
+   "gap_days": 0.018
+  },
+  {
+   "dev_a": 1146,
+   "dev_b": 1958,
+   "shared": [
+    "marco rubio"
+   ],
+   "gap_days": 16.694
+  },
+  {
+   "dev_a": 1146,
+   "dev_b": 1961,
+   "shared": [
+    "marco rubio"
+   ],
+   "gap_days": 18.454
+  },
+  {
+   "dev_a": 1152,
+   "dev_b": 1687,
+   "shared": [
+    "melania trump"
+   ],
+   "gap_days": 13.03
+  },
+  {
+   "dev_a": 1189,
+   "dev_b": 1254,
+   "shared": [
+    "abdul el-sayed"
+   ],
+   "gap_days": 1.852
+  },
+  {
+   "dev_a": 1189,
+   "dev_b": 1349,
+   "shared": [
+    "abdul el-sayed"
+   ],
+   "gap_days": 3.958
+  },
+  {
+   "dev_a": 1216,
+   "dev_b": 1868,
+   "shared": [
+    "lindsay clancy"
+   ],
+   "gap_days": 13.896
+  },
+  {
+   "dev_a": 1232,
+   "dev_b": 1465,
+   "shared": [
+    "jesus de miguel"
+   ],
+   "gap_days": 4.916
+  },
+  {
+   "dev_a": 1254,
+   "dev_b": 1349,
+   "shared": [
+    "abdul el-sayed"
+   ],
+   "gap_days": 2.106
+  },
+  {
+   "dev_a": 1257,
+   "dev_b": 1478,
+   "shared": [
+    "anc"
+   ],
+   "gap_days": 5.169
+  },
+  {
+   "dev_a": 1307,
+   "dev_b": 1790,
+   "shared": [
+    "kaja kallas"
+   ],
+   "gap_days": 10.889
+  },
+  {
+   "dev_a": 1309,
+   "dev_b": 2001,
+   "shared": [
+    "elon musk's"
+   ],
+   "gap_days": 14.574
+  },
+  {
+   "dev_a": 1319,
+   "dev_b": 2023,
+   "shared": [
+    "nasa"
+   ],
+   "gap_days": 14.364
+  },
+  {
+   "dev_a": 1336,
+   "dev_b": 1929,
+   "shared": [
+    "houthis"
+   ],
+   "gap_days": 11.75
+  },
+  {
+   "dev_a": 1344,
+   "dev_b": 1375,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 0.032
+  },
+  {
+   "dev_a": 1344,
+   "dev_b": 1504,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 3.173
+  },
+  {
+   "dev_a": 1344,
+   "dev_b": 1511,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 4.025
+  },
+  {
+   "dev_a": 1344,
+   "dev_b": 1842,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 9.16
+  },
+  {
+   "dev_a": 1348,
+   "dev_b": 2035,
+   "shared": [
+    "ai"
+   ],
+   "gap_days": 14.247
+  },
+  {
+   "dev_a": 1351,
+   "dev_b": 1697,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 7.132
+  },
+  {
+   "dev_a": 1351,
+   "dev_b": 1893,
+   "shared": [
+    "vance"
+   ],
+   "gap_days": 10.545
+  },
+  {
+   "dev_a": 1351,
+   "dev_b": 2060,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 14.416
+  },
+  {
+   "dev_a": 1353,
+   "dev_b": 1380,
+   "shared": [
+    "gavin newsom"
+   ],
+   "gap_days": 0.014
+  },
+  {
+   "dev_a": 1375,
+   "dev_b": 1504,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 3.141
+  },
+  {
+   "dev_a": 1375,
+   "dev_b": 1511,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 3.994
+  },
+  {
+   "dev_a": 1375,
+   "dev_b": 1842,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 9.128
+  },
+  {
+   "dev_a": 1382,
+   "dev_b": 1477,
+   "shared": [
+    "doj"
+   ],
+   "gap_days": 1.882
+  },
+  {
+   "dev_a": 1400,
+   "dev_b": 1942,
+   "shared": [
+    "mark carney"
+   ],
+   "gap_days": 10.531
+  },
+  {
+   "dev_a": 1400,
+   "dev_b": 2167,
+   "shared": [
+    "mark carney"
+   ],
+   "gap_days": 16.722
+  },
+  {
+   "dev_a": 1409,
+   "dev_b": 1835,
+   "shared": [
+    "fbi"
+   ],
+   "gap_days": 10.12
+  },
+  {
+   "dev_a": 1420,
+   "dev_b": 1804,
+   "shared": [
+    "nato"
+   ],
+   "gap_days": 8.625
+  },
+  {
+   "dev_a": 1438,
+   "dev_b": 1571,
+   "shared": [
+    "us congress"
+   ],
+   "gap_days": 2.96
+  },
+  {
+   "dev_a": 1504,
+   "dev_b": 1511,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 0.852
+  },
+  {
+   "dev_a": 1504,
+   "dev_b": 1842,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 5.987
+  },
+  {
+   "dev_a": 1511,
+   "dev_b": 1842,
+   "shared": [
+    "russell brand"
+   ],
+   "gap_days": 5.134
+  },
+  {
+   "dev_a": 1534,
+   "dev_b": 2138,
+   "shared": [
+    "jaishankar"
+   ],
+   "gap_days": 13.47
+  },
+  {
+   "dev_a": 1576,
+   "dev_b": 1967,
+   "shared": [
+    "thomas markle"
+   ],
+   "gap_days": 8.202
+  },
+  {
+   "dev_a": 1617,
+   "dev_b": 1827,
+   "shared": [
+    "sheikh hasina"
+   ],
+   "gap_days": 4.588
+  },
+  {
+   "dev_a": 1617,
+   "dev_b": 2018,
+   "shared": [
+    "sheikh hasina"
+   ],
+   "gap_days": 7.89
+  },
+  {
+   "dev_a": 1686,
+   "dev_b": 2047,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 6.055
+  },
+  {
+   "dev_a": 1686,
+   "dev_b": 2052,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 7.187
+  },
+  {
+   "dev_a": 1686,
+   "dev_b": 2177,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 10.428
+  },
+  {
+   "dev_a": 1693,
+   "dev_b": 1923,
+   "shared": [
+    "world food programme"
+   ],
+   "gap_days": 4.125
+  },
+  {
+   "dev_a": 1693,
+   "dev_b": 2074,
+   "shared": [
+    "world food programme"
+   ],
+   "gap_days": 6.49
+  },
+  {
+   "dev_a": 1696,
+   "dev_b": 1869,
+   "shared": [
+    "un security council"
+   ],
+   "gap_days": 4.269
+  },
+  {
+   "dev_a": 1696,
+   "dev_b": 2117,
+   "shared": [
+    "un security council"
+   ],
+   "gap_days": 8.863
+  },
+  {
+   "dev_a": 1697,
+   "dev_b": 2060,
+   "shared": [
+    "white house"
+   ],
+   "gap_days": 7.284
+  },
+  {
+   "dev_a": 1714,
+   "dev_b": 2113,
+   "shared": [
+    "pat cummins"
+   ],
+   "gap_days": 8.906
+  },
+  {
+   "dev_a": 1724,
+   "dev_b": 1964,
+   "shared": [
+    "council of the european union",
+    "european parliament"
+   ],
+   "gap_days": 5.021
+  },
+  {
+   "dev_a": 1775,
+   "dev_b": 1792,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 0.071
+  },
+  {
+   "dev_a": 1775,
+   "dev_b": 1872,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 0.996
+  },
+  {
+   "dev_a": 1775,
+   "dev_b": 2056,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 4.381
+  },
+  {
+   "dev_a": 1775,
+   "dev_b": 2108,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 6.467
+  },
+  {
+   "dev_a": 1792,
+   "dev_b": 1872,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 0.925
+  },
+  {
+   "dev_a": 1792,
+   "dev_b": 2056,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 4.31
+  },
+  {
+   "dev_a": 1792,
+   "dev_b": 2108,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 6.396
+  },
+  {
+   "dev_a": 1827,
+   "dev_b": 2018,
+   "shared": [
+    "sheikh hasina"
+   ],
+   "gap_days": 3.302
+  },
+  {
+   "dev_a": 1845,
+   "dev_b": 1871,
+   "shared": [
+    "gianni infantino"
+   ],
+   "gap_days": 0.221
+  },
+  {
+   "dev_a": 1869,
+   "dev_b": 2117,
+   "shared": [
+    "un security council"
+   ],
+   "gap_days": 4.595
+  },
+  {
+   "dev_a": 1872,
+   "dev_b": 2056,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 3.385
+  },
+  {
+   "dev_a": 1872,
+   "dev_b": 2108,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 5.472
+  },
+  {
+   "dev_a": 1886,
+   "dev_b": 1989,
+   "shared": [
+    "vladimir putin"
+   ],
+   "gap_days": 2.908
+  },
+  {
+   "dev_a": 1886,
+   "dev_b": 1995,
+   "shared": [
+    "vladimir putin"
+   ],
+   "gap_days": 3.142
+  },
+  {
+   "dev_a": 1886,
+   "dev_b": 2022,
+   "shared": [
+    "vladimir putin"
+   ],
+   "gap_days": 4.032
+  },
+  {
+   "dev_a": 1899,
+   "dev_b": 1976,
+   "shared": [
+    "prince william"
+   ],
+   "gap_days": 2.571
+  },
+  {
+   "dev_a": 1923,
+   "dev_b": 2074,
+   "shared": [
+    "world food programme"
+   ],
+   "gap_days": 2.364
+  },
+  {
+   "dev_a": 1942,
+   "dev_b": 2167,
+   "shared": [
+    "mark carney"
+   ],
+   "gap_days": 6.191
+  },
+  {
+   "dev_a": 1946,
+   "dev_b": 2175,
+   "shared": [
+    "alice huang"
+   ],
+   "gap_days": 6.024
+  },
+  {
+   "dev_a": 1952,
+   "dev_b": 1957,
+   "shared": [
+    "xi jinping"
+   ],
+   "gap_days": 0.239
+  },
+  {
+   "dev_a": 1958,
+   "dev_b": 1961,
+   "shared": [
+    "marco rubio"
+   ],
+   "gap_days": 1.76
+  },
+  {
+   "dev_a": 1989,
+   "dev_b": 1995,
+   "shared": [
+    "vladimir putin"
+   ],
+   "gap_days": 0.234
+  },
+  {
+   "dev_a": 1989,
+   "dev_b": 2022,
+   "shared": [
+    "vladimir putin"
+   ],
+   "gap_days": 1.124
+  },
+  {
+   "dev_a": 1995,
+   "dev_b": 2022,
+   "shared": [
+    "vladimir putin"
+   ],
+   "gap_days": 0.89
+  },
+  {
+   "dev_a": 2045,
+   "dev_b": 2166,
+   "shared": [
+    "caribbean news"
+   ],
+   "gap_days": 2.859
+  },
+  {
+   "dev_a": 2047,
+   "dev_b": 2052,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 1.132
+  },
+  {
+   "dev_a": 2047,
+   "dev_b": 2177,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 4.373
+  },
+  {
+   "dev_a": 2052,
+   "dev_b": 2177,
+   "shared": [
+    "andy burnham"
+   ],
+   "gap_days": 3.241
+  },
+  {
+   "dev_a": 2056,
+   "dev_b": 2108,
+   "shared": [
+    "benjamin netanyahu"
+   ],
+   "gap_days": 2.086
+  },
+  {
+   "dev_a": 2068,
+   "dev_b": 2062,
+   "shared": [
+    "dominique de villepin"
+   ],
+   "gap_days": 0.064
+  }
+ ]
+}

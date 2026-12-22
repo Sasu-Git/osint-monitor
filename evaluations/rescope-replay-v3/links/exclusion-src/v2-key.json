@@ -1,0 +1,2867 @@
+{
+ "cases": [
+  {
+   "case_id": "LV001",
+   "dev_a": 421,
+   "dev_b": 777,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 8.221,
+   "shared_principals": [
+    "keiko fujimori"
+   ],
+   "a_items": [
+    8814,
+    13254,
+    14253
+   ],
+   "b_items": [
+    17645,
+    19207,
+    19263
+   ]
+  },
+  {
+   "case_id": "LV002",
+   "dev_a": 1257,
+   "dev_b": 1478,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "South Africa's African National Congress party could face its worst-ever election result on Friday, with early counting suggesting it received only 32% ‌of the vote in the country’s municipal elections.",
+   "gap_days": 5.169,
+   "shared_principals": [
+    "anc"
+   ],
+   "a_items": [
+    32293,
+    34081,
+    35730
+   ],
+   "b_items": [
+    35155,
+    35446
+   ]
+  },
+  {
+   "case_id": "LV003",
+   "dev_a": 793,
+   "dev_b": 846,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "The International Criminal Court and officials working at the tribunal have won the European Union’s top human rights honour, the Sakharov Prize, an official said on Thursday.",
+   "gap_days": 2.842,
+   "shared_principals": [
+    "international criminal court"
+   ],
+   "a_items": [
+    19535,
+    19995,
+    20077
+   ],
+   "b_items": [
+    19527,
+    19528,
+    19680
+   ]
+  },
+  {
+   "case_id": "LV004",
+   "dev_a": 1104,
+   "dev_b": 1139,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Two analytics firms have attributed the incident to a North Korean hacking unit called TraderTraitor.",
+   "gap_days": 0.629,
+   "shared_principals": [
+    "binance"
+   ],
+   "a_items": [
+    25841,
+    26333,
+    27226
+   ],
+   "b_items": [
+    26327,
+    26409,
+    26526
+   ]
+  },
+  {
+   "case_id": "LV005",
+   "dev_a": 107,
+   "dev_b": 697,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 16.902,
+   "shared_principals": [
+    "carney"
+   ],
+   "a_items": [
+    1691,
+    1709
+   ],
+   "b_items": [
+    16163,
+    16482,
+    17101
+   ]
+  },
+  {
+   "case_id": "LV006",
+   "dev_a": 1,
+   "dev_b": 88,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Chinese President Xi Jinping has completed a whirlwind 43-hour trip to the United States, his first state visit to the country in more than a decade, with US President Donald Trump pulling out all the stops to make it a grand affair. The two leaders met several times during the visit, including at a ceremonial airport welcome, the White House reception and bilateral talks on a wide range of topics including trade, tariffs and Taiwan. They also attended a state dinner in Xi’s honour with top...",
+   "gap_days": 5.999,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "a_items": [
+    107,
+    425,
+    583
+   ],
+   "b_items": [
+    1284,
+    1370,
+    1428
+   ]
+  },
+  {
+   "case_id": "LV007",
+   "dev_a": 1344,
+   "dev_b": 1504,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "A London jury on Thursday convicted British comedian and actor Russell Brand of one count of rape and three counts of sexual assault.",
+   "gap_days": 3.173,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    31193,
+    31195,
+    31220
+   ],
+   "b_items": [
+    36301,
+    36324,
+    36430
+   ]
+  },
+  {
+   "case_id": "LV008",
+   "dev_a": 677,
+   "dev_b": 1929,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 29.037,
+   "shared_principals": [
+    "houthis"
+   ],
+   "a_items": [
+    14816,
+    15102,
+    15242
+   ],
+   "b_items": [
+    47758,
+    50027
+   ]
+  },
+  {
+   "case_id": "LV009",
+   "dev_a": 596,
+   "dev_b": 1511,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "El proceso, que se prevé dure unas seis semanas.",
+   "gap_days": 25.888,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    11322,
+    12879
+   ],
+   "b_items": [
+    36423,
+    36730,
+    37199
+   ]
+  },
+  {
+   "case_id": "LV010",
+   "dev_a": 1899,
+   "dev_b": 1976,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Lavisita di tre giorni in India, apertasi a Mumbai,è anche la prima della coppia fuori dal Regno Unito da quandoalla principessa del Galles era stato diagnosticato un cancro nel 2024,seguito dalla remissione e dal ritorno agli impegni di rappresentanza dopo le terapie che ne avevano fortemente limitato gli spostamenti.",
+   "gap_days": 2.571,
+   "shared_principals": [
+    "prince william"
+   ],
+   "a_items": [
+    49340,
+    49339,
+    49374
+   ],
+   "b_items": [
+    51106,
+    51577
+   ]
+  },
+  {
+   "case_id": "LV011",
+   "dev_a": 1375,
+   "dev_b": 1504,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "El veredicto fue comunicado este jueves por el Tribunal de la Corona de Southwark, en Londres, en presencia de Brand y su esposa Laura.",
+   "gap_days": 3.141,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    31244,
+    32113
+   ],
+   "b_items": [
+    36301,
+    36324,
+    36430
+   ]
+  },
+  {
+   "case_id": "LV012",
+   "dev_a": 423,
+   "dev_b": 1420,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 25.791,
+   "shared_principals": [],
+   "a_items": [
+    9367,
+    9336,
+    10516
+   ],
+   "b_items": [
+    32829,
+    33170
+   ]
+  },
+  {
+   "case_id": "LV013",
+   "dev_a": 1534,
+   "dev_b": 2138,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 13.47,
+   "shared_principals": [
+    "jaishankar"
+   ],
+   "a_items": [
+    35238,
+    37315
+   ],
+   "b_items": [
+    57106,
+    57162
+   ]
+  },
+  {
+   "case_id": "LV014",
+   "dev_a": 78,
+   "dev_b": 76,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 0.227,
+   "shared_principals": [
+    "department of defense"
+   ],
+   "a_items": [
+    1247,
+    1466,
+    1716
+   ],
+   "b_items": [
+    1227,
+    1287,
+    1272
+   ]
+  },
+  {
+   "case_id": "LV015",
+   "dev_a": 330,
+   "dev_b": 968,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 17.028,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "a_items": [
+    6768,
+    6911,
+    7100
+   ],
+   "b_items": [
+    22134,
+    22722
+   ]
+  },
+  {
+   "case_id": "LV016",
+   "dev_a": 901,
+   "dev_b": 1697,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 20.473,
+   "shared_principals": [
+    "white house"
+   ],
+   "a_items": [
+    20794,
+    20969,
+    21138
+   ],
+   "b_items": [
+    42082,
+    42102,
+    42825
+   ]
+  },
+  {
+   "case_id": "LV017",
+   "dev_a": 1,
+   "dev_b": 91,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 6.791,
+   "shared_principals": [
+    "white house"
+   ],
+   "a_items": [
+    107,
+    425,
+    583
+   ],
+   "b_items": [
+    1424,
+    1442
+   ]
+  },
+  {
+   "case_id": "LV018",
+   "dev_a": 383,
+   "dev_b": 1135,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 21.927,
+   "shared_principals": [],
+   "a_items": [
+    7165,
+    8027
+   ],
+   "b_items": [
+    26262,
+    26324,
+    26976
+   ]
+  },
+  {
+   "case_id": "LV019",
+   "dev_a": 1400,
+   "dev_b": 1942,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Canadian Prime Minister Mark Carney said on Wednesday that ties with China were “growing on every front” after the two countries agreed to ease trade restrictions, but brushed off suggestions that was a threat to the United States.",
+   "gap_days": 10.531,
+   "shared_principals": [
+    "mark carney"
+   ],
+   "a_items": [
+    31723,
+    31984,
+    32704
+   ],
+   "b_items": [
+    49559,
+    50276,
+    51152
+   ]
+  },
+  {
+   "case_id": "LV020",
+   "dev_a": 1942,
+   "dev_b": 2167,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 6.191,
+   "shared_principals": [
+    "mark carney"
+   ],
+   "a_items": [
+    49559,
+    50276,
+    51152
+   ],
+   "b_items": [
+    57840,
+    58487
+   ]
+  },
+  {
+   "case_id": "LV021",
+   "dev_a": 709,
+   "dev_b": 1493,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 20.718,
+   "shared_principals": [
+    "daily news"
+   ],
+   "a_items": [
+    15628,
+    15934,
+    19539
+   ],
+   "b_items": [
+    39505,
+    40052,
+    41247
+   ]
+  },
+  {
+   "case_id": "LV022",
+   "dev_a": 1872,
+   "dev_b": 2108,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Rivals call for investigation into reports that PM's office tried to frame Arab parties.",
+   "gap_days": 5.472,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "a_items": [
+    46748,
+    48552
+   ],
+   "b_items": [
+    56010
+   ]
+  },
+  {
+   "case_id": "LV023",
+   "dev_a": 148,
+   "dev_b": 1013,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 23.218,
+   "shared_principals": [
+    "flávio bolsonaro"
+   ],
+   "a_items": [
+    2565,
+    2575,
+    4131
+   ],
+   "b_items": [
+    23700,
+    23763
+   ]
+  },
+  {
+   "case_id": "LV024",
+   "dev_a": 963,
+   "dev_b": 1191,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "El joven piloto Andrea Kimi Antonelli, de la escudería Mercedes, ganó el domingo de punta a punta el Gran Premio de Estados Unidos que se llevó a cabo en Austin, Texas.",
+   "gap_days": 7.155,
+   "shared_principals": [
+    "kimi antonelli"
+   ],
+   "a_items": [
+    22512,
+    22631,
+    22628
+   ],
+   "b_items": [
+    27374,
+    27304,
+    27622
+   ]
+  },
+  {
+   "case_id": "LV025",
+   "dev_a": 1344,
+   "dev_b": 1511,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "A London jury on Thursday convicted British comedian and actor Russell Brand of one count of rape and three counts of sexual assault.",
+   "gap_days": 4.025,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    31193,
+    31195,
+    31220
+   ],
+   "b_items": [
+    36423,
+    36730,
+    37199
+   ]
+  },
+  {
+   "case_id": "LV026",
+   "dev_a": 905,
+   "dev_b": 1241,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "James Talarico, demócrata y cristiano declarado, busca devolverle a su partido un escaño en el Senado por Texas, un estado que no elige a un senador demócrata desde 1988.",
+   "gap_days": 10.821,
+   "shared_principals": [
+    "james talarico"
+   ],
+   "a_items": [
+    20509,
+    20829
+   ],
+   "b_items": [
+    28807,
+    29100,
+    29184
+   ]
+  },
+  {
+   "case_id": "LV027",
+   "dev_a": 82,
+   "dev_b": 108,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Investigators worked Thursday to determine why an Omani pilot stabbed the captain of a flight to Israel, causing the plane to plummet dangerously before others on board landed it in Saudi Arabia.",
+   "gap_days": 0.673,
+   "shared_principals": [
+    "flydubai"
+   ],
+   "a_items": [
+    1627,
+    2015,
+    2540
+   ],
+   "b_items": [
+    1882,
+    1998,
+    1974
+   ]
+  },
+  {
+   "case_id": "LV028",
+   "dev_a": 1189,
+   "dev_b": 1349,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Progressive favorite Abdul #El-Sayed has defeated Republican Mike #Rogers in a bitter campaign for #Michigan’s open Senate seat.",
+   "gap_days": 3.958,
+   "shared_principals": [
+    "abdul el-sayed"
+   ],
+   "a_items": [
+    29328,
+    29699,
+    29703
+   ],
+   "b_items": [
+    31050,
+    31389,
+    32149
+   ]
+  },
+  {
+   "case_id": "LV029",
+   "dev_a": 2047,
+   "dev_b": 2177,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "But in a potential spoiler for Burnham's \"reset\", Brussels said the deals coming into force would be conditional on reaching an agreement to cut university fees for EU students in Britain.",
+   "gap_days": 4.373,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "a_items": [
+    54265,
+    54536,
+    54908
+   ],
+   "b_items": [
+    58418,
+    58746
+   ]
+  },
+  {
+   "case_id": "LV030",
+   "dev_a": 11,
+   "dev_b": 542,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 17.998,
+   "shared_principals": [
+    "white house"
+   ],
+   "a_items": [
+    406,
+    493,
+    497
+   ],
+   "b_items": [
+    9339,
+    14331,
+    14353
+   ]
+  },
+  {
+   "case_id": "LV031",
+   "dev_a": 1351,
+   "dev_b": 1893,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Vance says he will decide 'sometime next year' about 2028 US presidential run.",
+   "gap_days": 10.545,
+   "shared_principals": [
+    "vance"
+   ],
+   "a_items": [
+    31273,
+    31476
+   ],
+   "b_items": [
+    47306,
+    49123
+   ]
+  },
+  {
+   "case_id": "LV032",
+   "dev_a": 1132,
+   "dev_b": 1135,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Esta es la primera declaración pública de Pike desde que sobrevivió a un intento de ejecución mediante inyección letal en septiembre.",
+   "gap_days": 0.036,
+   "shared_principals": [
+    "christa pike's"
+   ],
+   "a_items": [
+    26154,
+    26261
+   ],
+   "b_items": [
+    26262,
+    26324,
+    26976
+   ]
+  },
+  {
+   "case_id": "LV033",
+   "dev_a": 263,
+   "dev_b": 1133,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Christa Pike, la donna sopravvissuta a due iniezioni letali, ha ripreso conoscenza e parla.",
+   "gap_days": 23.708,
+   "shared_principals": [
+    "christa pike's"
+   ],
+   "a_items": [
+    5025,
+    5049,
+    6356
+   ],
+   "b_items": [
+    26147,
+    26279,
+    26337
+   ]
+  },
+  {
+   "case_id": "LV034",
+   "dev_a": 1696,
+   "dev_b": 1869,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 4.269,
+   "shared_principals": [
+    "un security council"
+   ],
+   "a_items": [
+    40919,
+    42060,
+    43487
+   ],
+   "b_items": [
+    47822,
+    51328,
+    53032
+   ]
+  },
+  {
+   "case_id": "LV035",
+   "dev_a": 76,
+   "dev_b": 199,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 5.955,
+   "shared_principals": [
+    "boeing"
+   ],
+   "a_items": [
+    1227,
+    1287,
+    1272
+   ],
+   "b_items": [
+    3324,
+    3678,
+    4444
+   ]
+  },
+  {
+   "case_id": "LV036",
+   "dev_a": 349,
+   "dev_b": 576,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 7.531,
+   "shared_principals": [],
+   "a_items": [
+    6140,
+    6494,
+    7389
+   ],
+   "b_items": [
+    12465,
+    11820
+   ]
+  },
+  {
+   "case_id": "LV037",
+   "dev_a": 528,
+   "dev_b": 595,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Irish author Sally Rooney can no longer sell her books in the UK because of her support for the activist group Palestine Action, her publisher Faber said on Wednesday.",
+   "gap_days": 0.023,
+   "shared_principals": [
+    "sally rooney"
+   ],
+   "a_items": [
+    11187,
+    13667,
+    13113
+   ],
+   "b_items": [
+    11281,
+    12935
+   ]
+  },
+  {
+   "case_id": "LV038",
+   "dev_a": 596,
+   "dev_b": 1504,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "El proceso, que se prevé dure unas seis semanas.",
+   "gap_days": 25.036,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    11322,
+    12879
+   ],
+   "b_items": [
+    36301,
+    36324,
+    36430
+   ]
+  },
+  {
+   "case_id": "LV039",
+   "dev_a": 960,
+   "dev_b": 1957,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 21.281,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "a_items": [
+    22548,
+    22623,
+    23708
+   ],
+   "b_items": [
+    47847,
+    50873,
+    51028
+   ]
+  },
+  {
+   "case_id": "LV040",
+   "dev_a": 1309,
+   "dev_b": 2001,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "The 2026 midterm elections were the most expensive on record, with nearly 12 billion dollars spent during the campaign. Tech tycoon Elon Musk was by far the largest individual donor ever, injecting over 440 million dollars of his money to support the GOP. Tuesday's resounding Democratic victory showed the limits of his money, power and influence.",
+   "gap_days": 14.574,
+   "shared_principals": [
+    "elon musk's"
+   ],
+   "a_items": [
+    29645,
+    30337,
+    30999
+   ],
+   "b_items": [
+    52327,
+    52513
+   ]
+  },
+  {
+   "case_id": "LV041",
+   "dev_a": 39,
+   "dev_b": 960,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 28.83,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "a_items": [
+    677,
+    793
+   ],
+   "b_items": [
+    22548,
+    22623,
+    23708
+   ]
+  },
+  {
+   "case_id": "LV042",
+   "dev_a": 100,
+   "dev_b": 78,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 0.083,
+   "shared_principals": [
+    "department of defense"
+   ],
+   "a_items": [
+    1650,
+    1655,
+    1716
+   ],
+   "b_items": [
+    1247,
+    1466,
+    1716
+   ]
+  },
+  {
+   "case_id": "LV043",
+   "dev_a": 2068,
+   "dev_b": 2062,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "France’s former conservative prime minister Dominique de Villepin, who served as former president Jacques Chirac’s foreign minister during the country’s steadfast opposition to the US-led invasion of Iraq in 2003, is expected to formally launch his presidential campaign Friday.",
+   "gap_days": 0.064,
+   "shared_principals": [
+    "dominique de villepin"
+   ],
+   "a_items": [
+    54466,
+    54534,
+    54979
+   ],
+   "b_items": [
+    54595,
+    54904,
+    55031
+   ]
+  },
+  {
+   "case_id": "LV044",
+   "dev_a": 1697,
+   "dev_b": 2060,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 7.284,
+   "shared_principals": [
+    "white house"
+   ],
+   "a_items": [
+    42082,
+    42102,
+    42825
+   ],
+   "b_items": [
+    54542,
+    54231
+   ]
+  },
+  {
+   "case_id": "LV045",
+   "dev_a": 637,
+   "dev_b": 855,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Italy has extended by another week ​its suspension of the European Union's border-free travel arrangements with Spain over a surge in migrant arrivals in Ceuta in late July, ​an ‌Italian government source said on Friday.",
+   "gap_days": 6.053,
+   "shared_principals": [
+    "ott - italy"
+   ],
+   "a_items": [
+    13608,
+    14167
+   ],
+   "b_items": [
+    19458,
+    19894
+   ]
+  },
+  {
+   "case_id": "LV046",
+   "dev_a": 968,
+   "dev_b": 2052,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "En una entrevista al diarioThe Sunday Times, Burnham ha lanzado la reflexión, consciente de que es una piedra destinada",
+   "gap_days": 25.267,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "a_items": [
+    22134,
+    22722
+   ],
+   "b_items": [
+    54394,
+    55641,
+    57998
+   ]
+  },
+  {
+   "case_id": "LV047",
+   "dev_a": 596,
+   "dev_b": 1375,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "El actor y comediante británico Russell Brand fue declarado culpable de un cargo de violación y tres cargos de agresión sexual.",
+   "gap_days": 21.894,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    11322,
+    12879
+   ],
+   "b_items": [
+    31244,
+    32113
+   ]
+  },
+  {
+   "case_id": "LV048",
+   "dev_a": 501,
+   "dev_b": 1252,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 20.424,
+   "shared_principals": [
+    "bukele"
+   ],
+   "a_items": [
+    10258,
+    10512,
+    13386
+   ],
+   "b_items": [
+    29074,
+    30212,
+    32880
+   ]
+  },
+  {
+   "case_id": "LV049",
+   "dev_a": 876,
+   "dev_b": 1208,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 11.623,
+   "shared_principals": [
+    "rsf"
+   ],
+   "a_items": [
+    18988,
+    20230
+   ],
+   "b_items": [
+    27572,
+    28458,
+    29272
+   ]
+  },
+  {
+   "case_id": "LV050",
+   "dev_a": 39,
+   "dev_b": 88,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "We didn’t talk about it too much. Right now, it’s fine. It’s just moving along,",
+   "gap_days": 2.511,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "a_items": [
+    677,
+    793
+   ],
+   "b_items": [
+    1284,
+    1370,
+    1428
+   ]
+  },
+  {
+   "case_id": "LV051",
+   "dev_a": 1,
+   "dev_b": 49,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Last week’s summit between US President Donald Trump and Chinese President Xi Jinping brought that tension into the open.",
+   "gap_days": 4.666,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "a_items": [
+    107,
+    425,
+    583
+   ],
+   "b_items": [
+    975,
+    1198,
+    1215
+   ]
+  },
+  {
+   "case_id": "LV052",
+   "dev_a": 1089,
+   "dev_b": 1181,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 2.179,
+   "shared_principals": [
+    "taliban"
+   ],
+   "a_items": [
+    25182,
+    25475
+   ],
+   "b_items": [
+    26896,
+    27326
+   ]
+  },
+  {
+   "case_id": "LV053",
+   "dev_a": 1724,
+   "dev_b": 1964,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 5.021,
+   "shared_principals": [
+    "council of the european union",
+    "european parliament"
+   ],
+   "a_items": [
+    42262,
+    43038
+   ],
+   "b_items": [
+    51071,
+    50542
+   ]
+  },
+  {
+   "case_id": "LV054",
+   "dev_a": 1254,
+   "dev_b": 1349,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Abdul El-Sayed interviene en un acto celebrado la noche de las elecciones, en la madrugada del 4 de noviembre de 2026, en Detroit, Míchigan.",
+   "gap_days": 2.106,
+   "shared_principals": [
+    "abdul el-sayed"
+   ],
+   "a_items": [
+    28370,
+    28825,
+    29255
+   ],
+   "b_items": [
+    31050,
+    31389,
+    32149
+   ]
+  },
+  {
+   "case_id": "LV055",
+   "dev_a": 1869,
+   "dev_b": 2117,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 4.595,
+   "shared_principals": [
+    "un security council"
+   ],
+   "a_items": [
+    47822,
+    51328,
+    53032
+   ],
+   "b_items": [
+    55753,
+    56325
+   ]
+  },
+  {
+   "case_id": "LV056",
+   "dev_a": 360,
+   "dev_b": 1166,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 23.006,
+   "shared_principals": [
+    "mamdani"
+   ],
+   "a_items": [
+    7440,
+    7585,
+    7586
+   ],
+   "b_items": [
+    27082,
+    27073
+   ]
+  },
+  {
+   "case_id": "LV057",
+   "dev_a": 53,
+   "dev_b": 291,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 8.827,
+   "shared_principals": [
+    "erdoğan"
+   ],
+   "a_items": [
+    929,
+    1018
+   ],
+   "b_items": [
+    5873,
+    5968
+   ]
+  },
+  {
+   "case_id": "LV058",
+   "dev_a": 972,
+   "dev_b": 1493,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 13.639,
+   "shared_principals": [
+    "daily news"
+   ],
+   "a_items": [
+    22861,
+    22860,
+    22859
+   ],
+   "b_items": [
+    39505,
+    40052,
+    41247
+   ]
+  },
+  {
+   "case_id": "LV059",
+   "dev_a": 596,
+   "dev_b": 1344,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "El proceso, que se prevé dure unas seis semanas.",
+   "gap_days": 21.863,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    11322,
+    12879
+   ],
+   "b_items": [
+    31193,
+    31195,
+    31220
+   ]
+  },
+  {
+   "case_id": "LV060",
+   "dev_a": 954,
+   "dev_b": 1148,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 5.177,
+   "shared_principals": [],
+   "a_items": [
+    22236,
+    22315,
+    22660
+   ],
+   "b_items": [
+    26556,
+    26750,
+    27210
+   ]
+  },
+  {
+   "case_id": "LV061",
+   "dev_a": 1145,
+   "dev_b": 1792,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 15.681,
+   "shared_principals": [],
+   "a_items": [
+    25880,
+    26523,
+    27154
+   ],
+   "b_items": [
+    45529,
+    46316
+   ]
+  },
+  {
+   "case_id": "LV062",
+   "dev_a": 1375,
+   "dev_b": 1511,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "El veredicto fue comunicado este jueves por el Tribunal de la Corona de Southwark, en Londres, en presencia de Brand y su esposa Laura.",
+   "gap_days": 3.994,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    31244,
+    32113
+   ],
+   "b_items": [
+    36423,
+    36730,
+    37199
+   ]
+  },
+  {
+   "case_id": "LV063",
+   "dev_a": 2052,
+   "dev_b": 2177,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 3.241,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "a_items": [
+    54394,
+    55641,
+    57998
+   ],
+   "b_items": [
+    58418,
+    58746
+   ]
+  },
+  {
+   "case_id": "LV064",
+   "dev_a": 381,
+   "dev_b": 662,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 9.421,
+   "shared_principals": [],
+   "a_items": [
+    8018,
+    8111,
+    8264
+   ],
+   "b_items": [
+    14780,
+    14779,
+    14778
+   ]
+  },
+  {
+   "case_id": "LV065",
+   "dev_a": 1827,
+   "dev_b": 1898,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 0.979,
+   "shared_principals": [],
+   "a_items": [
+    45747,
+    47710
+   ],
+   "b_items": [
+    47175,
+    49320
+   ]
+  },
+  {
+   "case_id": "LV066",
+   "dev_a": 676,
+   "dev_b": 1420,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 18.964,
+   "shared_principals": [
+    "nato"
+   ],
+   "a_items": [
+    15049,
+    15053,
+    15195
+   ],
+   "b_items": [
+    32829,
+    33170
+   ]
+  },
+  {
+   "case_id": "LV067",
+   "dev_a": 968,
+   "dev_b": 2047,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "En una entrevista al diarioThe Sunday Times, Burnham ha lanzado la reflexión, consciente de que es una piedra destinada",
+   "gap_days": 24.135,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "a_items": [
+    22134,
+    22722
+   ],
+   "b_items": [
+    54265,
+    54536,
+    54908
+   ]
+  },
+  {
+   "case_id": "LV068",
+   "dev_a": 1133,
+   "dev_b": 1135,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "It is Pike's first public statement since she survived an execution attempt by lethal injection in September.",
+   "gap_days": 0.018,
+   "shared_principals": [
+    "christa pike's"
+   ],
+   "a_items": [
+    26147,
+    26279,
+    26337
+   ],
+   "b_items": [
+    26262,
+    26324,
+    26976
+   ]
+  },
+  {
+   "case_id": "LV069",
+   "dev_a": 3,
+   "dev_b": 576,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "As an urgent first step, we propose that we establish the Himalaya climate resilience mechanism, led by Nepal, India and China, so the Himalayas become a...",
+   "gap_days": 19.691,
+   "shared_principals": [
+    "balendra shah"
+   ],
+   "a_items": [
+    60,
+    106
+   ],
+   "b_items": [
+    12465,
+    11820
+   ]
+  },
+  {
+   "case_id": "LV070",
+   "dev_a": 394,
+   "dev_b": 542,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Katie Zacharia has held her first briefing as White House press secretary after replacing Karoline Leavitt.",
+   "gap_days": 3.927,
+   "shared_principals": [
+    "katie zacharia"
+   ],
+   "a_items": [
+    8168,
+    8166
+   ],
+   "b_items": [
+    9339,
+    14331,
+    14353
+   ]
+  },
+  {
+   "case_id": "LV071",
+   "dev_a": 76,
+   "dev_b": 773,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 20.972,
+   "shared_principals": [
+    "boeing"
+   ],
+   "a_items": [
+    1227,
+    1287,
+    1272
+   ],
+   "b_items": [
+    17569,
+    17575,
+    17807
+   ]
+  },
+  {
+   "case_id": "LV072",
+   "dev_a": 1416,
+   "dev_b": 2035,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 12.914,
+   "shared_principals": [],
+   "a_items": [
+    32962,
+    33059
+   ],
+   "b_items": [
+    53229,
+    53722
+   ]
+  },
+  {
+   "case_id": "LV073",
+   "dev_a": 1686,
+   "dev_b": 2052,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 7.187,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "a_items": [
+    41698,
+    41811,
+    43060
+   ],
+   "b_items": [
+    54394,
+    55641,
+    57998
+   ]
+  },
+  {
+   "case_id": "LV074",
+   "dev_a": 73,
+   "dev_b": 103,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 0.081,
+   "shared_principals": [
+    "department of defense"
+   ],
+   "a_items": [
+    1202,
+    1206
+   ],
+   "b_items": [
+    1650,
+    1655,
+    1716
+   ]
+  },
+  {
+   "case_id": "LV075",
+   "dev_a": 263,
+   "dev_b": 1135,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Christa Pike, la donna sopravvissuta a due iniezioni letali, ha ripreso conoscenza e parla.",
+   "gap_days": 23.726,
+   "shared_principals": [
+    "christa pike's"
+   ],
+   "a_items": [
+    5025,
+    5049,
+    6356
+   ],
+   "b_items": [
+    26262,
+    26324,
+    26976
+   ]
+  },
+  {
+   "case_id": "LV076",
+   "dev_a": 27,
+   "dev_b": 426,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 17.532,
+   "shared_principals": [
+    "pope"
+   ],
+   "a_items": [
+    582,
+    561,
+    678
+   ],
+   "b_items": [
+    9627,
+    9672,
+    9721
+   ]
+  },
+  {
+   "case_id": "LV077",
+   "dev_a": 2047,
+   "dev_b": 2052,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "British Prime Minister Andy Burnham hailed a \"landmark\" deal with the European Union on Friday, as the two sides sealed pacts on food exports, emissions-trading schemes and youth mobility at a summit in Brussels.",
+   "gap_days": 1.132,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "a_items": [
+    54265,
+    54536,
+    54908
+   ],
+   "b_items": [
+    54394,
+    55641,
+    57998
+   ]
+  },
+  {
+   "case_id": "LV078",
+   "dev_a": 287,
+   "dev_b": 771,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 14.817,
+   "shared_principals": [
+    "european commission"
+   ],
+   "a_items": [
+    4442,
+    5934,
+    6673
+   ],
+   "b_items": [
+    17346,
+    17480,
+    18229
+   ]
+  },
+  {
+   "case_id": "LV079",
+   "dev_a": 1344,
+   "dev_b": 1375,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "A London jury on Thursday convicted British comedian and actor Russell Brand of one count of rape and three counts of sexual assault.",
+   "gap_days": 0.032,
+   "shared_principals": [
+    "russell brand"
+   ],
+   "a_items": [
+    31193,
+    31195,
+    31220
+   ],
+   "b_items": [
+    31244,
+    32113
+   ]
+  },
+  {
+   "case_id": "LV080",
+   "dev_a": 163,
+   "dev_b": 265,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Lionel Messi played his final game for Argentina in a friendly against Benin, ending a 21-year international career.",
+   "gap_days": 1.66,
+   "shared_principals": [
+    "lionel messi"
+   ],
+   "a_items": [
+    2421,
+    5178,
+    5200
+   ],
+   "b_items": [
+    5156,
+    5182,
+    5827
+   ]
+  },
+  {
+   "case_id": "LV081",
+   "dev_a": 1946,
+   "dev_b": 2175,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 6.024,
+   "shared_principals": [
+    "alice huang"
+   ],
+   "a_items": [
+    49047,
+    50374
+   ],
+   "b_items": [
+    58536
+   ]
+  },
+  {
+   "case_id": "LV082",
+   "dev_a": 11,
+   "dev_b": 46,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 3.038,
+   "shared_principals": [
+    "white house"
+   ],
+   "a_items": [
+    406,
+    493,
+    497
+   ],
+   "b_items": [
+    933,
+    963
+   ]
+  },
+  {
+   "case_id": "LV083",
+   "dev_a": 2056,
+   "dev_b": 2108,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 2.086,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "a_items": [
+    52478,
+    53278,
+    53737
+   ],
+   "b_items": [
+    56010
+   ]
+  },
+  {
+   "case_id": "LV084",
+   "dev_a": 91,
+   "dev_b": 901,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 22.626,
+   "shared_principals": [
+    "white house"
+   ],
+   "a_items": [
+    1424,
+    1442
+   ],
+   "b_items": [
+    20794,
+    20969,
+    21138
+   ]
+  },
+  {
+   "case_id": "LV085",
+   "dev_a": 88,
+   "dev_b": 960,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 26.318,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "a_items": [
+    1284,
+    1370,
+    1428
+   ],
+   "b_items": [
+    22548,
+    22623,
+    23708
+   ]
+  },
+  {
+   "case_id": "LV086",
+   "dev_a": 1216,
+   "dev_b": 1868,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "The hearing on Monday was the second time the Massachusetts mother has been in court since her trial ended with a deadlocked jury in September after jurors were unable to agree on a verdict.",
+   "gap_days": 13.896,
+   "shared_principals": [
+    "lindsay clancy"
+   ],
+   "a_items": [
+    27950,
+    28004
+   ],
+   "b_items": [
+    48274,
+    48487
+   ]
+  },
+  {
+   "case_id": "LV087",
+   "dev_a": 1617,
+   "dev_b": 2018,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "The prospect of her return has raised questions about how Prime Minister Tarique Rahman would handle a potential confrontation between supporters of Hasina’s Awami League and those who backed the student-led uprising that toppled her government in 2024.",
+   "gap_days": 7.89,
+   "shared_principals": [
+    "sheikh hasina"
+   ],
+   "a_items": [
+    38497,
+    39661,
+    40985
+   ],
+   "b_items": [
+    51197,
+    53261,
+    53403
+   ]
+  },
+  {
+   "case_id": "LV088",
+   "dev_a": 263,
+   "dev_b": 1132,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Christa Pike, la donna sopravvissuta a due iniezioni letali, ha ripreso conoscenza e parla.",
+   "gap_days": 23.691,
+   "shared_principals": [
+    "christa pike's"
+   ],
+   "a_items": [
+    5025,
+    5049,
+    6356
+   ],
+   "b_items": [
+    26154,
+    26261
+   ]
+  },
+  {
+   "case_id": "LV089",
+   "dev_a": 1108,
+   "dev_b": 1233,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 5.033,
+   "shared_principals": [
+    "un general assembly"
+   ],
+   "a_items": [
+    24294,
+    25904
+   ],
+   "b_items": [
+    27592,
+    28467,
+    28495
+   ]
+  },
+  {
+   "case_id": "LV090",
+   "dev_a": 1,
+   "dev_b": 46,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 4.835,
+   "shared_principals": [
+    "white house"
+   ],
+   "a_items": [
+    107,
+    425,
+    583
+   ],
+   "b_items": [
+    933,
+    963
+   ]
+  },
+  {
+   "case_id": "LV091",
+   "dev_a": 1,
+   "dev_b": 11,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 1.796,
+   "shared_principals": [
+    "white house"
+   ],
+   "a_items": [
+    107,
+    425,
+    583
+   ],
+   "b_items": [
+    406,
+    493,
+    497
+   ]
+  },
+  {
+   "case_id": "LV092",
+   "dev_a": 797,
+   "dev_b": 1995,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "The talks, held on the sidelines of the Asia-Pacific Economic Cooperation (Apec) leaders’ summit in the southern Chinese city of Shenzhen, lasted about 30 minutes. It was the first face-to-face encounter between the leaders of the two...",
+   "gap_days": 28.63,
+   "shared_principals": [
+    "sanae takaichi"
+   ],
+   "a_items": [
+    17809,
+    18270,
+    19294
+   ],
+   "b_items": [
+    51691,
+    52250
+   ]
+  },
+  {
+   "case_id": "LV093",
+   "dev_a": 1148,
+   "dev_b": 1803,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 14.249,
+   "shared_principals": [],
+   "a_items": [
+    26556,
+    26750,
+    27210
+   ],
+   "b_items": [
+    50046,
+    50368,
+    51201
+   ]
+  },
+  {
+   "case_id": "LV094",
+   "dev_a": 710,
+   "dev_b": 1958,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 28.729,
+   "shared_principals": [
+    "marco rubio"
+   ],
+   "a_items": [
+    15976,
+    16991,
+    17088
+   ],
+   "b_items": [
+    47628,
+    50913
+   ]
+  },
+  {
+   "case_id": "LV095",
+   "dev_a": 750,
+   "dev_b": 1724,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 23.491,
+   "shared_principals": [
+    "council of the european union",
+    "european parliament"
+   ],
+   "a_items": [
+    16899,
+    16863
+   ],
+   "b_items": [
+    42262,
+    43038
+   ]
+  },
+  {
+   "case_id": "LV096",
+   "dev_a": 1232,
+   "dev_b": 1465,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Tenerife forward Jesus de Miguel dies after suffering an on-field collision during a Spanish second-division match.",
+   "gap_days": 4.916,
+   "shared_principals": [
+    "jesus de miguel"
+   ],
+   "a_items": [
+    28359,
+    28431,
+    29740
+   ],
+   "b_items": [
+    34695,
+    35154
+   ]
+  },
+  {
+   "case_id": "LV097",
+   "dev_a": 709,
+   "dev_b": 972,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 7.078,
+   "shared_principals": [
+    "daily news"
+   ],
+   "a_items": [
+    15628,
+    15934,
+    19539
+   ],
+   "b_items": [
+    22861,
+    22860,
+    22859
+   ]
+  },
+  {
+   "case_id": "LV098",
+   "dev_a": 16,
+   "dev_b": 78,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 3.956,
+   "shared_principals": [
+    "department of defense"
+   ],
+   "a_items": [
+    390,
+    421,
+    429
+   ],
+   "b_items": [
+    1247,
+    1466,
+    1716
+   ]
+  },
+  {
+   "case_id": "LV099",
+   "dev_a": 1132,
+   "dev_b": 1133,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Esta es la primera declaración pública de Pike desde que sobrevivió a un intento de ejecución mediante inyección letal en septiembre.",
+   "gap_days": 0.018,
+   "shared_principals": [
+    "christa pike's"
+   ],
+   "a_items": [
+    26154,
+    26261
+   ],
+   "b_items": [
+    26147,
+    26279,
+    26337
+   ]
+  },
+  {
+   "case_id": "LV100",
+   "dev_a": 1,
+   "dev_b": 39,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "The two leaders met several times during the visit, including at a ceremonial airport welcome, the White House reception and bilateral talks on a wide range of topics including trade, tariffs and Taiwan.",
+   "gap_days": 3.488,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "a_items": [
+    107,
+    425,
+    583
+   ],
+   "b_items": [
+    677,
+    793
+   ]
+  },
+  {
+   "case_id": "LV101",
+   "dev_a": 1714,
+   "dev_b": 2113,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Cummins says Khawaja was '100 percent wrong' in claiming the whole team knew about the 2018 ball-tampering scandal.",
+   "gap_days": 8.906,
+   "shared_principals": [
+    "pat cummins"
+   ],
+   "a_items": [
+    41027,
+    42672,
+    42810
+   ],
+   "b_items": [
+    55920,
+    56212
+   ]
+  },
+  {
+   "case_id": "LV102",
+   "dev_a": 901,
+   "dev_b": 1152,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 6.741,
+   "shared_principals": [
+    "melania trump"
+   ],
+   "a_items": [
+    20794,
+    20969,
+    21138
+   ],
+   "b_items": [
+    25814,
+    26714
+   ]
+  },
+  {
+   "case_id": "LV103",
+   "dev_a": 863,
+   "dev_b": 840,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Iran says seven ships hit in Hormuz Strait, warns US of wider response.",
+   "gap_days": 1.272,
+   "shared_principals": [
+    "irgc"
+   ],
+   "a_items": [
+    20027,
+    21465,
+    21591
+   ],
+   "b_items": [
+    19260,
+    19191
+   ]
+  },
+  {
+   "case_id": "LV104",
+   "dev_a": 48,
+   "dev_b": 396,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 12.645,
+   "shared_principals": [
+    "benjamin netanyahu"
+   ],
+   "a_items": [
+    958,
+    988,
+    1230
+   ],
+   "b_items": [
+    8429,
+    8428,
+    8507
+   ]
+  },
+  {
+   "case_id": "LV105",
+   "dev_a": 1989,
+   "dev_b": 2022,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 1.124,
+   "shared_principals": [
+    "vladimir putin"
+   ],
+   "a_items": [
+    51208,
+    51745
+   ],
+   "b_items": [
+    53144,
+    53352
+   ]
+  },
+  {
+   "case_id": "LV106",
+   "dev_a": 478,
+   "dev_b": 918,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 9.962,
+   "shared_principals": [],
+   "a_items": [
+    9881,
+    9973,
+    10052
+   ],
+   "b_items": [
+    21115,
+    21119,
+    21271
+   ]
+  },
+  {
+   "case_id": "LV107",
+   "dev_a": 1353,
+   "dev_b": 1380,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "California Governor Gavin Newsom on Thursday said he would commute all 548 death sentences in the state to life in prison without parole, marking a major step away from capital punishment as he prepares to leave office after eight years.",
+   "gap_days": 0.014,
+   "shared_principals": [
+    "gavin newsom"
+   ],
+   "a_items": [
+    31486,
+    31681,
+    31909
+   ],
+   "b_items": [
+    32245,
+    31556,
+    33117
+   ]
+  },
+  {
+   "case_id": "LV108",
+   "dev_a": 1827,
+   "dev_b": 2018,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Ex-PM Hasina plans December return to Bangladesh despite ‘threat of death’.",
+   "gap_days": 3.302,
+   "shared_principals": [
+    "sheikh hasina"
+   ],
+   "a_items": [
+    45747,
+    47710
+   ],
+   "b_items": [
+    51197,
+    53261,
+    53403
+   ]
+  },
+  {
+   "case_id": "LV109",
+   "dev_a": 1696,
+   "dev_b": 2117,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 8.863,
+   "shared_principals": [
+    "un security council"
+   ],
+   "a_items": [
+    40919,
+    42060,
+    43487
+   ],
+   "b_items": [
+    55753,
+    56325
+   ]
+  },
+  {
+   "case_id": "LV110",
+   "dev_a": 16,
+   "dev_b": 100,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 3.872,
+   "shared_principals": [
+    "department of defense"
+   ],
+   "a_items": [
+    390,
+    421,
+    429
+   ],
+   "b_items": [
+    1650,
+    1655,
+    1716
+   ]
+  },
+  {
+   "case_id": "LV111",
+   "dev_a": 976,
+   "dev_b": 1603,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 14.63,
+   "shared_principals": [
+    "ipo"
+   ],
+   "a_items": [
+    22891,
+    23101,
+    23395
+   ],
+   "b_items": [
+    37270,
+    39130
+   ]
+  },
+  {
+   "case_id": "LV112",
+   "dev_a": 1019,
+   "dev_b": 1247,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "King Charles III told the heads of 56 Commonwealth countries on Tuesday that he has a greater understanding of the horrors of slavery, calling it a \"shameful chapter of history\".",
+   "gap_days": 6.675,
+   "shared_principals": [
+    "charles"
+   ],
+   "a_items": [
+    23931,
+    24104,
+    24947
+   ],
+   "b_items": [
+    28815,
+    28925,
+    28951
+   ]
+  },
+  {
+   "case_id": "LV113",
+   "dev_a": 1952,
+   "dev_b": 1957,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 0.239,
+   "shared_principals": [
+    "xi jinping"
+   ],
+   "a_items": [
+    47407,
+    50693,
+    50727
+   ],
+   "b_items": [
+    47847,
+    50873,
+    51028
+   ]
+  },
+  {
+   "case_id": "LV114",
+   "dev_a": 677,
+   "dev_b": 1336,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 17.287,
+   "shared_principals": [
+    "houthis"
+   ],
+   "a_items": [
+    14816,
+    15102,
+    15242
+   ],
+   "b_items": [
+    42366,
+    55932,
+    56208
+   ]
+  },
+  {
+   "case_id": "LV115",
+   "dev_a": 1923,
+   "dev_b": 2074,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "The World Food Programme (WFP) will require $12.1 billion to assist 91 million people next year but warned that millions more will go hungry as funding shortfalls continue and another global food crisis looms.",
+   "gap_days": 2.364,
+   "shared_principals": [
+    "world food programme"
+   ],
+   "a_items": [
+    47940,
+    48331,
+    49901
+   ],
+   "b_items": [
+    55029,
+    54738,
+    56785
+   ]
+  },
+  {
+   "case_id": "LV116",
+   "dev_a": 78,
+   "dev_b": 73,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 0.013,
+   "shared_principals": [
+    "department of defense"
+   ],
+   "a_items": [
+    1247,
+    1466,
+    1716
+   ],
+   "b_items": [
+    1202,
+    1206
+   ]
+  },
+  {
+   "case_id": "LV117",
+   "dev_a": 1576,
+   "dev_b": 1967,
+   "stratum": "S1",
+   "p1_label": "RECURRING_SEPARATE_OCCURRENCE",
+   "p1_status": "ok",
+   "p1_quote": "Thomas Markle, father of Meghan, cut off ankle monitor days after arrest.",
+   "gap_days": 8.202,
+   "shared_principals": [
+    "thomas markle"
+   ],
+   "a_items": [
+    36534,
+    38540,
+    38552
+   ],
+   "b_items": [
+    50478,
+    51153
+   ]
+  },
+  {
+   "case_id": "LV118",
+   "dev_a": 625,
+   "dev_b": 1320,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 19.716,
+   "shared_principals": [],
+   "a_items": [
+    13427
+   ],
+   "b_items": [
+    30462,
+    30548
+   ]
+  },
+  {
+   "case_id": "LV119",
+   "dev_a": 999,
+   "dev_b": 1219,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Macklemore opens ‘Free Palestine’ tour in Dublin.",
+   "gap_days": 5.357,
+   "shared_principals": [
+    "macklemore"
+   ],
+   "a_items": [
+    23140,
+    23473,
+    23500
+   ],
+   "b_items": [
+    27216,
+    28276
+   ]
+  },
+  {
+   "case_id": "LV120",
+   "dev_a": 1613,
+   "dev_b": 1619,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 1.42,
+   "shared_principals": [],
+   "a_items": [
+    37077,
+    39444,
+    39637
+   ],
+   "b_items": [
+    39644,
+    39747
+   ]
+  },
+  {
+   "case_id": "LV121",
+   "dev_a": 1189,
+   "dev_b": 1254,
+   "stratum": "S1",
+   "p1_label": "SAME_EPISODE",
+   "p1_status": "ok",
+   "p1_quote": "Progressive favorite Abdul #El-Sayed has defeated Republican Mike #Rogers in a bitter campaign for #Michigan’s open Senate seat.",
+   "gap_days": 1.852,
+   "shared_principals": [
+    "abdul el-sayed"
+   ],
+   "a_items": [
+    29328,
+    29699,
+    29703
+   ],
+   "b_items": [
+    28370,
+    28825,
+    29255
+   ]
+  },
+  {
+   "case_id": "LV122",
+   "dev_a": 756,
+   "dev_b": 1443,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 17.785,
+   "shared_principals": [],
+   "a_items": [
+    17109,
+    17094
+   ],
+   "b_items": [
+    33506,
+    33931,
+    34141
+   ]
+  },
+  {
+   "case_id": "LV123",
+   "dev_a": 74,
+   "dev_b": 968,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "El primer ministro de Reino Unido, Andy Burnham, ha señalado este lunes que no impulsará la vuelta del país a la Unión Europea durante la actual legislatura, incidiendo en que respetará las \"lineas rojas\" del Partido Laborista y no propondrá un nuevo referéndum, si bien ha admitido que la reintegración europea es un proceso que le gustaría ver \"a lo largo de su vida\".",
+   "gap_days": 25.768,
+   "shared_principals": [
+    "andy burnham"
+   ],
+   "a_items": [
+    1192,
+    1217,
+    1328
+   ],
+   "b_items": [
+    22134,
+    22722
+   ]
+  },
+  {
+   "case_id": "LV124",
+   "dev_a": 119,
+   "dev_b": 397,
+   "stratum": "S1",
+   "p1_label": "FOLLOW_UP_SAME_STORYLINE",
+   "p1_status": "ok",
+   "p1_quote": "Saudi authorities said Wednesday three people were killed in attacks on two of the kingdom's international airports, including in the capital Riyadh, after Yemen's Houthis claimed to have fired on both transport hubs.",
+   "gap_days": 9.706,
+   "shared_principals": [
+    "houthis"
+   ],
+   "a_items": [
+    4086,
+    7039,
+    7532
+   ],
+   "b_items": [
+    9891,
+    21743,
+    22102
+   ]
+  },
+  {
+   "case_id": "LV125",
+   "dev_a": 440,
+   "dev_b": 1253,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 21.371,
+   "shared_principals": [
+    "donald tusk"
+   ],
+   "a_items": [
+    8654,
+    9135
+   ],
+   "b_items": [
+    28240,
+    28649
+   ]
+  },
+  {
+   "case_id": "LV126",
+   "dev_a": 349,
+   "dev_b": 1104,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 22.571,
+   "shared_principals": [],
+   "a_items": [
+    6140,
+    6494,
+    7389
+   ],
+   "b_items": [
+    25841,
+    26333,
+    27226
+   ]
+  },
+  {
+   "case_id": "LV127",
+   "dev_a": 1390,
+   "dev_b": 2096,
+   "stratum": "S3",
+   "p1_label": "NOT_CANDIDATE",
+   "p1_status": "",
+   "p1_quote": "",
+   "gap_days": 15.331,
+   "shared_principals": [],
+   "a_items": [
+    30952,
+    32430,
+    34676
+   ],
+   "b_items": [
+    55149,
+    55640
+   ]
+  },
+  {
+   "case_id": "LV128",
+   "dev_a": 530,
+   "dev_b": 740,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 5.841,
+   "shared_principals": [
+    "us supreme court"
+   ],
+   "a_items": [
+    9330,
+    11402
+   ],
+   "b_items": [
+    16071,
+    16605
+   ]
+  },
+  {
+   "case_id": "LV129",
+   "dev_a": 320,
+   "dev_b": 943,
+   "stratum": "S2",
+   "p1_label": "DIFFERENT",
+   "p1_status": "ok",
+   "p1_quote": "",
+   "gap_days": 16.838,
+   "shared_principals": [
+    "elon musk's"
+   ],
+   "a_items": [
+    6421,
+    6668,
+    7717
+   ],
+   "b_items": [
+    21841,
+    21867
+   ]
+  }
+ ],
+ "strata": {
+  "S2": 57,
+  "S1": 57,
+  "S3": 15
+ },
+ "p1_by_label": {
+  "DIFFERENT": 165,
+  "FOLLOW_UP_SAME_STORYLINE": 27,
+  "PENDING": 8,
+  "SAME_EPISODE": 29,
+  "RECURRING_SEPARATE_OCCURRENCE": 1
+ },
+ "pool_info": {
+  "n_developments": 2180,
+  "pairs_before_exclusion": 1222,
+  "pairs_excluded": 992,
+  "pool": 230,
+  "excluded_developments": {
+   "replay_v1_links": 174,
+   "replay_v1_history": 30,
+   "load_check": 80
+  },
+  "excluded_developments_union": 237
+ }
+}
