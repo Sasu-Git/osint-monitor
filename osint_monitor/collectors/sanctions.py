@@ -42,13 +42,15 @@ class SanctionsCollector(BaseCollector):
     def collect(self) -> list[RawItemModel]:
         try:
             resp = requests.get(self.url, timeout=60)
+            self.last_http_status = getattr(resp, "status_code", None)
             resp.raise_for_status()
             parser = getattr(self, self._parser_name)
             items = parser(resp.content)
             print(f"  [ok] {self.name}: {len(items)} entries")
             return items
         except Exception as e:
-            print(f"  [err] {self.name}: {e}")
+            # WARNING, not print: captured into the run status, so the run is recorded as failed
+            logger.warning("Sanctions feed %s failed: %s", self.name, e)
             return []
 
     def _parse_ofac(self, content: bytes) -> list[RawItemModel]:
@@ -87,53 +89,57 @@ class SanctionsCollector(BaseCollector):
         except Exception as e:
             logger.error(f"OFAC parse error: {e}")
 
+        # sdn.xml has no per-entry dates and is not in listing order; UIDs are assigned in increasing order,
+        # so the highest UIDs are the most recent designations. Newest first, then cap.
+        items.sort(key=lambda i: _int_or_zero(i.external_id.removeprefix("ofac_")), reverse=True)
         return items[:self.max_items]
 
     def _parse_un(self, content: bytes) -> list[RawItemModel]:
-        """Parse UN consolidated sanctions XML."""
-        items = []
+        """Parse UN consolidated sanctions XML.
+
+        The file is in list order (oldest designations first; the 2026-11-24 listing LYe.007 sat at position
+        ~912 of 1,008), so capping in file order returned the same old entries every run and dedup dropped all
+        of them. Entries are sorted by their latest date (``LAST_DAY_UPDATED`` values, else ``LISTED_ON``),
+        newest first, before the cap. An amended entry gets a new external_id (its update date), so the
+        amendment surfaces as a new item; a never-amended entry keeps ``un_{DATAID}``.
+        """
+        dated: list[tuple[str, RawItemModel]] = []
         try:
             root = etree.fromstring(content)
-
-            for individual in root.findall(".//INDIVIDUAL"):
-                dataid = individual.findtext("DATAID", "")
-                first = individual.findtext("FIRST_NAME", "")
-                second = individual.findtext("SECOND_NAME", "")
-                third = individual.findtext("THIRD_NAME", "")
-                name = " ".join(filter(None, [first, second, third]))
-                listed_on = individual.findtext("LISTED_ON", "")
-                comments = individual.findtext("COMMENTS1", "")
-
-                if not name:
-                    continue
-
-                items.append(RawItemModel(
-                    title=f"UN Sanctions: {name}",
-                    content=f"Listed: {listed_on}. {comments[:500]}",
-                    url=f"https://www.un.org/securitycouncil/sanctions/information",
-                    source_name=self.name,
-                    external_id=f"un_{dataid}",
-                    fetched_at=datetime.utcnow(),
-                ))
-
-            for entity in root.findall(".//ENTITY"):
-                dataid = entity.findtext("DATAID", "")
-                name = entity.findtext("FIRST_NAME", "")
-                listed_on = entity.findtext("LISTED_ON", "")
-                comments = entity.findtext("COMMENTS1", "")
-
-                if not name:
-                    continue
-
-                items.append(RawItemModel(
-                    title=f"UN Sanctions: {name}",
-                    content=f"Listed: {listed_on}. {comments[:500]}",
-                    url=f"https://www.un.org/securitycouncil/sanctions/information",
-                    source_name=self.name,
-                    external_id=f"un_{dataid}",
-                    fetched_at=datetime.utcnow(),
-                ))
+            for kind, tag in (("individual", "INDIVIDUAL"), ("entity", "ENTITY")):
+                for el in root.iter(tag):
+                    dataid = el.findtext("DATAID", "") or ""
+                    if kind == "individual":
+                        name = " ".join(filter(None, [el.findtext(t, "") for t in
+                                                      ("FIRST_NAME", "SECOND_NAME", "THIRD_NAME")]))
+                    else:
+                        name = el.findtext("FIRST_NAME", "") or ""
+                    if not name:
+                        continue
+                    listed_on = (el.findtext("LISTED_ON", "") or "").strip()
+                    updated = max((v.text.strip() for v in el.iterfind("LAST_DAY_UPDATED/VALUE")
+                                   if v.text and v.text.strip()), default="")
+                    ref = (el.findtext("REFERENCE_NUMBER", "") or "").strip()
+                    comments = el.findtext("COMMENTS1", "") or ""
+                    text = f"Listed: {listed_on}." + (f" Updated: {updated}." if updated else "") \
+                        + (f" Reference: {ref}." if ref else "") + f" {comments[:500]}"
+                    dated.append((max(updated, listed_on), RawItemModel(
+                        title=f"UN Sanctions: {name}",
+                        content=text,
+                        url="https://www.un.org/securitycouncil/sanctions/information",
+                        source_name=self.name,
+                        external_id=f"un_{dataid}" + (f"_{updated}" if updated else ""),
+                        fetched_at=datetime.utcnow(),
+                    )))
         except Exception as e:
             logger.error(f"UN parse error: {e}")
 
-        return items[:self.max_items]
+        dated.sort(key=lambda d: d[0], reverse=True)       # ISO dates sort as strings; undated last
+        return [item for _, item in dated[:self.max_items]]
+
+
+def _int_or_zero(value: str) -> int:
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return 0

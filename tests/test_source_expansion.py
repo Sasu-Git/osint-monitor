@@ -140,8 +140,9 @@ def test_every_new_feed_is_visible_in_the_inventory_with_role_and_language():
 def test_ofac_namespaced_xml_is_parsed():
     from osint_monitor.collectors.sanctions import SanctionsCollector
     items = SanctionsCollector(feed_name="OFAC SDN")._parse_ofac((FIXTURES / "ofac_sdn.xml").read_bytes())
-    assert [i.title for i in items] == ["OFAC SDN: AEROCARIBBEAN AIRLINES", items[1].title] and len(items) == 2
-    assert "Program: CUBA" in items[0].content and items[0].external_id == "ofac_36"
+    # newest designation (highest UID) first, so a capped run sees recent listings
+    assert [i.external_id for i in items] == ["ofac_173", "ofac_36"]
+    assert items[1].title == "OFAC SDN: AEROCARIBBEAN AIRLINES" and "Program: CUBA" in items[1].content
 
 
 def test_federal_register_and_gdelt_queries_use_the_api_syntax():

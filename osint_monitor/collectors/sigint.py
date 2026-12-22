@@ -44,6 +44,9 @@ class UNHCRCollector(BaseCollector):
         "YEM", "ERI", "IRQ", "PSE",
     ]
 
+    TOP_N = 20                 # origins kept per run, largest first
+    THRESHOLD = 100_000        # and only origins with at least this many people
+
     def __init__(self, **kwargs):
         super().__init__(
             name="UNHCR Displacement",
@@ -51,67 +54,59 @@ class UNHCRCollector(BaseCollector):
             url=self.BASE_URL,
             **kwargs,
         )
-        self.threshold = kwargs.get("threshold", 100_000)
+        self.threshold = kwargs.get("threshold", self.THRESHOLD)
+        self.top_n = kwargs.get("top_n", self.TOP_N)
 
     def collect(self) -> list[RawItemModel]:
+        """One item per country of origin for the latest year with data (annual statistics).
+
+        Without ``coo_all=true`` the API returns a single global aggregate row (``coo_iso "-"``) whose
+        external_id never changed, so every run after the first was a duplicate. Per-origin rows are kept when
+        their total is at least ``threshold``, largest first, at most ``top_n``."""
         items: list[RawItemModel] = []
 
         # Query the most recent available year (UNHCR data lags ~1 year)
         for year_offset in range(0, 3):
             query_year = datetime.utcnow().year - year_offset
             params = {
-                "limit": 100,
+                "limit": 1000,          # ~210 origins: one page
                 "yearFrom": query_year,
                 "yearTo": query_year,
+                "coo_all": "true",
             }
 
             try:
                 resp = requests.get(self.BASE_URL, params=params, timeout=_TIMEOUT)
+                self.last_http_status = getattr(resp, "status_code", None)
                 resp.raise_for_status()
                 data = resp.json()
             except Exception as exc:
-                logger.debug("UNHCR fetch for year %d failed: %s", query_year, exc)
+                logger.warning("UNHCR fetch for year %d failed: %s", query_year, exc)
                 continue
 
             records = data.get("items", [])
             if not records:
                 continue
 
-            # Aggregate by country-of-origin
             origin_totals: dict[str, dict] = {}
             for rec in records:
-                coo_iso = rec.get("coo_iso", "")
-                coa_name = rec.get("coa_name", "Unknown")
-                total = int(rec.get("total", 0) or 0)
-                if not coo_iso or total == 0:
+                coo_iso = (rec.get("coo_iso") or "").strip()
+                try:
+                    total = int(rec.get("total", 0) or 0)
+                except (TypeError, ValueError):
                     continue
-
-                if coo_iso not in origin_totals:
-                    origin_totals[coo_iso] = {
-                        "name": rec.get("coo_name", coo_iso),
-                        "total": 0,
-                        "destinations": [],
-                    }
-                origin_totals[coo_iso]["total"] += total
-                origin_totals[coo_iso]["destinations"].append(
-                    f"{coa_name}: {total:,}"
-                )
-
-            for coo_iso, info in sorted(
-                origin_totals.items(),
-                key=lambda x: x[1]["total"],
-                reverse=True,
-            ):
-                if info["total"] < self.threshold:
+                if not coo_iso or coo_iso == "-" or total == 0:     # "-": the global aggregate row
                     continue
+                info = origin_totals.setdefault(coo_iso, {"name": rec.get("coo_name") or coo_iso, "total": 0})
+                info["total"] += total
 
+            ranked = sorted(origin_totals.items(), key=lambda x: x[1]["total"], reverse=True)
+            for coo_iso, info in [r for r in ranked if r[1]["total"] >= self.threshold][: self.top_n]:
                 title = f"Displacement: {info['total']:,} from {info['name']} ({query_year})"
-                top_dest = "; ".join(info["destinations"][:5])
                 content = (
                     f"Population: {info['total']:,}\n"
                     f"Origin: {info['name']} ({coo_iso})\n"
                     f"Year: {query_year}\n"
-                    f"Top destinations: {top_dest}\n"
                     f"Source: UNHCR Population Statistics"
                 )
 
@@ -315,8 +310,11 @@ class NVDCollector(BaseCollector):
 # 3. IAEA - Nuclear Safeguards
 # ---------------------------------------------------------------------------
 
+# The feed carries titles only (empty descriptions), and the Ukraine/ZNPP statements are titled "Update N -
+# IAEA Director General Statement on Situation in Ukraine": the old list matched none of the 16 items.
 _IAEA_KEYWORDS = re.compile(
-    r"safeguards|verification|Iran|DPRK|enrichment|nuclear material|inspection",
+    r"safeguards|verification|Iran|DPRK|North Korea|enrichment|nuclear material|inspection|"
+    r"Zaporizhzhia|ZNPP|Ukraine|nuclear security|Board of Governors",
     re.IGNORECASE,
 )
 
@@ -358,11 +356,19 @@ class IAEACollector(BaseCollector):
 
     def collect(self) -> list[RawItemModel]:
         items: list[RawItemModel] = []
-        try:
-            feed = feedparser.parse(self.FEED_URL)
-        except Exception as exc:
-            logger.error("IAEA RSS fetch failed: %s", exc)
-            print(f"  [err] {self.name}: {exc}")
+        # feedparser.parse(url) never raises on an HTTP error and has no timeout: fetch with the bounded
+        # fetcher, then treat an HTTP error, or a malformed feed with no entries, as a failed run (WARNING is
+        # captured into the run status).
+        from osint_monitor.collectors.rss import _fallback_parse
+        feed = _fallback_parse(self.FEED_URL)
+        status = feed.get("status")
+        self.last_http_status = status
+        if status is None or status >= 400:
+            logger.warning("IAEA feed fetch failed: %s", f"HTTP {status}" if status else
+                           type(feed.get("bozo_exception")).__name__)
+            return items
+        if feed.get("bozo") and not feed.entries:
+            logger.warning("IAEA feed malformed, no entries: %s", feed.get("bozo_exception"))
             return items
 
         for entry in feed.entries[: self.max_items * 2]:
