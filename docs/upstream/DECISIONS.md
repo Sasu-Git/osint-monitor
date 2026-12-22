@@ -619,3 +619,12 @@ confidence weights. On the VM, "Conflict Escalation" matches almost every hour. 
 - **Minimum size:** >= 40 P1 "linked" proposals in the pool before freezing; if short, no freeze and no test.
 - Frozen P1 (`e3c01ed`) unchanged; its type output is ignored (binary reading). Developments used in replay-v1,
   replay-v2, the acceptance test and the load check are excluded. Labels blind, owner only. One run, one score.
+
+## Result and owner ruling, 2026-12-22: replay-v3 size check failed; later snapshot
+
+- `eval/rescope-replay-v3` (`80eb8e7` pool before run, `d71f626` ledger): pool 228 fresh pairs (410 before
+  exclusions), one frozen P1 run, P1-linked 38 < 40. **Not frozen, nothing sampled, labelled or scored.**
+- **Ruling:** rebuild on a later production snapshot (~2026-12-29), same rules and exclusions, one new P1 run on the
+  new pool. The 40 minimum and Bar A (>= 0.90) stay. Nothing was labelled, so the 12-22 run does not contaminate it.
+- **Bar 1 estimator (fixed before labels):** pool-weighted (each stratum weighted back to its pool size) gates; the
+  plain sample rate is reported alongside.
