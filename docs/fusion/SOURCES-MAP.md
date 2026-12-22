@@ -29,12 +29,11 @@ SOURCE  ->  COLLECTOR  ->  TIER  ->  PIPELINE STAGE  ->  PRODUCT  ->  FUSION EVI
 
 ## 3. Nodes: sources
 
-### 3.1 Live (VM, since 2026-12-18; CSIS off since 2026-12-19)
+### 3.1 Live (VM; updated 2026-12-22: Federal Register confirmed live; State Department, ACLED, FIRMS moved out)
 
 | id | name | domain | actors | collector | tier | description |
 |---|---|---|---|---|---|---|
 | rss-defense-gov | Defense.gov | policy, defense-contracts | US | RSSCollector | warm | US DoD news releases; includes daily contract announcements. |
-| rss-state | State Department | policy | US | RSSCollector | warm | US foreign-policy statements and briefings. |
 | rss-whitehouse | White House | policy | US | RSSCollector | warm | Presidential actions, statements, fact sheets. |
 | rss-ecb | ECB Press | policy | EZ | RSSCollector | warm | Monetary-policy decisions and press releases. |
 | rss-fed-press | Federal Reserve Press | policy | US | RSSCollector | warm | Fed policy releases. |
@@ -50,15 +49,13 @@ SOURCE  ->  COLLECTOR  ->  TIER  ->  PIPELINE STAGE  ->  PRODUCT  ->  FUSION EVI
 | rss-analysis | War on the Rocks, Crisis Group, SIPRI, Bruegel | policy, military-conflict | GLOBAL | RSSCollector | warm | Analysis and think-tank output (4 feeds). |
 | rss-defense-press | Defense News, Breaking Defense | defense-contracts, military-conflict | US, GLOBAL | RSSCollector | warm | Defense trade press; procurement and programmes. |
 | gdelt | GDELT | general-news | GLOBAL | GDELTCollector | warm | Global news index; largest volume feeding Developments. |
-| acled | ACLED | military-conflict | GLOBAL | ACLEDCollector | cold | Coded conflict events with place and date. Check on the VM that it returns data (API access). |
-| firms | NASA FIRMS | military-conflict | GLOBAL | NASAFIRMSCollector | cold | Satellite thermal anomalies; can corroborate strikes and fires. |
 | usgs | USGS Seismic | other-structured | GLOBAL | USGSSeismicCollector | cold | Earthquakes; separates natural events from explosions. |
-| sanctions | UN Consolidated + second sanctions list | policy | GLOBAL | SanctionsCollector | cold | Sanctions designations; implementation of policy. |
-| iaea | IAEA | policy | GLOBAL | IAEACollector | cold | Nuclear safeguards statements. |
+| sanctions | OFAC SDN + UN Consolidated | policy | GLOBAL | SanctionsCollector | cold | Sanctions designations; implementation of policy. OFAC produces (~0.3/day); UN list silent until fix/silent-collectors (always re-read the same oldest 50 entries). |
+| iaea | IAEA | policy | GLOBAL | IAEACollector | cold | Nuclear safeguards and Zaporizhzhia updates. Silent until fix/silent-collectors (keyword filter matched nothing). |
 | nvd | NVD | other-structured | GLOBAL | NVDCollector | cold | Vulnerability records. Outside focus domains. |
-| unhcr | UNHCR | other-structured | GLOBAL | UNHCRCollector | cold | Displacement figures; slow-moving consequence of conflict. |
+| unhcr | UNHCR | other-structured | GLOBAL | UNHCRCollector | cold | Displacement by country of origin; annual data. Silent until fix/silent-collectors (queried one global total). |
 | sec | SEC Defense filings | defense-contracts | US | SECDefenseMonitor | cold | Defense-company filings (8-K etc.). |
-| documents | Government documents | policy | GLOBAL | DocumentCollector | cold | Official documents; modality unmapped in fusion today. |
+| documents | Federal Register | policy | US | DocumentCollector | cold | US executive orders, rules and notices; about 11 items a day on the VM (verified 2026-12-22). The US implementation record. |
 
 ### 3.2 Off (code kept; switched off 2026-12-18 because 0 items reached Developments or never worked on the VM)
 
@@ -73,24 +70,25 @@ SOURCE  ->  COLLECTOR  ->  TIER  ->  PIPELINE STAGE  ->  PRODUCT  ->  FUSION EVI
 | flights | Flight routes | aviation-advisory | GLOBAL | FlightRouteMonitor | warm | Never succeeded (3,049 consecutive failures). |
 | social | Nitter, X For You | general-news | GLOBAL | NitterCollector, XForYouCollector | warm | Nitter dead; X needs a browser session. |
 | misc | Congress, Wikipedia edits, Finance bridge | policy | US, GLOBAL | CongressCollector, WikipediaEditMonitor, FinanceBridgeCollector | cold | Never succeeded on the VM. |
-| feeds-off | Reuters World, EFE, Lawfare, CSIS | general-news, policy | GLOBAL, US | RSSCollector | warm | Feed dead, blocked (403) or stale (CSIS newest 2016). |
+| feeds-off | Reuters World, EFE, Lawfare, CSIS, State Department | general-news, policy | GLOBAL, US | RSSCollector | warm | Feed dead, blocked (403) or stale (CSIS newest 2016). State Department: 403 'Technical Difficulties' to VM and laptop since 2026-12-19. |
 
 ### 3.3 Needs key (code exists; not built on the VM)
 
 | id | name | domain | actors | collector | tier | key |
 |---|---|---|---|---|---|---|
+| acled | ACLED | military-conflict | GLOBAL | ACLEDCollector | cold | ACLED_EMAIL + ACLED_PASSWORD |
+| firms | NASA FIRMS | military-conflict | GLOBAL | NASAFIRMSCollector | cold | NASA_FIRMS_KEY |
 | sam | SAM.gov contract awards | defense-contracts | US | SAMContractMonitor | cold | SAM_GOV_API_KEY |
 | notam | FAA NOTAMs | aviation-advisory | US, GLOBAL | NOTAMCollector | cold | FAA_NOTAM_KEY |
 | comtrade | UN COMTRADE | other-structured | GLOBAL | COMTRADECollector | cold | COMTRADE_API_KEY |
 | spacetrack | Satellite tracking | other-structured | GLOBAL | SatelliteTracker | cold | SPACETRACK_USER |
 
-Any key on the VM needs owner approval and coordination with the Data & AI Team.
+Any key on the VM needs owner approval and coordination with the Data & AI Team. ACLED and FIRMS returned nothing without credentials and were recorded as healthy; since deploy-vm-20261222 they are built only when configured. Credential hosting options: `CREDENTIALS-NOTES.md`.
 
 ### 3.4 Proposed (D4; availability and terms to verify before any build)
 
 | id | name | domain | actors | description |
 |---|---|---|---|---|
-| p-fedreg | US Federal Register | policy | US | Executive orders, rules, notices; dated, structured; the US implementation record. |
 | p-eurlex | EU Official Journal (EUR-Lex) | policy | EU | Adopted acts incl. sanctions regulations; the EU implementation record. |
 | p-cb | Central banks: BoJ, Bank of Canada, Banxico, PBoC, CBR | policy | JP, CA, MX, CN, RU | Rate and policy decisions outside ECB/Fed. |
 | p-mfa | Foreign ministries: MOFA Japan, Global Affairs Canada, SRE Mexico, PRC MFA, Russian MFA, Taiwan MOFA, ROK MOFA | policy | JP, CA, MX, CN, RU, TW, KR | Official statements; the "said" side of say-vs-do. |

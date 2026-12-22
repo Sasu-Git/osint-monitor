@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OSINT Monitor: sources and paths (draft 2026-12-19)</title>
+<title>OSINT Monitor: sources and paths (draft, updated 2026-12-22)</title>
 <meta name="claude:search" content="Interactive flow map of an OSINT pipeline's data sources and processing paths, from source through collector tier, pipeline stages and products to views. Filter sources by domain, actor and status (live, off, needs key, proposed), hover to trace a path, click for details. A lane diagram, like a Sankey or data-lineage chart.">
 
 <style>
@@ -85,7 +85,7 @@
 </head>
 <body>
 <header>
-  <h1>OSINT Monitor: sources and paths (draft 2026-12-19)</h1>
+  <h1>OSINT Monitor: sources and paths (draft, updated 2026-12-22)</h1>
   <p class="sub">Source &rarr; collector/tier &rarr; pipeline &rarr; product &rarr; fusion evidence &rarr; view. Built only from docs/fusion/SOURCES-MAP.md. Hover or focus a node to trace its path; click or press Enter for details; Esc closes.</p>
   <div class="counters" id="counters" aria-live="polite"></div>
   <div class="filters">
@@ -106,157 +106,1289 @@
 
 <script type="application/json" id="map-data">
 {
-  "meta": {
-    "title": "OSINT Monitor: sources and paths (draft 2026-12-19)",
-    "spec": "docs/fusion/SOURCES-MAP.md",
-    "domains": ["policy", "defense-contracts", "military-conflict", "aviation-advisory", "general-news", "other-structured"],
-    "actors": ["EU", "EZ", "US", "JP", "CA", "MX", "VE", "CN", "RU", "KP", "KR", "TW", "UA", "GLOBAL"],
-    "statuses": ["live", "off", "needs-key", "proposed"],
-    "lanes": ["Source", "Collector / Tier", "Pipeline", "Product", "Fusion", "View"]
-  },
-  "nodes": [
-    {"id": "rss-defense-gov", "kind": "source", "name": "Defense.gov", "status": "live", "domains": ["policy", "defense-contracts"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "US DoD news releases; includes daily contract announcements."},
-    {"id": "rss-state", "kind": "source", "name": "State Department", "status": "live", "domains": ["policy"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "US foreign-policy statements and briefings."},
-    {"id": "rss-whitehouse", "kind": "source", "name": "White House", "status": "live", "domains": ["policy"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "Presidential actions, statements, fact sheets."},
-    {"id": "rss-ecb", "kind": "source", "name": "ECB Press", "status": "live", "domains": ["policy"], "actors": ["EZ"], "collector": "RSSCollector", "tier": "warm", "description": "Monetary-policy decisions and press releases."},
-    {"id": "rss-fed-press", "kind": "source", "name": "Federal Reserve Press", "status": "live", "domains": ["policy"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "Fed policy releases."},
-    {"id": "rss-fed-speeches", "kind": "source", "name": "Federal Reserve Speeches", "status": "live", "domains": ["policy"], "actors": ["US"], "collector": "RSSCollector", "tier": "warm", "description": "Speeches; early signals of policy shifts."},
-    {"id": "rss-bis", "kind": "source", "name": "BIS Press", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Central-bank coordination and research releases."},
-    {"id": "rss-ec", "kind": "source", "name": "European Commission Press", "status": "live", "domains": ["policy"], "actors": ["EU"], "collector": "RSSCollector", "tier": "warm", "description": "Commission decisions, proposals, sanctions packages."},
-    {"id": "rss-council", "kind": "source", "name": "Council of the EU Press", "status": "live", "domains": ["policy"], "actors": ["EU"], "collector": "RSSCollector", "tier": "warm", "description": "Council conclusions and adopted acts."},
-    {"id": "rss-ep", "kind": "source", "name": "European Parliament Press", "status": "live", "domains": ["policy"], "actors": ["EU"], "collector": "RSSCollector", "tier": "warm", "description": "Parliament votes and positions."},
-    {"id": "rss-un-news", "kind": "source", "name": "UN News", "status": "live", "domains": ["general-news"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "UN reporting on crises."},
-    {"id": "rss-un-press", "kind": "source", "name": "UN Press", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Security Council and GA meeting coverage."},
-    {"id": "rss-wires", "kind": "source", "name": "ANSA (it, en), Europa Press", "status": "live", "domains": ["general-news"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Wire services (3 feeds)."},
-    {"id": "rss-news", "kind": "source", "name": "BBC World, BBC Mundo, Rai News, DW, France 24 (en, es), Al Jazeera, SCMP, Il Sole 24 Ore, El País, Clarín, Kyiv Independent", "status": "live", "domains": ["general-news"], "actors": ["GLOBAL", "CN", "UA"], "collector": "RSSCollector", "tier": "warm", "description": "Broadcast and newspaper international desks (12 feeds)."},
-    {"id": "rss-analysis", "kind": "source", "name": "War on the Rocks, Crisis Group, SIPRI, Bruegel", "status": "live", "domains": ["policy", "military-conflict"], "actors": ["GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Analysis and think-tank output (4 feeds)."},
-    {"id": "rss-defense-press", "kind": "source", "name": "Defense News, Breaking Defense", "status": "live", "domains": ["defense-contracts", "military-conflict"], "actors": ["US", "GLOBAL"], "collector": "RSSCollector", "tier": "warm", "description": "Defense trade press; procurement and programmes. Same-day source for contract awards; award extractor planned."},
-    {"id": "gdelt", "kind": "source", "name": "GDELT", "status": "live", "domains": ["general-news"], "actors": ["GLOBAL"], "collector": "GDELTCollector", "tier": "warm", "description": "Global news index; largest volume feeding Developments."},
-    {"id": "acled", "kind": "source", "name": "ACLED", "status": "live", "domains": ["military-conflict"], "actors": ["GLOBAL"], "collector": "ACLEDCollector", "tier": "cold", "description": "Coded conflict events with place and date. Check on the VM that it returns data (API access)."},
-    {"id": "firms", "kind": "source", "name": "NASA FIRMS", "status": "live", "domains": ["military-conflict"], "actors": ["GLOBAL"], "collector": "NASAFIRMSCollector", "tier": "cold", "description": "Satellite thermal anomalies; can corroborate strikes and fires."},
-    {"id": "usgs", "kind": "source", "name": "USGS Seismic", "status": "live", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "USGSSeismicCollector", "tier": "cold", "description": "Earthquakes; separates natural events from explosions."},
-    {"id": "sanctions", "kind": "source", "name": "UN Consolidated + second sanctions list", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "SanctionsCollector", "tier": "cold", "description": "Sanctions designations; implementation of policy."},
-    {"id": "iaea", "kind": "source", "name": "IAEA", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "IAEACollector", "tier": "cold", "description": "Nuclear safeguards statements."},
-    {"id": "nvd", "kind": "source", "name": "NVD", "status": "live", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "NVDCollector", "tier": "cold", "description": "Vulnerability records. Outside focus domains."},
-    {"id": "unhcr", "kind": "source", "name": "UNHCR", "status": "live", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "UNHCRCollector", "tier": "cold", "description": "Displacement figures; slow-moving consequence of conflict."},
-    {"id": "sec", "kind": "source", "name": "SEC Defense filings", "status": "live", "domains": ["defense-contracts"], "actors": ["US"], "collector": "SECDefenseMonitor", "tier": "cold", "description": "Defense-company filings (8-K etc.)."},
-    {"id": "documents", "kind": "source", "name": "Government documents", "status": "live", "domains": ["policy"], "actors": ["GLOBAL"], "collector": "DocumentCollector", "tier": "cold", "description": "Official documents; modality unmapped in fusion today."},
-
-    {"id": "adsb", "kind": "source", "name": "ADS-B military tracks", "status": "off", "domains": ["military-conflict"], "actors": ["GLOBAL"], "collector": "ADSBTrackCollector, ADSBCollector", "tier": "hot", "whyOff": "0 of 948 items in Developments; aviation scope now = advisories only."},
-    {"id": "infra", "kind": "source", "name": "DNS, BGP, RIPE Atlas, submarine cables", "status": "off", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "DNSHealthMonitor, BGPMonitor, RIPEAtlasMonitor, SubmarineCableMonitor", "tier": "hot (DNS, RIPE), warm (BGP, cables)", "whyOff": "0 in Developments."},
-    {"id": "markets", "kind": "source", "name": "Currency, commodities, defense stocks", "status": "off", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "CurrencyCollector, CommodityMonitor, DefenseStockMonitor", "tier": "hot", "whyOff": "0 in Developments."},
-    {"id": "seismic-expl", "kind": "source", "name": "Seismic explosion detector", "status": "off", "domains": ["military-conflict"], "actors": ["GLOBAL"], "collector": "SeismicExplosionDetector", "tier": "hot", "whyOff": "0 in Developments."},
-    {"id": "travel", "kind": "source", "name": "Travel advisories", "status": "off", "domains": ["aviation-advisory"], "actors": ["GLOBAL"], "collector": "TravelAdvisoryCollector", "tier": "warm", "whyOff": "0 in Developments; may return under aviation advisories."},
-    {"id": "ooni", "kind": "source", "name": "OONI censorship", "status": "off", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "OONICollector", "tier": "warm", "whyOff": "0 in Developments."},
-    {"id": "flights", "kind": "source", "name": "Flight routes", "status": "off", "domains": ["aviation-advisory"], "actors": ["GLOBAL"], "collector": "FlightRouteMonitor", "tier": "warm", "whyOff": "Never succeeded (3,049 consecutive failures)."},
-    {"id": "social", "kind": "source", "name": "Nitter, X For You", "status": "off", "domains": ["general-news"], "actors": ["GLOBAL"], "collector": "NitterCollector, XForYouCollector", "tier": "warm", "whyOff": "Nitter dead; X needs a browser session."},
-    {"id": "misc", "kind": "source", "name": "Congress, Wikipedia edits, Finance bridge", "status": "off", "domains": ["policy"], "actors": ["US", "GLOBAL"], "collector": "CongressCollector, WikipediaEditMonitor, FinanceBridgeCollector", "tier": "cold", "whyOff": "Never succeeded on the VM."},
-    {"id": "feeds-off", "kind": "source", "name": "Reuters World, EFE, Lawfare, CSIS", "status": "off", "domains": ["general-news", "policy"], "actors": ["GLOBAL", "US"], "collector": "RSSCollector", "tier": "warm", "whyOff": "Feed dead, blocked (403) or stale (CSIS newest 2016)."},
-
-    {"id": "sam", "kind": "source", "name": "SAM.gov contract awards", "status": "needs-key", "domains": ["defense-contracts"], "actors": ["US"], "collector": "SAMContractMonitor", "tier": "cold", "key": "SAM_GOV_API_KEY"},
-    {"id": "notam", "kind": "source", "name": "FAA NOTAMs", "status": "needs-key", "domains": ["aviation-advisory"], "actors": ["US", "GLOBAL"], "collector": "NOTAMCollector", "tier": "cold", "key": "FAA_NOTAM_KEY"},
-    {"id": "comtrade", "kind": "source", "name": "UN COMTRADE", "status": "needs-key", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "COMTRADECollector", "tier": "cold", "key": "COMTRADE_API_KEY"},
-    {"id": "spacetrack", "kind": "source", "name": "Satellite tracking", "status": "needs-key", "domains": ["other-structured"], "actors": ["GLOBAL"], "collector": "SatelliteTracker", "tier": "cold", "key": "SPACETRACK_USER"},
-
-    {"id": "p-fedreg", "kind": "source", "name": "US Federal Register", "status": "proposed", "domains": ["policy"], "actors": ["US"], "collector": null, "tier": "cold", "description": "Executive orders, rules, notices; dated, structured; the US implementation record."},
-    {"id": "p-eurlex", "kind": "source", "name": "EU Official Journal (EUR-Lex)", "status": "proposed", "domains": ["policy"], "actors": ["EU"], "collector": null, "tier": "cold", "description": "Adopted acts incl. sanctions regulations; the EU implementation record."},
-    {"id": "p-cb", "kind": "source", "name": "Central banks: BoJ, Bank of Canada, Banxico, PBoC, CBR", "status": "proposed", "domains": ["policy"], "actors": ["JP", "CA", "MX", "CN", "RU"], "collector": null, "tier": "cold", "description": "Rate and policy decisions outside ECB/Fed."},
-    {"id": "p-mfa", "kind": "source", "name": "Foreign ministries: MOFA Japan, Global Affairs Canada, SRE Mexico, PRC MFA, Russian MFA, Taiwan MOFA, ROK MOFA", "status": "proposed", "domains": ["policy"], "actors": ["JP", "CA", "MX", "CN", "RU", "TW", "KR"], "collector": null, "tier": "cold", "description": "Official statements; the \"said\" side of say-vs-do."},
-    {"id": "p-kremlin", "kind": "source", "name": "Kremlin and Venezuelan government releases", "status": "proposed", "domains": ["policy"], "actors": ["RU", "VE"], "collector": null, "tier": "cold", "description": "Head-of-state decrees and statements."},
-    {"id": "p-dod-contracts", "kind": "source", "name": "DoD contract awards via USAspending (structured)", "status": "proposed", "domains": ["defense-contracts"], "actors": ["US"], "collector": "USAspendingDoDCollector (in build)", "tier": "cold", "description": "Official award records, no key; about 90 days late for DoD, so history and trends. Same-day awards come from Defense News and Breaking Defense (war.gov pages block automated readers)."},
-    {"id": "p-eu-defence", "kind": "source", "name": "EU EDF / EDA / NATO NSPA notices", "status": "proposed", "domains": ["defense-contracts"], "actors": ["EU"], "collector": null, "tier": "cold", "description": "European defence funding and procurement awards."},
-    {"id": "p-mod-reports", "kind": "source", "name": "Official MoD daily reports: Ukraine General Staff, Japan Joint Staff (intercepts, ship transits), Taiwan MND (PLA activity), ROK JCS", "status": "proposed", "domains": ["military-conflict"], "actors": ["UA", "JP", "TW", "KR", "KP", "CN", "RU"], "collector": null, "tier": "cold", "description": "Daily, attributable counts; high value for JP/TW/KR/UA."},
-    {"id": "p-easa-czib", "kind": "source", "name": "EASA conflict-zone bulletins + FAA advisories", "status": "proposed", "domains": ["aviation-advisory"], "actors": ["GLOBAL"], "collector": null, "tier": "cold", "description": "Airspace risk notices; low volume, place and date attached."},
-    {"id": "p-notam-closures", "kind": "source", "name": "Airspace closure NOTAMs (focus regions only)", "status": "proposed", "domains": ["aviation-advisory"], "actors": ["GLOBAL"], "collector": null, "tier": "cold", "description": "Closures that precede or follow military action."},
-
-    {"id": "tier-hot", "kind": "stage", "lane": 1, "name": "Hot tier (2.5 min, disabled)", "status": "off", "mark": "\u25CB DISABLED", "description": "Drawn as an empty, disabled lane: no live source runs in it. Off sources that were hot-tier connect here, dashed; no edge beyond the tier."},
-    {"id": "tier-warm", "kind": "stage", "lane": 1, "name": "Warm tier (10 min)", "description": "RSS and GDELT."},
-    {"id": "tier-cold", "kind": "stage", "lane": 1, "name": "Cold tier (60 min)", "description": "Structured and slow sources."},
-    {"id": "st-dedup", "kind": "stage", "lane": 2, "name": "Dedup", "description": "Drops repeats by content hash and near-duplicate text."},
-    {"id": "st-nlp", "kind": "stage", "lane": 2, "name": "NLP: entities, claims", "description": "Who, what, where; structured claims."},
-    {"id": "st-cluster", "kind": "stage", "lane": 2, "name": "Clustering + segmentation", "description": "Groups items into stories; cuts links that cannot be one Development."},
-    {"id": "st-records", "kind": "stage", "lane": 2, "name": "Structured records grouping", "description": "Groups structured rows (ACLED, FIRMS, sanctions) by identity."},
-    {"id": "st-geo", "kind": "stage", "lane": 2, "name": "Geocoding", "description": "Place names to coordinates; in-memory cache, cold after each restart."},
-    {"id": "st-corrob", "kind": "stage", "lane": 2, "name": "Corroboration", "description": "Independent-source agreement; stored on each Event."},
-    {"id": "pr-dev", "kind": "stage", "lane": 3, "name": "Development", "description": "One story over time. The unit the analyst reads."},
-    {"id": "pr-sit", "kind": "stage", "lane": 3, "name": "Situation", "description": "A theatre or conflict grouping Developments."},
-    {"id": "pr-rel", "kind": "stage", "lane": 3, "name": "Development links (proposed)", "status": "proposed", "description": "Typed links: implements, reaction_to, follow_up, contradicts. Lets a past policy statement be re-read when a later event happens (D2)."},
-    {"id": "fu-evidence", "kind": "stage", "lane": 4, "name": "Fusion evidence (redesigned)", "description": "Non-news records attached to a Development by place, time and actor; shown as an evidence list (D3)."},
-    {"id": "fu-score", "kind": "stage", "lane": 4, "name": "View-time score", "description": "Temporary, computed on page load, never stored; drill-down shows the evidence behind it (D3)."},
-    {"id": "v-dev", "kind": "stage", "lane": 5, "name": "Development view", "description": "Story, sources, evidence, links."},
-    {"id": "v-sit", "kind": "stage", "lane": 5, "name": "Situation view", "description": "Developments in a theatre, links between them."}
+ "meta": {
+  "title": "OSINT Monitor: sources and paths (draft, updated 2026-12-22)",
+  "spec": "docs/fusion/SOURCES-MAP.md",
+  "domains": [
+   "policy",
+   "defense-contracts",
+   "military-conflict",
+   "aviation-advisory",
+   "general-news",
+   "other-structured"
   ],
-  "edges": [
-    {"from": "rss-defense-gov", "to": "tier-warm", "style": "live"},
-    {"from": "rss-state", "to": "tier-warm", "style": "live"},
-    {"from": "rss-whitehouse", "to": "tier-warm", "style": "live"},
-    {"from": "rss-ecb", "to": "tier-warm", "style": "live"},
-    {"from": "rss-fed-press", "to": "tier-warm", "style": "live"},
-    {"from": "rss-fed-speeches", "to": "tier-warm", "style": "live"},
-    {"from": "rss-bis", "to": "tier-warm", "style": "live"},
-    {"from": "rss-ec", "to": "tier-warm", "style": "live"},
-    {"from": "rss-council", "to": "tier-warm", "style": "live"},
-    {"from": "rss-ep", "to": "tier-warm", "style": "live"},
-    {"from": "rss-un-news", "to": "tier-warm", "style": "live"},
-    {"from": "rss-un-press", "to": "tier-warm", "style": "live"},
-    {"from": "rss-wires", "to": "tier-warm", "style": "live"},
-    {"from": "rss-news", "to": "tier-warm", "style": "live"},
-    {"from": "rss-analysis", "to": "tier-warm", "style": "live"},
-    {"from": "rss-defense-press", "to": "tier-warm", "style": "live"},
-    {"from": "gdelt", "to": "tier-warm", "style": "live"},
-    {"from": "acled", "to": "tier-cold", "style": "live"},
-    {"from": "firms", "to": "tier-cold", "style": "live"},
-    {"from": "usgs", "to": "tier-cold", "style": "live"},
-    {"from": "sanctions", "to": "tier-cold", "style": "live"},
-    {"from": "iaea", "to": "tier-cold", "style": "live"},
-    {"from": "nvd", "to": "tier-cold", "style": "live"},
-    {"from": "unhcr", "to": "tier-cold", "style": "live"},
-    {"from": "sec", "to": "tier-cold", "style": "live"},
-    {"from": "documents", "to": "tier-cold", "style": "live"},
-    {"from": "tier-warm", "to": "st-dedup", "style": "live", "note": "Narrative path."},
-    {"from": "st-dedup", "to": "st-nlp", "style": "live", "note": "Narrative path."},
-    {"from": "st-nlp", "to": "st-cluster", "style": "live", "note": "Narrative path."},
-    {"from": "st-cluster", "to": "st-geo", "style": "live", "note": "Narrative path."},
-    {"from": "st-geo", "to": "st-corrob", "style": "live", "note": "Narrative path."},
-    {"from": "st-corrob", "to": "pr-dev", "style": "live", "note": "Narrative path."},
-    {"from": "tier-cold", "to": "st-dedup", "style": "live", "note": "Structured path; today it almost never reaches a Development."},
-    {"from": "st-dedup", "to": "st-records", "style": "live", "note": "Structured path; today it almost never reaches a Development."},
-    {"from": "st-records", "to": "fu-evidence", "style": "live", "note": "Structured path; today it almost never reaches a Development."},
-    {"from": "pr-dev", "to": "pr-sit", "style": "live", "note": "Grouping."},
-    {"from": "pr-dev", "to": "pr-rel", "style": "proposed", "note": "Proposed: typed links between Developments."},
-    {"from": "pr-rel", "to": "pr-sit", "style": "proposed", "note": "A new link can move a past Development into or across a Situation."},
-    {"from": "fu-evidence", "to": "pr-dev", "style": "proposed", "note": "Proposed attachment by place + time + actor (rule = D5, open)."},
-    {"from": "fu-evidence", "to": "fu-score", "style": "live", "note": "View only."},
-    {"from": "pr-dev", "to": "v-dev", "style": "live"},
-    {"from": "fu-score", "to": "v-dev", "style": "live"},
-    {"from": "pr-sit", "to": "v-sit", "style": "live"},
-    {"from": "pr-rel", "to": "v-sit", "style": "proposed"},
-    {"from": "p-fedreg", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-eurlex", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-cb", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-mfa", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-kremlin", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-dod-contracts", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-eu-defence", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-mod-reports", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-easa-czib", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "p-notam-closures", "to": "tier-cold", "style": "proposed", "note": "Daily or hourly; exact tier set per source after volume check."},
-    {"from": "feeds-off", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "adsb", "to": "tier-hot", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "infra", "to": "tier-hot", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "infra", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "markets", "to": "tier-hot", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "seismic-expl", "to": "tier-hot", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "travel", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "ooni", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "flights", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "social", "to": "tier-warm", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "misc", "to": "tier-cold", "style": "inactive", "note": "Off source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "sam", "to": "tier-cold", "style": "inactive", "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "notam", "to": "tier-cold", "style": "inactive", "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "comtrade", "to": "tier-cold", "style": "inactive", "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."},
-    {"from": "spacetrack", "to": "tier-cold", "style": "inactive", "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."}
+  "actors": [
+   "EU",
+   "EZ",
+   "US",
+   "JP",
+   "CA",
+   "MX",
+   "VE",
+   "CN",
+   "RU",
+   "KP",
+   "KR",
+   "TW",
+   "UA",
+   "GLOBAL"
+  ],
+  "statuses": [
+   "live",
+   "off",
+   "needs-key",
+   "proposed"
+  ],
+  "lanes": [
+   "Source",
+   "Collector / Tier",
+   "Pipeline",
+   "Product",
+   "Fusion",
+   "View"
   ]
+ },
+ "nodes": [
+  {
+   "id": "rss-defense-gov",
+   "kind": "source",
+   "name": "Defense.gov",
+   "status": "live",
+   "domains": [
+    "policy",
+    "defense-contracts"
+   ],
+   "actors": [
+    "US"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "US DoD news releases; includes daily contract announcements."
+  },
+  {
+   "id": "rss-whitehouse",
+   "kind": "source",
+   "name": "White House",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "US"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Presidential actions, statements, fact sheets."
+  },
+  {
+   "id": "rss-ecb",
+   "kind": "source",
+   "name": "ECB Press",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "EZ"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Monetary-policy decisions and press releases."
+  },
+  {
+   "id": "rss-fed-press",
+   "kind": "source",
+   "name": "Federal Reserve Press",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "US"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Fed policy releases."
+  },
+  {
+   "id": "rss-fed-speeches",
+   "kind": "source",
+   "name": "Federal Reserve Speeches",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "US"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Speeches; early signals of policy shifts."
+  },
+  {
+   "id": "rss-bis",
+   "kind": "source",
+   "name": "BIS Press",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Central-bank coordination and research releases."
+  },
+  {
+   "id": "rss-ec",
+   "kind": "source",
+   "name": "European Commission Press",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "EU"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Commission decisions, proposals, sanctions packages."
+  },
+  {
+   "id": "rss-council",
+   "kind": "source",
+   "name": "Council of the EU Press",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "EU"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Council conclusions and adopted acts."
+  },
+  {
+   "id": "rss-ep",
+   "kind": "source",
+   "name": "European Parliament Press",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "EU"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Parliament votes and positions."
+  },
+  {
+   "id": "rss-un-news",
+   "kind": "source",
+   "name": "UN News",
+   "status": "live",
+   "domains": [
+    "general-news"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "UN reporting on crises."
+  },
+  {
+   "id": "rss-un-press",
+   "kind": "source",
+   "name": "UN Press",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Security Council and GA meeting coverage."
+  },
+  {
+   "id": "rss-wires",
+   "kind": "source",
+   "name": "ANSA (it, en), Europa Press",
+   "status": "live",
+   "domains": [
+    "general-news"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Wire services (3 feeds)."
+  },
+  {
+   "id": "rss-news",
+   "kind": "source",
+   "name": "BBC World, BBC Mundo, Rai News, DW, France 24 (en, es), Al Jazeera, SCMP, Il Sole 24 Ore, El País, Clarín, Kyiv Independent",
+   "status": "live",
+   "domains": [
+    "general-news"
+   ],
+   "actors": [
+    "GLOBAL",
+    "CN",
+    "UA"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Broadcast and newspaper international desks (12 feeds)."
+  },
+  {
+   "id": "rss-analysis",
+   "kind": "source",
+   "name": "War on the Rocks, Crisis Group, SIPRI, Bruegel",
+   "status": "live",
+   "domains": [
+    "policy",
+    "military-conflict"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Analysis and think-tank output (4 feeds)."
+  },
+  {
+   "id": "rss-defense-press",
+   "kind": "source",
+   "name": "Defense News, Breaking Defense",
+   "status": "live",
+   "domains": [
+    "defense-contracts",
+    "military-conflict"
+   ],
+   "actors": [
+    "US",
+    "GLOBAL"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "description": "Defense trade press; procurement and programmes. Same-day source for contract awards; award extractor planned."
+  },
+  {
+   "id": "gdelt",
+   "kind": "source",
+   "name": "GDELT",
+   "status": "live",
+   "domains": [
+    "general-news"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "GDELTCollector",
+   "tier": "warm",
+   "description": "Global news index; largest volume feeding Developments."
+  },
+  {
+   "id": "acled",
+   "kind": "source",
+   "name": "ACLED",
+   "status": "needs-key",
+   "domains": [
+    "military-conflict"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "ACLEDCollector",
+   "tier": "cold",
+   "key": "ACLED_EMAIL + ACLED_PASSWORD"
+  },
+  {
+   "id": "firms",
+   "kind": "source",
+   "name": "NASA FIRMS",
+   "status": "needs-key",
+   "domains": [
+    "military-conflict"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "NASAFIRMSCollector",
+   "tier": "cold",
+   "key": "NASA_FIRMS_KEY"
+  },
+  {
+   "id": "usgs",
+   "kind": "source",
+   "name": "USGS Seismic",
+   "status": "live",
+   "domains": [
+    "other-structured"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "USGSSeismicCollector",
+   "tier": "cold",
+   "description": "Earthquakes; separates natural events from explosions."
+  },
+  {
+   "id": "sanctions",
+   "kind": "source",
+   "name": "OFAC SDN + UN Consolidated",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "SanctionsCollector",
+   "tier": "cold",
+   "description": "Sanctions designations; implementation of policy. OFAC produces (~0.3/day); UN list silent until fix/silent-collectors (always re-read the same oldest 50 entries)."
+  },
+  {
+   "id": "iaea",
+   "kind": "source",
+   "name": "IAEA",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "IAEACollector",
+   "tier": "cold",
+   "description": "Nuclear safeguards and Zaporizhzhia updates. Silent until fix/silent-collectors (keyword filter matched nothing)."
+  },
+  {
+   "id": "nvd",
+   "kind": "source",
+   "name": "NVD",
+   "status": "live",
+   "domains": [
+    "other-structured"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "NVDCollector",
+   "tier": "cold",
+   "description": "Vulnerability records. Outside focus domains."
+  },
+  {
+   "id": "unhcr",
+   "kind": "source",
+   "name": "UNHCR",
+   "status": "live",
+   "domains": [
+    "other-structured"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "UNHCRCollector",
+   "tier": "cold",
+   "description": "Displacement by country of origin; annual data. Silent until fix/silent-collectors (queried one global total)."
+  },
+  {
+   "id": "sec",
+   "kind": "source",
+   "name": "SEC Defense filings",
+   "status": "live",
+   "domains": [
+    "defense-contracts"
+   ],
+   "actors": [
+    "US"
+   ],
+   "collector": "SECDefenseMonitor",
+   "tier": "cold",
+   "description": "Defense-company filings (8-K etc.)."
+  },
+  {
+   "id": "documents",
+   "kind": "source",
+   "name": "Federal Register",
+   "status": "live",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "US"
+   ],
+   "collector": "DocumentCollector",
+   "tier": "cold",
+   "description": "US executive orders, rules and notices; about 11 items a day on the VM (verified 2026-12-22). The US implementation record."
+  },
+  {
+   "id": "adsb",
+   "kind": "source",
+   "name": "ADS-B military tracks",
+   "status": "off",
+   "domains": [
+    "military-conflict"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "ADSBTrackCollector, ADSBCollector",
+   "tier": "hot",
+   "whyOff": "0 of 948 items in Developments; aviation scope now = advisories only."
+  },
+  {
+   "id": "infra",
+   "kind": "source",
+   "name": "DNS, BGP, RIPE Atlas, submarine cables",
+   "status": "off",
+   "domains": [
+    "other-structured"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "DNSHealthMonitor, BGPMonitor, RIPEAtlasMonitor, SubmarineCableMonitor",
+   "tier": "hot (DNS, RIPE), warm (BGP, cables)",
+   "whyOff": "0 in Developments."
+  },
+  {
+   "id": "markets",
+   "kind": "source",
+   "name": "Currency, commodities, defense stocks",
+   "status": "off",
+   "domains": [
+    "other-structured"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "CurrencyCollector, CommodityMonitor, DefenseStockMonitor",
+   "tier": "hot",
+   "whyOff": "0 in Developments."
+  },
+  {
+   "id": "seismic-expl",
+   "kind": "source",
+   "name": "Seismic explosion detector",
+   "status": "off",
+   "domains": [
+    "military-conflict"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "SeismicExplosionDetector",
+   "tier": "hot",
+   "whyOff": "0 in Developments."
+  },
+  {
+   "id": "travel",
+   "kind": "source",
+   "name": "Travel advisories",
+   "status": "off",
+   "domains": [
+    "aviation-advisory"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "TravelAdvisoryCollector",
+   "tier": "warm",
+   "whyOff": "0 in Developments; may return under aviation advisories."
+  },
+  {
+   "id": "ooni",
+   "kind": "source",
+   "name": "OONI censorship",
+   "status": "off",
+   "domains": [
+    "other-structured"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "OONICollector",
+   "tier": "warm",
+   "whyOff": "0 in Developments."
+  },
+  {
+   "id": "flights",
+   "kind": "source",
+   "name": "Flight routes",
+   "status": "off",
+   "domains": [
+    "aviation-advisory"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "FlightRouteMonitor",
+   "tier": "warm",
+   "whyOff": "Never succeeded (3,049 consecutive failures)."
+  },
+  {
+   "id": "social",
+   "kind": "source",
+   "name": "Nitter, X For You",
+   "status": "off",
+   "domains": [
+    "general-news"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "NitterCollector, XForYouCollector",
+   "tier": "warm",
+   "whyOff": "Nitter dead; X needs a browser session."
+  },
+  {
+   "id": "misc",
+   "kind": "source",
+   "name": "Congress, Wikipedia edits, Finance bridge",
+   "status": "off",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "US",
+    "GLOBAL"
+   ],
+   "collector": "CongressCollector, WikipediaEditMonitor, FinanceBridgeCollector",
+   "tier": "cold",
+   "whyOff": "Never succeeded on the VM."
+  },
+  {
+   "id": "feeds-off",
+   "kind": "source",
+   "name": "Reuters World, EFE, Lawfare, CSIS, State Department",
+   "status": "off",
+   "domains": [
+    "general-news",
+    "policy"
+   ],
+   "actors": [
+    "GLOBAL",
+    "US"
+   ],
+   "collector": "RSSCollector",
+   "tier": "warm",
+   "whyOff": "Feed dead, blocked (403) or stale (CSIS newest 2016). State Department: 403 'Technical Difficulties' to VM and laptop since 2026-12-19."
+  },
+  {
+   "id": "sam",
+   "kind": "source",
+   "name": "SAM.gov contract awards",
+   "status": "needs-key",
+   "domains": [
+    "defense-contracts"
+   ],
+   "actors": [
+    "US"
+   ],
+   "collector": "SAMContractMonitor",
+   "tier": "cold",
+   "key": "SAM_GOV_API_KEY"
+  },
+  {
+   "id": "notam",
+   "kind": "source",
+   "name": "FAA NOTAMs",
+   "status": "needs-key",
+   "domains": [
+    "aviation-advisory"
+   ],
+   "actors": [
+    "US",
+    "GLOBAL"
+   ],
+   "collector": "NOTAMCollector",
+   "tier": "cold",
+   "key": "FAA_NOTAM_KEY"
+  },
+  {
+   "id": "comtrade",
+   "kind": "source",
+   "name": "UN COMTRADE",
+   "status": "needs-key",
+   "domains": [
+    "other-structured"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "COMTRADECollector",
+   "tier": "cold",
+   "key": "COMTRADE_API_KEY"
+  },
+  {
+   "id": "spacetrack",
+   "kind": "source",
+   "name": "Satellite tracking",
+   "status": "needs-key",
+   "domains": [
+    "other-structured"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": "SatelliteTracker",
+   "tier": "cold",
+   "key": "SPACETRACK_USER"
+  },
+  {
+   "id": "p-eurlex",
+   "kind": "source",
+   "name": "EU Official Journal (EUR-Lex)",
+   "status": "proposed",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "EU"
+   ],
+   "collector": null,
+   "tier": "cold",
+   "description": "Adopted acts incl. sanctions regulations; the EU implementation record."
+  },
+  {
+   "id": "p-cb",
+   "kind": "source",
+   "name": "Central banks: BoJ, Bank of Canada, Banxico, PBoC, CBR",
+   "status": "proposed",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "JP",
+    "CA",
+    "MX",
+    "CN",
+    "RU"
+   ],
+   "collector": null,
+   "tier": "cold",
+   "description": "Rate and policy decisions outside ECB/Fed."
+  },
+  {
+   "id": "p-mfa",
+   "kind": "source",
+   "name": "Foreign ministries: MOFA Japan, Global Affairs Canada, SRE Mexico, PRC MFA, Russian MFA, Taiwan MOFA, ROK MOFA",
+   "status": "proposed",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "JP",
+    "CA",
+    "MX",
+    "CN",
+    "RU",
+    "TW",
+    "KR"
+   ],
+   "collector": null,
+   "tier": "cold",
+   "description": "Official statements; the \"said\" side of say-vs-do."
+  },
+  {
+   "id": "p-kremlin",
+   "kind": "source",
+   "name": "Kremlin and Venezuelan government releases",
+   "status": "proposed",
+   "domains": [
+    "policy"
+   ],
+   "actors": [
+    "RU",
+    "VE"
+   ],
+   "collector": null,
+   "tier": "cold",
+   "description": "Head-of-state decrees and statements."
+  },
+  {
+   "id": "p-dod-contracts",
+   "kind": "source",
+   "name": "DoD contract awards via USAspending (structured)",
+   "status": "proposed",
+   "domains": [
+    "defense-contracts"
+   ],
+   "actors": [
+    "US"
+   ],
+   "collector": "USAspendingDoDCollector (in build)",
+   "tier": "cold",
+   "description": "Official award records, no key; about 90 days late for DoD, so history and trends. Same-day awards come from Defense News and Breaking Defense (war.gov pages block automated readers)."
+  },
+  {
+   "id": "p-eu-defence",
+   "kind": "source",
+   "name": "EU EDF / EDA / NATO NSPA notices",
+   "status": "proposed",
+   "domains": [
+    "defense-contracts"
+   ],
+   "actors": [
+    "EU"
+   ],
+   "collector": null,
+   "tier": "cold",
+   "description": "European defence funding and procurement awards."
+  },
+  {
+   "id": "p-mod-reports",
+   "kind": "source",
+   "name": "Official MoD daily reports: Ukraine General Staff, Japan Joint Staff (intercepts, ship transits), Taiwan MND (PLA activity), ROK JCS",
+   "status": "proposed",
+   "domains": [
+    "military-conflict"
+   ],
+   "actors": [
+    "UA",
+    "JP",
+    "TW",
+    "KR",
+    "KP",
+    "CN",
+    "RU"
+   ],
+   "collector": null,
+   "tier": "cold",
+   "description": "Daily, attributable counts; high value for JP/TW/KR/UA."
+  },
+  {
+   "id": "p-easa-czib",
+   "kind": "source",
+   "name": "EASA conflict-zone bulletins + FAA advisories",
+   "status": "proposed",
+   "domains": [
+    "aviation-advisory"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": null,
+   "tier": "cold",
+   "description": "Airspace risk notices; low volume, place and date attached."
+  },
+  {
+   "id": "p-notam-closures",
+   "kind": "source",
+   "name": "Airspace closure NOTAMs (focus regions only)",
+   "status": "proposed",
+   "domains": [
+    "aviation-advisory"
+   ],
+   "actors": [
+    "GLOBAL"
+   ],
+   "collector": null,
+   "tier": "cold",
+   "description": "Closures that precede or follow military action."
+  },
+  {
+   "id": "tier-hot",
+   "kind": "stage",
+   "lane": 1,
+   "name": "Hot tier (2.5 min, disabled)",
+   "status": "off",
+   "mark": "○ DISABLED",
+   "description": "Drawn as an empty, disabled lane: no live source runs in it. Off sources that were hot-tier connect here, dashed; no edge beyond the tier."
+  },
+  {
+   "id": "tier-warm",
+   "kind": "stage",
+   "lane": 1,
+   "name": "Warm tier (10 min)",
+   "description": "RSS and GDELT."
+  },
+  {
+   "id": "tier-cold",
+   "kind": "stage",
+   "lane": 1,
+   "name": "Cold tier (60 min)",
+   "description": "Structured and slow sources."
+  },
+  {
+   "id": "st-dedup",
+   "kind": "stage",
+   "lane": 2,
+   "name": "Dedup",
+   "description": "Drops repeats by content hash and near-duplicate text."
+  },
+  {
+   "id": "st-nlp",
+   "kind": "stage",
+   "lane": 2,
+   "name": "NLP: entities, claims",
+   "description": "Who, what, where; structured claims."
+  },
+  {
+   "id": "st-cluster",
+   "kind": "stage",
+   "lane": 2,
+   "name": "Clustering + segmentation",
+   "description": "Groups items into stories; cuts links that cannot be one Development."
+  },
+  {
+   "id": "st-records",
+   "kind": "stage",
+   "lane": 2,
+   "name": "Structured records grouping",
+   "description": "Groups structured rows (ACLED, FIRMS, sanctions) by identity."
+  },
+  {
+   "id": "st-geo",
+   "kind": "stage",
+   "lane": 2,
+   "name": "Geocoding",
+   "description": "Place names to coordinates; in-memory cache, cold after each restart."
+  },
+  {
+   "id": "st-corrob",
+   "kind": "stage",
+   "lane": 2,
+   "name": "Corroboration",
+   "description": "Independent-source agreement; stored on each Event."
+  },
+  {
+   "id": "pr-dev",
+   "kind": "stage",
+   "lane": 3,
+   "name": "Development",
+   "description": "One story over time. The unit the analyst reads."
+  },
+  {
+   "id": "pr-sit",
+   "kind": "stage",
+   "lane": 3,
+   "name": "Situation",
+   "description": "A theatre or conflict grouping Developments."
+  },
+  {
+   "id": "pr-rel",
+   "kind": "stage",
+   "lane": 3,
+   "name": "Development links (proposed)",
+   "status": "proposed",
+   "description": "Typed links: implements, reaction_to, follow_up, contradicts. Lets a past policy statement be re-read when a later event happens (D2)."
+  },
+  {
+   "id": "fu-evidence",
+   "kind": "stage",
+   "lane": 4,
+   "name": "Fusion evidence (redesigned)",
+   "description": "Non-news records attached to a Development by place, time and actor; shown as an evidence list (D3)."
+  },
+  {
+   "id": "fu-score",
+   "kind": "stage",
+   "lane": 4,
+   "name": "View-time score",
+   "description": "Temporary, computed on page load, never stored; drill-down shows the evidence behind it (D3)."
+  },
+  {
+   "id": "v-dev",
+   "kind": "stage",
+   "lane": 5,
+   "name": "Development view",
+   "description": "Story, sources, evidence, links."
+  },
+  {
+   "id": "v-sit",
+   "kind": "stage",
+   "lane": 5,
+   "name": "Situation view",
+   "description": "Developments in a theatre, links between them."
+  }
+ ],
+ "edges": [
+  {
+   "from": "rss-defense-gov",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-whitehouse",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-ecb",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-fed-press",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-fed-speeches",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-bis",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-ec",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-council",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-ep",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-un-news",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-un-press",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-wires",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-news",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-analysis",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "rss-defense-press",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "gdelt",
+   "to": "tier-warm",
+   "style": "live"
+  },
+  {
+   "from": "acled",
+   "to": "tier-cold",
+   "style": "inactive",
+   "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "firms",
+   "to": "tier-cold",
+   "style": "inactive",
+   "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "usgs",
+   "to": "tier-cold",
+   "style": "live"
+  },
+  {
+   "from": "sanctions",
+   "to": "tier-cold",
+   "style": "live"
+  },
+  {
+   "from": "iaea",
+   "to": "tier-cold",
+   "style": "live"
+  },
+  {
+   "from": "nvd",
+   "to": "tier-cold",
+   "style": "live"
+  },
+  {
+   "from": "unhcr",
+   "to": "tier-cold",
+   "style": "live"
+  },
+  {
+   "from": "sec",
+   "to": "tier-cold",
+   "style": "live"
+  },
+  {
+   "from": "documents",
+   "to": "tier-cold",
+   "style": "live"
+  },
+  {
+   "from": "tier-warm",
+   "to": "st-dedup",
+   "style": "live",
+   "note": "Narrative path."
+  },
+  {
+   "from": "st-dedup",
+   "to": "st-nlp",
+   "style": "live",
+   "note": "Narrative path."
+  },
+  {
+   "from": "st-nlp",
+   "to": "st-cluster",
+   "style": "live",
+   "note": "Narrative path."
+  },
+  {
+   "from": "st-cluster",
+   "to": "st-geo",
+   "style": "live",
+   "note": "Narrative path."
+  },
+  {
+   "from": "st-geo",
+   "to": "st-corrob",
+   "style": "live",
+   "note": "Narrative path."
+  },
+  {
+   "from": "st-corrob",
+   "to": "pr-dev",
+   "style": "live",
+   "note": "Narrative path."
+  },
+  {
+   "from": "tier-cold",
+   "to": "st-dedup",
+   "style": "live",
+   "note": "Structured path; today it almost never reaches a Development."
+  },
+  {
+   "from": "st-dedup",
+   "to": "st-records",
+   "style": "live",
+   "note": "Structured path; today it almost never reaches a Development."
+  },
+  {
+   "from": "st-records",
+   "to": "fu-evidence",
+   "style": "live",
+   "note": "Structured path; today it almost never reaches a Development."
+  },
+  {
+   "from": "pr-dev",
+   "to": "pr-sit",
+   "style": "live",
+   "note": "Grouping."
+  },
+  {
+   "from": "pr-dev",
+   "to": "pr-rel",
+   "style": "proposed",
+   "note": "Proposed: typed links between Developments."
+  },
+  {
+   "from": "pr-rel",
+   "to": "pr-sit",
+   "style": "proposed",
+   "note": "A new link can move a past Development into or across a Situation."
+  },
+  {
+   "from": "fu-evidence",
+   "to": "pr-dev",
+   "style": "proposed",
+   "note": "Proposed attachment by place + time + actor (rule = D5, open)."
+  },
+  {
+   "from": "fu-evidence",
+   "to": "fu-score",
+   "style": "live",
+   "note": "View only."
+  },
+  {
+   "from": "pr-dev",
+   "to": "v-dev",
+   "style": "live"
+  },
+  {
+   "from": "fu-score",
+   "to": "v-dev",
+   "style": "live"
+  },
+  {
+   "from": "pr-sit",
+   "to": "v-sit",
+   "style": "live"
+  },
+  {
+   "from": "pr-rel",
+   "to": "v-sit",
+   "style": "proposed"
+  },
+  {
+   "from": "p-eurlex",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "p-cb",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "p-mfa",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "p-kremlin",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "p-dod-contracts",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "p-eu-defence",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "p-mod-reports",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "p-easa-czib",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "p-notam-closures",
+   "to": "tier-cold",
+   "style": "proposed",
+   "note": "Daily or hourly; exact tier set per source after volume check."
+  },
+  {
+   "from": "feeds-off",
+   "to": "tier-warm",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "adsb",
+   "to": "tier-hot",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "infra",
+   "to": "tier-hot",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "infra",
+   "to": "tier-warm",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "markets",
+   "to": "tier-hot",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "seismic-expl",
+   "to": "tier-hot",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "travel",
+   "to": "tier-warm",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "ooni",
+   "to": "tier-warm",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "flights",
+   "to": "tier-warm",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "social",
+   "to": "tier-warm",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "misc",
+   "to": "tier-cold",
+   "style": "inactive",
+   "note": "Off source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "sam",
+   "to": "tier-cold",
+   "style": "inactive",
+   "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "notam",
+   "to": "tier-cold",
+   "style": "inactive",
+   "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "comtrade",
+   "to": "tier-cold",
+   "style": "inactive",
+   "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."
+  },
+  {
+   "from": "spacetrack",
+   "to": "tier-cold",
+   "style": "inactive",
+   "note": "Needs-key source: drawn dashed and greyed; no edge beyond the tier."
+  }
+ ]
 }
 </script>
 
