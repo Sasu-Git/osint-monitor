@@ -1,0 +1,22 @@
+{
+ "pool": 228,
+ "p1_by_label": {
+  "DIFFERENT": 184,
+  "FOLLOW_UP_SAME_STORYLINE": 20,
+  "SAME_EPISODE": 17,
+  "PENDING": 6,
+  "RECURRING_SEPARATE_OCCURRENCE": 1
+ },
+ "p1_by_label_status": {
+  "DIFFERENT/ok": 184,
+  "FOLLOW_UP_SAME_STORYLINE/ok": 20,
+  "PENDING/no_quote": 1,
+  "PENDING/quote_not_verbatim": 5,
+  "RECURRING_SEPARATE_OCCURRENCE/ok": 1,
+  "SAME_EPISODE/ok": 17
+ },
+ "s1_total": 38,
+ "s1_follow_up": 20,
+ "min_linked": 40,
+ "size_check_passed": false
+}

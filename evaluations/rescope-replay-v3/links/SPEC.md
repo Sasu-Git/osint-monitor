@@ -1,6 +1,6 @@
 # Cross-Development link set v3 (binary P1 test): SPEC
 
-**Status: DRAFT until SPEC-FREEZE.md.** Built 2026-12-22 on the brief of the main session, after the owner ruling of 2026-12-22 in
+**Status: NOT FROZEN. Size check failed (section 10): |S1| = 38 < 40. No freeze, no case files, no label page.** Built 2026-12-22 on the brief of the main session, after the owner ruling of 2026-12-22 in
 `docs/upstream/DECISIONS.md` ("Owner ruling, 2026-12-22: binary P1 test (replay-v3) pass marks, set before any run"; branch
 `design/upstream-representation`, commit 9166b18). Nothing is labelled or scored. This round is build + one frozen P1 run + freeze + label page only.
 The set is a one-time test of the frozen P1 proposer (FROZEN-PROPOSER.md, e3c01ed) read as a binary linker.
@@ -83,3 +83,9 @@ One acceptance-only split (as v2): every case is acceptance, development empty. 
 6. v2's assertion that the recomputed hub list equals the frozen list became a recorded comparison (identical: no differences) because the snapshot differs.
 7. S3 is not restricted to a fresh B side (v2 rule: any non-candidate pair with gap <= 30 d among non-excluded Developments); S3 is a control for P1 DIFFERENT behaviour only.
 8. The basis for Bar A is the first answer per case (brief item 7), with final labels reported beside it; v2 gated on final labels after owner amendment A1. A rule amendment by the owner, if any, is appended dated, as in v2.
+
+## 10. Result of the P1 run and size check (2026-12-22)
+One run over the 228-pair pool, no crash, no error, no resume. Ledger `p1-ledger.jsonl` (start 13:06 UTC, end 14:40 UTC; P1 wall-clock 5,636.3 s = 93.9 min).
+P1 output: DIFFERENT 184, SAME_EPISODE 17, FOLLOW_UP_SAME_STORYLINE 20, RECURRING 1, PENDING 6 (1 no_quote, 5 quote_not_verbatim).
+P1-linked (any link output) = 38. Required >= 40. **Size check failed: nothing frozen.** Per the ruling: no freeze and no test. `size-check.json` holds the numbers.
+`build_sample.py` stopped before drawing S2/S3; `cases.json`, `key.json`, `split.json`, `manifest.json`, `cases_for_labelling.json` do not exist.
