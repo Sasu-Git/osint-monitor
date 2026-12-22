@@ -59,6 +59,15 @@ def _turned_off(key: str, entry: dict) -> bool:
     return entry.get("collector_type") in disabled_collector_types() or key in off_keys
 
 
+def silent_collectors(entries: dict, now: datetime | None = None) -> list[str]:
+    """Names of collectors (not turned off) whose derived health is ``silent``: runs succeed, but no new item
+    after dedup for longer than the source type's window (``health.silent_after_days``)."""
+    from osint_monitor.collectors.status import default_silent_windows, health_of
+    windows, now = default_silent_windows(), now or datetime.utcnow()
+    return sorted(e.get("name") or k for k, e in entries.items() if isinstance(e, dict)
+                  and not _turned_off(k, e) and health_of(e, now, silent_windows=windows) == "silent")
+
+
 def tier_cadence(conn, since: datetime, now: datetime | None = None) -> list[tuple[str, bool, str]]:
     """Per tier: runs, new items, and the longest silence between run starts (and since the last start).
     A tier whose longest silence exceeds the scheduler's gap rule (GAP_FACTOR x interval, at least GAP_MIN_SECONDS)
@@ -162,6 +171,9 @@ def runtime_checks(conn, pre: dict, since: datetime, logs_dir: Path | None, max_
                        if e.get("state") == "failed" and not _turned_off(k, e)]
             check("collector status file valid (schema 2)", ok, f"{len(raw.get('collectors', {}))} collectors")
             check("no failed collectors", not failing, f"{len(failing)} failed: {failing[:10]}", warn=True)
+            silent = silent_collectors(raw.get("collectors", {}))
+            check("no silent collectors", not silent,
+                  f"{len(silent)} with no new item past their window: {silent[:10]}", warn=True)
         except FileNotFoundError:
             check("collector status file valid (schema 2)", False, f"{status_file} missing")
         except ValueError as e:

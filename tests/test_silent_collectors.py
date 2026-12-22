@@ -123,3 +123,118 @@ def test_unhcr_fetch_errors_log_at_warning(monkeypatch, caplog):
     with caplog.at_level(logging.WARNING, logger="osint_monitor.collectors"):
         assert sigint.UNHCRCollector().collect() == []
     assert sum(r.levelno == logging.WARNING for r in caplog.records) == 3
+
+
+# --- new items after dedup, "silent" health ----------------------------------------------------------------------
+
+def _fake(titles, source_type="rss"):
+    """A collector returning items with the given titles."""
+    from osint_monitor.collectors.base import BaseCollector
+    from osint_monitor.core.models import RawItemModel
+
+    class Fake(BaseCollector):
+        def collect(self):
+            return [RawItemModel(title=t, source_name="Fake", source_type="rss") for t in titles]
+    return Fake(name="Fake", source_type=source_type, url=f"https://fake.invalid/{len(titles)}")
+
+
+def test_new_items_after_dedup_are_recorded_per_collector(session, monkeypatch):
+    from osint_monitor.collectors import status
+    from osint_monitor.processors import pipeline
+    seen: set[str] = set()
+
+    def dedup_by_title(session, raw_item, dedup, resolver, stats):
+        if raw_item.title in seen:
+            stats["duplicates"] += 1
+            return
+        seen.add(raw_item.title)
+        stats["new_items"] += 1
+
+    monkeypatch.setattr(pipeline, "_process_single_item", dedup_by_title)
+    c = _fake(["a", "b"])
+    items = pipeline._run_single_collector(c)
+    assert "new_items" not in status.read()[c.health_key]              # pending until dedup
+    pipeline.process_new_items(session, items)
+    e = status.read()[c.health_key]
+    assert e["new_items"] == 2 and e["consecutive_empty"] == 0 and e["last_nonempty_at"] and e["first_seen"]
+    pipeline.process_new_items(session, pipeline._run_single_collector(c))      # same items again: all dup
+    e2 = status.read()[c.health_key]
+    assert e2["new_items"] == 0 and e2["consecutive_empty"] == 1 and e2["last_nonempty_at"] == e["last_nonempty_at"]
+    empty = _fake([])
+    pipeline._run_single_collector(empty)                              # no items: 0 new, recorded at once
+    assert status.read()[empty.health_key]["new_items"] == 0
+
+
+NOW = datetime(2026, 12, 22, 12, 0)
+
+
+def _entry(source_type="rss", nonempty_days=None, first_seen_days=None, **kw):
+    e = {"key": "k", "name": "n", "state": "ok", "tier": "warm", "source_type": source_type,
+         "last_run": NOW.isoformat(), "last_success": NOW.isoformat(), "new_items": 0, "consecutive_empty": 5}
+    if nonempty_days is not None:
+        e["last_nonempty_at"] = (NOW - timedelta(days=nonempty_days)).isoformat()
+    if first_seen_days is not None:
+        e["first_seen"] = (NOW - timedelta(days=first_seen_days)).isoformat()
+    return {**e, **kw}
+
+
+W = {"rss": 3, "sanctions": 14, "sigint_nuclear": 30, "structured_api": 3, "sigint_displacement": 400, "default": 7}
+
+
+@pytest.mark.parametrize("entry,expected", [
+    (_entry("rss", nonempty_days=4), "silent"),
+    (_entry("rss", nonempty_days=2), "healthy"),
+    (_entry("sanctions", nonempty_days=4), "healthy"),
+    (_entry("sanctions", nonempty_days=15), "silent"),
+    (_entry("sigint_displacement", nonempty_days=200), "healthy"),
+    (_entry("financial", nonempty_days=8), "silent"),                     # default 7 days
+    (_entry("rss", first_seen_days=4), "silent"),                         # never a new item: from first seen
+    (_entry("rss", first_seen_days=1), "healthy"),
+    (_entry("rss", nonempty_days=4, state="partial"), "silent"),
+    (_entry("rss", nonempty_days=4, state="failed"), "failed"),           # failed wins
+    ({k: v for k, v in _entry("rss", first_seen_days=30).items()
+      if k not in ("new_items", "consecutive_empty")}, "healthy"),        # recorded before new-item counting
+])
+def test_silent_after_the_source_type_window(entry, expected):
+    from osint_monitor.collectors import status
+    assert status.health_of(entry, NOW, intervals={"warm": 600}, silent_windows=W) == expected
+    assert status.health_of(entry, NOW, disabled=True, silent_windows=W) == "disabled"
+
+
+def test_silent_is_listed_but_not_coverage(monkeypatch):
+    from osint_monitor.analysis import fusion
+    from osint_monitor.collectors import status
+    assert "silent" in status.HEALTH_STATES
+    assert fusion.modality_coverage({"a": {"source_type": "rss", "health": "silent"}}) == {"narrative": False}
+    assert fusion.modality_coverage({"a": {"source_type": "rss", "health": "silent"},
+                                     "b": {"source_type": "rss", "health": "healthy"}}) == {"narrative": True}
+    monkeypatch.setattr(status, "default_silent_windows", lambda: W)
+    data = {"k": _entry("rss", nonempty_days=4)}
+    lines = status.format_status(data, now=NOW, configured=[])
+    assert "1 silent" in lines[0] and lines[1].startswith("SILENT") and "5 empty runs" in lines[1]
+
+
+def test_status_file_stays_schema_2_and_reads_old_entries(tmp_path):
+    from osint_monitor.collectors import status
+    path = tmp_path / "s.json"
+    old = {"schema": 2, "collectors": {"k": {k: v for k, v in _entry().items()
+                                            if k not in ("new_items", "consecutive_empty")}}}
+    path.write_text(json.dumps(old), encoding="utf-8")
+    assert status.health_of(status.read(path)["k"], NOW, intervals={"warm": 600}) == "healthy"
+    status.record("n", 3, [], None, 1.0, now=NOW, path=path, key="k")      # an old entry gains the fields
+    status.record_new_items({"k": 0, "unknown": 4}, now=NOW, path=path)
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    assert raw["schema"] == 2 and set(raw["collectors"]) == {"k"}
+    e = raw["collectors"]["k"]
+    assert e["new_items"] == 0 and e["consecutive_empty"] == 1 and e["first_seen"] == NOW.isoformat()
+
+
+def test_postdeploy_counts_silent_collectors_as_a_warning(monkeypatch):
+    import sys
+    sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
+    import postdeploy_check as pc
+    from osint_monitor.collectors import status
+    monkeypatch.setattr(status, "default_silent_windows", lambda: W)
+    monkeypatch.setattr(pc, "_turned_off", lambda k, e: False)
+    entries = {"a": _entry("rss", nonempty_days=4, name="Quiet"), "b": _entry("rss", nonempty_days=1, name="Fine")}
+    assert pc.silent_collectors(entries, now=NOW) == ["Quiet"]

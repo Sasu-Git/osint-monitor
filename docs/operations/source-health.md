@@ -27,6 +27,8 @@ written after every collector run (`collectors/status.py`).
 | `consecutive_failures` | Failed runs in a row; reset to 0 by any ok or partial run |
 | `last_error`, `last_error_class`, `errors` | Redacted error text (at most 5); the exception class, or `LoggedError` |
 | `items`, `duration_s` | Items returned by the last run; its duration |
+| `new_items`, `consecutive_empty` | New items after dedup in the last run; runs in a row with 0 new items (optional fields, added 2026-12-22) |
+| `last_nonempty_at`, `first_seen` | Last run with at least one new item; first run recorded with these fields |
 | `http_status` | Last HTTP status, where the collector exposes it (RSS, Nitter); otherwise null, never guessed |
 | `fallback_used` | The collector used its fallback path (RSS: feedparser's own fetcher; Nitter: an instance other than the first) |
 
@@ -38,6 +40,7 @@ written after every collector run (`collectors/status.py`).
 | `not_run` | configured, never recorded |
 | `failed` | the last run failed |
 | `stale` | no success within the freshness window: max(3 × tier interval, 30 min). This catches a stopped daemon even though the last run was ok. |
+| `silent` | runs succeed, but no new item after dedup for longer than the source type's window (`health.silent_after_days` in `config/sources.yaml`: rss 3 d, sanctions 14 d, sigint_nuclear/government 30 d, structured_api 3 d, sigint_displacement 400 d, default 7 d), counted from `last_nonempty_at`, else `first_seen`. Not modality coverage. |
 | `partial` | the last run was partial and is fresh |
 | `healthy` | the last run was ok and is fresh |
 

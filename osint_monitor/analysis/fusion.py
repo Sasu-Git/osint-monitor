@@ -288,7 +288,8 @@ _REGION_KEYWORDS: dict[str, list[str]] = {
 
 def modality_coverage(health_rows: dict | None = None) -> dict[str, bool]:
     """Modality -> whether at least one of its collectors is currently collecting (health ``healthy`` or
-    ``partial``, see ``collectors.status``). Operational state only."""
+    ``partial``, see ``collectors.status``). Operational state only. A ``silent`` collector (runs succeed but
+    yield no new item for longer than its window) is not coverage: its absence of items says nothing."""
     if health_rows is None:
         from osint_monitor.collectors import status as collector_status
         health_rows = collector_status.health_report()["rows"]
@@ -330,7 +331,7 @@ def detect_signal_gaps(
     are down, that's a deliberate shutdown, not collateral damage.
 
     An absence is only analytic when we were actually collecting that modality. When its collectors are
-    failed, stale, disabled or have not run (``coverage``, from collector health), the gap is returned as
+    failed, stale, silent, disabled or have not run (``coverage``, from collector health), the gap is returned as
     ``collection_outage`` with ``operational: True``: an outage of ours, never a finding about the world, and
     no contradiction or negative confirmation is derived from it.
 
