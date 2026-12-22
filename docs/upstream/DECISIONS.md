@@ -608,3 +608,14 @@ confidence weights. On the VM, "Conflict Escalation" matches almost every hour. 
 - Validation: frozen blind set on `eval/award-extractor-gold` (all money+award candidates plus 30 seeded
   non-candidates), owner labels. Pass marks pre-registered: event precision ≥ 0.90; value exact ≥ 0.90.
   The extractor is built only after the labels are frozen, and scored once.
+
+## Owner ruling, 2026-12-22: binary P1 test (replay-v3) pass marks, set before any run
+
+- **Snapshot:** VM `deploy-20261222/backup-final-20261222-115107.db` (final pre-switch backup, sha256 prefix `87609208`).
+- **Bar A, "linked" precision:** share of P1 "linked" proposals (any of SAME_EPISODE / FOLLOW_UP / RECURRING) that the
+  owner labels as any link, CANNOT_TELL excluded, point estimate, **>= 0.90**. Wilson 95% CI reported.
+  Caveat on record: replay-v2's post-hoc any-link 50/54 = 0.93 was seen before this bar was set.
+- **Bar 1 carries over:** false links on owner-DIFFERENT pairs <= 0.05.
+- **Minimum size:** >= 40 P1 "linked" proposals in the pool before freezing; if short, no freeze and no test.
+- Frozen P1 (`e3c01ed`) unchanged; its type output is ignored (binary reading). Developments used in replay-v1,
+  replay-v2, the acceptance test and the load check are excluded. Labels blind, owner only. One run, one score.
